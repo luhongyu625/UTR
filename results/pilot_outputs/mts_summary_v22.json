@@ -1,0 +1,21 @@
+{
+  "n_sessions": 20,
+  "n_pass_exp2": 12,
+  "n_pass_ac": 15,
+  "pass_rate_exp2": 0.6,
+  "pass_rate_ac": 0.75,
+  "dr_immo_mean": 0.04308647430412177,
+  "dr_immo_std": 0.0853096486029595,
+  "dr_move_mean": 0.02328458668535071,
+  "dr_move_std": 0.10408239524053359,
+  "dr_diff_mean": 0.01980188761877107,
+  "pr_dr_immo_gt_move": 0.6,
+  "ac_dr_immo_mean": 0.05245222281508792,
+  "ac_dr_move_mean": 0.006000311539568194,
+  "ac_dr_diff_mean": 0.04645191127551973,
+  "ac_pr_diff_gt_0": 0.75,
+  "ac_n_ci_positive": 1,
+  "clone_util_mean": 0.919330924131016,
+  "h_bt_mean": 1.0075387924985537,
+  "h_t_mean": 5.097972195620505
+}

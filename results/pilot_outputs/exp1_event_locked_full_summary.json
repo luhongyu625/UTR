@@ -1,0 +1,136 @@
+{
+  "n_sessions": 61,
+  "n_subjects": 6,
+  "subjects": [
+    "AppleBottom",
+    "BaggySweatpants",
+    "Curie",
+    "Franklin",
+    "Lamarr",
+    "StickPin"
+  ],
+  "by_cell": {
+    "MTS_HPC": {
+      "n": 15,
+      "delta_rho_cc_mean": 0.02246610244313804,
+      "delta_rho_cc_std": 0.04734604057024901,
+      "rho_h_cc_mean": 0.03013749277556436,
+      "rho_hp_cc_mean": 0.05260359521870239
+    },
+    "MTS_MEC": {
+      "n": 17,
+      "delta_rho_cc_mean": 0.032181227514285454,
+      "delta_rho_cc_std": 0.09089024929042756,
+      "rho_h_cc_mean": 0.13708698806486835,
+      "rho_hp_cc_mean": 0.16926821557915378
+    },
+    "NMTS_HPC": {
+      "n": 13,
+      "delta_rho_cc_mean": 0.03569381346185942,
+      "delta_rho_cc_std": 0.12029296121361634,
+      "rho_h_cc_mean": 0.05841594615872593,
+      "rho_hp_cc_mean": 0.09410975962058538
+    },
+    "NMTS_MEC": {
+      "n": 16,
+      "delta_rho_cc_mean": 0.11269977075179838,
+      "delta_rho_cc_std": 0.15182160096242842,
+      "rho_h_cc_mean": 0.1626004903291113,
+      "rho_hp_cc_mean": 0.27530026108090966
+    }
+  },
+  "mixed_effects_cc": {
+    "interaction_beta": 0.05447484760954105,
+    "interaction_p": 0.33997115795908317,
+    "phase_main_beta": 0.01880431880695498,
+    "phase_main_p": 0.6472499038829058,
+    "region_main_beta": 0.023799701615127213,
+    "region_main_p": 0.6333899858191776,
+    "n_obs": 61,
+    "converged": true
+  },
+  "mixed_effects_immo": {
+    "interaction_beta": 0.064298437436326,
+    "interaction_p": 0.4793806983681288,
+    "n_obs": 60
+  },
+  "permutation_cc": {
+    "observed_beta": 0.05447484760954105,
+    "p_value": 0.3401,
+    "n_permutations": 10000,
+    "perm_mean": 0.0011320614713515949,
+    "perm_std": 0.055994424312719775
+  },
+  "subject_level": [
+    {
+      "subject": "BaggySweatpants",
+      "region": "MEC",
+      "mts_delta_rho_cc": 0.045669006078636366,
+      "nmts_delta_rho_cc": 0.055970027658281865,
+      "nmts_minus_mts": 0.010301021579645499,
+      "n_mts": 10,
+      "n_nmts": 7
+    },
+    {
+      "subject": "Franklin",
+      "region": "HPC",
+      "mts_delta_rho_cc": 0.0058094589331850865,
+      "nmts_delta_rho_cc": 0.06013760787374099,
+      "nmts_minus_mts": 0.054328148940555904,
+      "n_mts": 10,
+      "n_nmts": 10
+    },
+    {
+      "subject": "AppleBottom",
+      "region": "MEC",
+      "mts_delta_rho_cc": -0.018730519985731053,
+      "nmts_delta_rho_cc": 0.1066631602870608,
+      "nmts_minus_mts": 0.12539368027279185,
+      "n_mts": 3,
+      "n_nmts": 3
+    },
+    {
+      "subject": "StickPin",
+      "region": "MEC",
+      "mts_delta_rho_cc": 0.009747542162948502,
+      "nmts_delta_rho_cc": 0.12521971970228116,
+      "nmts_minus_mts": 0.11547217753933266,
+      "n_mts": 3,
+      "n_nmts": 3
+    },
+    {
+      "subject": "Lamarr",
+      "region": "MEC",
+      "mts_delta_rho_cc": 0.11733974042483679,
+      "nmts_delta_rho_cc": 0.2385858328175917,
+      "nmts_minus_mts": 0.1212460923927549,
+      "n_mts": 1,
+      "n_nmts": 3
+    },
+    {
+      "subject": "Curie",
+      "region": "HPC",
+      "mts_delta_rho_cc": 0.020285311257465966,
+      "nmts_delta_rho_cc": -0.04578550124441252,
+      "nmts_minus_mts": -0.06607081250187849,
+      "n_mts": 3,
+      "n_nmts": 3
+    }
+  ],
+  "subject_level_test": {
+    "mec_diffs": [
+      0.010301021579645499,
+      0.12539368027279185,
+      0.11547217753933266,
+      0.1212460923927549
+    ],
+    "hpc_diffs": [
+      0.054328148940555904,
+      -0.06607081250187849
+    ],
+    "mec_mean": 0.09310324294613123,
+    "hpc_mean": -0.005871331780661293,
+    "mannwhitney_u": 7.0,
+    "mannwhitney_p": 0.26666666666666666
+  }
+}

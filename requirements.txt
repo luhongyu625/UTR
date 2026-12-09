@@ -1,0 +1,25 @@
+# UTR Reproducibility Package - Python Dependencies
+# Tested with Python 3.10+
+
+# Core numerical stack
+numpy>=1.24.0
+scipy>=1.10.0
+pandas>=1.5.0
+matplotlib>=3.7.0
+
+# Neural data analysis
+h5py>=3.8.0
+pynwb>=2.3.0
+scikit-learn>=1.3.0
+statsmodels>=0.14.0
+
+# Deep learning baselines (for WBU-Belief, beta-VAE, Deep SR)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Visualization
+seaborn>=0.12.0
+
+# Utilities
+tqdm>=4.65.0
+joblib>=1.3.0

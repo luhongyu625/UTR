@@ -1,0 +1,53 @@
+{
+  "subject": "Noether",
+  "day": "10",
+  "phase": "MTS",
+  "n_bins": 5693,
+  "sanity_cos_h_hp": 0.23740886188757968,
+  "n_immo_onsets": 133,
+  "n_center_crossings": 289,
+  "region_counts": {
+    "CA3": 87,
+    "Other": 76,
+    "CA1": 216,
+    "DG": 114
+  },
+  "status": "ok",
+  "regions": {
+    "HPC": {
+      "n_units": 417,
+      "full_period": {
+        "rho_h": -0.012062998264929225,
+        "rho_hp": -0.0027014688275081404,
+        "delta_rho": 0.009361529437421084
+      },
+      "exp2_rebind": {
+        "delta_rho_immo": -0.0006098430884460687,
+        "delta_rho_move": -0.01265669604322303,
+        "delta_rho_diff": 0.012046852954776961,
+        "rho_h_immo": 0.0998620425366071,
+        "rho_hp_immo": 0.09925219944816104,
+        "rho_h_move": -0.006750544868491198,
+        "rho_hp_move": -0.019407240911714228,
+        "ac_delta_rho_diff": -0.01734302602982741,
+        "ac_ci_low": -0.029376248565682626,
+        "ac_ci_high": -0.008598589928015701,
+        "n_immo": 300,
+        "n_move": 300
+      },
+      "immo_onset": {
+        "rho_h": 0.10313906695641935,
+        "rho_hp": 0.09808961331131824,
+        "delta_rho": -0.005049453645101107,
+        "n_events": 132
+      },
+      "center_crossing": {
+        "rho_h": 0.0837830080378879,
+        "rho_hp": 0.12295175565192604,
+        "delta_rho": 0.039168747614038144,
+        "n_events": 288
+      }
+    }
+  },
+  "elapsed_sec": 102.66008973121643
+}

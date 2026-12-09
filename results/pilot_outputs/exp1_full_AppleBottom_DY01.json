@@ -1,0 +1,31 @@
+{
+  "subject": "AppleBottom",
+  "day": "01",
+  "phase": "MTS",
+  "region": "MEC",
+  "region_group": "MEC",
+  "n_units": 36,
+  "n_bins": 11082,
+  "sanity_cos_h_hp": 0.13102470758875992,
+  "n_immo_onsets": 159,
+  "n_center_crossings": 341,
+  "full_period": {
+    "rho_h": 0.004044721340474914,
+    "rho_hp": -0.0039139125296746005,
+    "delta_rho": -0.007958633870149515
+  },
+  "immo_onset": {
+    "rho_h": 0.057883852098660545,
+    "rho_hp": 0.2419350322750601,
+    "delta_rho": 0.18405118017639957,
+    "n_events": 159
+  },
+  "center_crossing": {
+    "rho_h": 0.1213458060033317,
+    "rho_hp": 0.13837544937634774,
+    "delta_rho": 0.017029643373016046,
+    "n_events": 341
+  },
+  "elapsed_sec": 189.5124773979187,
+  "status": "ok"
+}

@@ -1,0 +1,389 @@
+{
+  "primary_exp2": {
+    "label": "primary_exp2_61s_6subj",
+    "formula": "delta_rho_diff ~ phase_num * region_num",
+    "interaction_beta": -0.1176246170083157,
+    "interaction_p": 0.010875210475541805,
+    "phase_main_beta": 0.0830078700687447,
+    "phase_main_p": 0.007093008931440328,
+    "region_main_beta": 0.053645907668584215,
+    "region_main_p": NaN,
+    "n_obs": 61,
+    "n_subjects": 6,
+    "subjects": [
+      "AppleBottom",
+      "BaggySweatpants",
+      "Curie",
+      "Franklin",
+      "Lamarr",
+      "StickPin"
+    ],
+    "converged": true,
+    "by_cell": {
+      "MTS_HPC": {
+        "n": 15,
+        "mean": 0.04648421620210177,
+        "std": 0.06959492607385066,
+        "sem": 0.017969332644303997
+      },
+      "MTS_MEC": {
+        "n": 17,
+        "mean": -0.01632876302500592,
+        "std": 0.11692734638274407,
+        "sem": 0.028359047038778642
+      },
+      "NMTS_HPC": {
+        "n": 13,
+        "mean": 0.012361963221608692,
+        "std": 0.02416175949448089,
+        "sem": 0.006701266366367672
+      },
+      "NMTS_MEC": {
+        "n": 16,
+        "mean": 0.06795662567299557,
+        "std": 0.10584139237158811,
+        "sem": 0.02646034809289703
+      }
+    }
+  },
+  "drop_franklin_primary": {
+    "label": "drop_franklin_41s_5subj",
+    "formula": "delta_rho_diff ~ phase_num * region_num",
+    "interaction_beta": -0.10271767486686008,
+    "interaction_p": 0.21337600954561464,
+    "phase_main_beta": 0.08337493763861716,
+    "phase_main_p": 0.018782511986928294,
+    "region_main_beta": 0.024033519264464898,
+    "region_main_p": 0.6478365436064892,
+    "n_obs": 41,
+    "n_subjects": 5,
+    "subjects": [
+      "AppleBottom",
+      "BaggySweatpants",
+      "Curie",
+      "Lamarr",
+      "StickPin"
+    ],
+    "converged": false,
+    "by_cell": {
+      "MTS_HPC": {
+        "n": 5,
+        "mean": 0.010202495479261286,
+        "std": 0.020544504268871534,
+        "sem": 0.009187781621846273
+      },
+      "MTS_MEC": {
+        "n": 17,
+        "mean": -0.01632876302500592,
+        "std": 0.11692734638274407,
+        "sem": 0.028359047038778642
+      },
+      "NMTS_HPC": {
+        "n": 3,
+        "mean": -0.010612147480544239,
+        "std": 0.03764699150322764,
+        "sem": 0.021735500678568033
+      },
+      "NMTS_MEC": {
+        "n": 16,
+        "mean": 0.06795662567299557,
+        "std": 0.10584139237158811,
+        "sem": 0.02646034809289703
+      }
+    }
+  },
+  "drop_franklin_combined": {
+    "label": "drop_franklin_combined_53s_7subj",
+    "formula": "delta_rho_diff ~ phase_num * region_num",
+    "interaction_beta": -0.13016320653335778,
+    "interaction_p": 0.01627411617749559,
+    "phase_main_beta": 0.08385842222274606,
+    "phase_main_p": 0.011251457190585323,
+    "region_main_beta": 0.05570188505433956,
+    "region_main_p": 0.12168023243768325,
+    "n_obs": 53,
+    "n_subjects": 7,
+    "subjects": [
+      "AppleBottom",
+      "BaggySweatpants",
+      "Curie",
+      "Lamarr",
+      "Lovelace",
+      "Noether",
+      "StickPin"
+    ],
+    "converged": false,
+    "by_cell": {
+      "MTS_HPC": {
+        "n": 11,
+        "mean": 0.04073412891431777,
+        "std": 0.06956229557862886,
+        "sem": 0.02097382127182821
+      },
+      "MTS_MEC": {
+        "n": 17,
+        "mean": -0.01632876302500592,
+        "std": 0.11692734638274407,
+        "sem": 0.028359047038778642
+      },
+      "NMTS_HPC": {
+        "n": 9,
+        "mean": -0.005697295480901272,
+        "std": 0.039092303905082594,
+        "sem": 0.013030767968360864
+      },
+      "NMTS_MEC": {
+        "n": 16,
+        "mean": 0.06795662567299557,
+        "std": 0.10584139237158811,
+        "sem": 0.02646034809289703
+      }
+    }
+  },
+  "drop_franklin_cc": {
+    "label": "drop_franklin_cc",
+    "formula": "delta_rho_cc ~ phase_num * region_num",
+    "interaction_beta": -0.13574029509032,
+    "interaction_p": 0.020378038980753015,
+    "phase_main_beta": 0.0709711042221315,
+    "phase_main_p": 0.05084711814509394,
+    "region_main_beta": 0.016533457343118833,
+    "region_main_p": NaN,
+    "n_obs": 53,
+    "n_subjects": 7,
+    "subjects": [
+      "AppleBottom",
+      "BaggySweatpants",
+      "Curie",
+      "Lamarr",
+      "Lovelace",
+      "Noether",
+      "StickPin"
+    ],
+    "converged": false,
+    "by_cell": {
+      "MTS_HPC": {
+        "n": 11,
+        "mean": 0.07458648423081228,
+        "std": 0.08600622621366431,
+        "sem": 0.025931852907741228
+      },
+      "MTS_MEC": {
+        "n": 17,
+        "mean": 0.032181227514285454,
+        "std": 0.09089024929042755,
+        "sem": 0.022044123421361965
+      },
+      "NMTS_HPC": {
+        "n": 9,
+        "mean": 0.0006728671573343892,
+        "std": 0.11950137761216813,
+        "sem": 0.039833792537389376
+      },
+      "NMTS_MEC": {
+        "n": 16,
+        "mean": 0.11269977075179838,
+        "std": 0.15182160096242842,
+        "sem": 0.037955400240607104
+      }
+    }
+  },
+  "drop_franklin_subject_level_cc": {
+    "subject_diffs": [
+      {
+        "subject": "AppleBottom",
+        "region": "MEC",
+        "mts_mean": -0.018730519985731053,
+        "nmts_mean": 0.1066631602870608,
+        "nmts_minus_mts": 0.12539368027279185,
+        "n_mts": 3,
+        "n_nmts": 3
+      },
+      {
+        "subject": "BaggySweatpants",
+        "region": "MEC",
+        "mts_mean": 0.045669006078636366,
+        "nmts_mean": 0.055970027658281865,
+        "nmts_minus_mts": 0.010301021579645499,
+        "n_mts": 10,
+        "n_nmts": 7
+      },
+      {
+        "subject": "Curie",
+        "region": "HPC",
+        "mts_mean": 0.020285311257465966,
+        "nmts_mean": -0.04578550124441252,
+        "nmts_minus_mts": -0.06607081250187849,
+        "n_mts": 3,
+        "n_nmts": 3
+      },
+      {
+        "subject": "Lamarr",
+        "region": "MEC",
+        "mts_mean": 0.11733974042483679,
+        "nmts_mean": 0.2385858328175917,
+        "nmts_minus_mts": 0.1212460923927549,
+        "n_mts": 1,
+        "n_nmts": 3
+      },
+      {
+        "subject": "StickPin",
+        "region": "MEC",
+        "mts_mean": 0.009747542162948502,
+        "nmts_mean": 0.12521971970228116,
+        "nmts_minus_mts": 0.11547217753933266,
+        "n_mts": 3,
+        "n_nmts": 3
+      },
+      {
+        "subject": "Lovelace",
+        "region": "HPC",
+        "mts_mean": 0.08100944791722366,
+        "nmts_mean": 0.003222200424015257,
+        "nmts_minus_mts": -0.0777872474932084,
+        "n_mts": 3,
+        "n_nmts": 3
+      },
+      {
+        "subject": "Noether",
+        "region": "HPC",
+        "mts_mean": 0.09950867849068147,
+        "nmts_mean": 0.04458190229240042,
+        "nmts_minus_mts": -0.05492677619828105,
+        "n_mts": 3,
+        "n_nmts": 3
+      }
+    ],
+    "mec_diffs": [
+      0.12539368027279185,
+      0.010301021579645499,
+      0.1212460923927549,
+      0.11547217753933266
+    ],
+    "hpc_diffs": [
+      -0.06607081250187849,
+      -0.0777872474932084,
+      -0.05492677619828105
+    ],
+    "mec_mean": 0.09310324294613122,
+    "hpc_mean": -0.06626161206445598,
+    "mannwhitney_u": 12.0,
+    "mannwhitney_p": 0.05714285714285714
+  },
+  "control_duration_exp2": {
+    "label": "primary_plus_duration",
+    "formula": "delta_rho_diff ~ phase_num * region_num + session_duration",
+    "interaction_beta": -0.10497476812157558,
+    "interaction_p": 0.03133525121429671,
+    "phase_main_beta": 0.0878042764666405,
+    "phase_main_p": 0.005218525954452639,
+    "region_main_beta": 0.04468708454251198,
+    "region_main_p": NaN,
+    "n_obs": 61,
+    "n_subjects": 6,
+    "subjects": [
+      "AppleBottom",
+      "BaggySweatpants",
+      "Curie",
+      "Franklin",
+      "Lamarr",
+      "StickPin"
+    ],
+    "converged": false,
+    "by_cell": {
+      "MTS_HPC": {
+        "n": 15,
+        "mean": 0.04648421620210177,
+        "std": 0.06959492607385066,
+        "sem": 0.017969332644303997
+      },
+      "MTS_MEC": {
+        "n": 17,
+        "mean": -0.01632876302500592,
+        "std": 0.11692734638274407,
+        "sem": 0.028359047038778642
+      },
+      "NMTS_HPC": {
+        "n": 13,
+        "mean": 0.012361963221608692,
+        "std": 0.02416175949448089,
+        "sem": 0.006701266366367672
+      },
+      "NMTS_MEC": {
+        "n": 16,
+        "mean": 0.06795662567299557,
+        "std": 0.10584139237158811,
+        "sem": 0.02646034809289703
+      }
+    },
+    "session_duration_beta": 0.0010333785607630017,
+    "session_duration_p": 0.4254636539529294
+  },
+  "control_duration_cc": {
+    "label": "cc_plus_duration",
+    "formula": "delta_rho_cc ~ phase_num * region_num + session_duration",
+    "interaction_beta": -0.08415404042708186,
+    "interaction_p": 0.1333914700046641,
+    "phase_main_beta": 0.07262187117769792,
+    "phase_main_p": 0.06370210569750594,
+    "region_main_beta": 0.0019581795351841006,
+    "region_main_p": 0.9671758894617878,
+    "n_obs": 73,
+    "n_subjects": 8,
+    "subjects": [
+      "AppleBottom",
+      "BaggySweatpants",
+      "Curie",
+      "Franklin",
+      "Lamarr",
+      "Lovelace",
+      "Noether",
+      "StickPin"
+    ],
+    "converged": true,
+    "by_cell": {
+      "MTS_HPC": {
+        "n": 21,
+        "mean": 0.04183551980337076,
+        "std": 0.07362019838100195,
+        "sem": 0.016065244369457467
+      },
+      "MTS_MEC": {
+        "n": 17,
+        "mean": 0.032181227514285454,
+        "std": 0.09089024929042755,
+        "sem": 0.022044123421361965
+      },
+      "NMTS_HPC": {
+        "n": 19,
+        "mean": 0.03197009911333787,
+        "std": 0.11244280049350051,
+        "sem": 0.02579614759367758
+      },
+      "NMTS_MEC": {
+        "n": 16,
+        "mean": 0.11269977075179838,
+        "std": 0.15182160096242842,
+        "sem": 0.037955400240607104
+      }
+    },
+    "session_duration_beta": -0.00037016934647552205,
+    "session_duration_p": 0.8056604024611167
+  },
+  "control_nbins_exp2": {
+    "error": "Singular matrix",
+    "label": "primary_plus_nbins",
+    "n_obs": 61
+  },
+  "bootstrap_cc": {
+    "observed_beta": -0.08066566127035867,
+    "bootstrap_mean": -0.09982711272722371,
+    "bootstrap_std": 0.05501571894810383,
+    "ci_low": -0.20422421858392575,
+    "ci_high": -0.0011654130815823879,
+    "n_success": 9753,
+    "n_total": 10000,
+    "p_one_sided": 0.023992617656105813,
+    "p_two_sided": 0.6094535014867221
+  }
+}

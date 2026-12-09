@@ -1,0 +1,31 @@
+{
+  "subject": "Franklin",
+  "day": "01",
+  "phase": "MTS",
+  "region": "CA1",
+  "region_group": "HPC",
+  "n_units": 133,
+  "n_bins": 14889,
+  "sanity_cos_h_hp": 0.1550644036752005,
+  "n_immo_onsets": 310,
+  "n_center_crossings": 330,
+  "full_period": {
+    "rho_h": -0.0008508432180949109,
+    "rho_hp": -0.010761240604399626,
+    "delta_rho": -0.009910397386304715
+  },
+  "immo_onset": {
+    "rho_h": -0.004409358773046042,
+    "rho_hp": 0.042561212033850264,
+    "delta_rho": 0.0469705708068963,
+    "n_events": 310
+  },
+  "center_crossing": {
+    "rho_h": 0.00018435801708135917,
+    "rho_hp": 0.0039687280003463405,
+    "delta_rho": 0.0037843699832649813,
+    "n_events": 322
+  },
+  "elapsed_sec": 246.0865044593811,
+  "status": "ok"
+}

@@ -1,0 +1,2 @@
+environment,n_positions,n_obs_symbols,max_alias,mean_alias,clones_per_obs,train_position_acc,train_alias_acc,test_position_acc,test_alias_acc,test_loglik_per_step,final_train_loglik,best_restart
+wall_aliased_maze,44,8,8,5.5,8,0.9584333333333334,0.9584333333333334,0.9372,0.9372,-0.05270101514640087,-1393.3106614250373,0

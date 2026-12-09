@@ -1,0 +1,276 @@
+{
+  "n_rsa_sessions": 73,
+  "n_exp2_sessions": 12,
+  "n_subjects_rsa": 8,
+  "n_subjects_exp2": 2,
+  "mixed_effects_cc": {
+    "label": "cc_rsa",
+    "interaction_beta": -0.08066566127035867,
+    "interaction_p": 0.12670340895979945,
+    "phase_main_beta": 0.07428921602372827,
+    "phase_main_p": 0.05436455607221109,
+    "region_main_beta": -0.00013429537485274575,
+    "region_main_p": 0.9976455568506595,
+    "n_obs": 73,
+    "n_subjects": 8,
+    "subjects": [
+      "AppleBottom",
+      "BaggySweatpants",
+      "Curie",
+      "Franklin",
+      "Lamarr",
+      "Lovelace",
+      "Noether",
+      "StickPin"
+    ],
+    "converged": false,
+    "by_cell": {
+      "MTS_HPC": {
+        "n": 21,
+        "mean": 0.04183551980337076,
+        "std": 0.07362019838100195,
+        "sem": 0.016065244369457467
+      },
+      "MTS_MEC": {
+        "n": 17,
+        "mean": 0.032181227514285454,
+        "std": 0.09089024929042755,
+        "sem": 0.022044123421361965
+      },
+      "NMTS_HPC": {
+        "n": 19,
+        "mean": 0.03197009911333787,
+        "std": 0.11244280049350051,
+        "sem": 0.02579614759367758
+      },
+      "NMTS_MEC": {
+        "n": 16,
+        "mean": 0.11269977075179838,
+        "std": 0.15182160096242842,
+        "sem": 0.037955400240607104
+      }
+    }
+  },
+  "mixed_effects_immo": {
+    "label": "immo_rsa",
+    "interaction_beta": -0.07466303060485519,
+    "interaction_p": 0.33713303760516333,
+    "phase_main_beta": 0.05568530448380262,
+    "phase_main_p": 0.3241698065591472,
+    "region_main_beta": 0.04785139686567681,
+    "region_main_p": 0.5568867509528534,
+    "n_obs": 73,
+    "n_subjects": 8,
+    "subjects": [
+      "AppleBottom",
+      "BaggySweatpants",
+      "Curie",
+      "Franklin",
+      "Lamarr",
+      "Lovelace",
+      "Noether",
+      "StickPin"
+    ],
+    "converged": false,
+    "by_cell": {
+      "MTS_HPC": {
+        "n": 21,
+        "mean": 0.04382821038654154,
+        "std": 0.06451090860078883,
+        "sem": 0.014077434372071073
+      },
+      "MTS_MEC": {
+        "n": 17,
+        "mean": -0.005245487588196228,
+        "std": 0.11079651257143723,
+        "sem": 0.02687210142835945
+      },
+      "NMTS_HPC": {
+        "n": 19,
+        "mean": 0.024635339978067865,
+        "std": 0.07632668556991304,
+        "sem": 0.017510542583929214
+      },
+      "NMTS_MEC": {
+        "n": 16,
+        "mean": 0.05088040205999214,
+        "std": 0.27221182656127235,
+        "sem": 0.06805295664031809
+      }
+    }
+  },
+  "mixed_effects_exp2": {
+    "error": "Singular matrix",
+    "label": "exp2_rebind",
+    "n_obs": 12
+  },
+  "permutation_cc": {
+    "observed_beta": -0.08066566127035867,
+    "p_value": 0.1361,
+    "n_permutations": 10000,
+    "perm_mean": -0.002050680175905587,
+    "perm_std": 0.0534278354752189
+  },
+  "permutation_exp2": {
+    "error": "model failed"
+  },
+  "subject_level_cc": {
+    "subject_diffs": [
+      {
+        "subject": "AppleBottom",
+        "region": "MEC",
+        "mts_mean": -0.018730519985731053,
+        "nmts_mean": 0.1066631602870608,
+        "nmts_minus_mts": 0.12539368027279185,
+        "n_mts": 3,
+        "n_nmts": 3
+      },
+      {
+        "subject": "BaggySweatpants",
+        "region": "MEC",
+        "mts_mean": 0.045669006078636366,
+        "nmts_mean": 0.055970027658281865,
+        "nmts_minus_mts": 0.010301021579645499,
+        "n_mts": 10,
+        "n_nmts": 7
+      },
+      {
+        "subject": "Curie",
+        "region": "HPC",
+        "mts_mean": 0.020285311257465966,
+        "nmts_mean": -0.04578550124441252,
+        "nmts_minus_mts": -0.06607081250187849,
+        "n_mts": 3,
+        "n_nmts": 3
+      },
+      {
+        "subject": "Franklin",
+        "region": "HPC",
+        "mts_mean": 0.0058094589331850865,
+        "nmts_mean": 0.06013760787374099,
+        "nmts_minus_mts": 0.054328148940555904,
+        "n_mts": 10,
+        "n_nmts": 10
+      },
+      {
+        "subject": "Lamarr",
+        "region": "MEC",
+        "mts_mean": 0.11733974042483679,
+        "nmts_mean": 0.2385858328175917,
+        "nmts_minus_mts": 0.1212460923927549,
+        "n_mts": 1,
+        "n_nmts": 3
+      },
+      {
+        "subject": "StickPin",
+        "region": "MEC",
+        "mts_mean": 0.009747542162948502,
+        "nmts_mean": 0.12521971970228116,
+        "nmts_minus_mts": 0.11547217753933266,
+        "n_mts": 3,
+        "n_nmts": 3
+      },
+      {
+        "subject": "Lovelace",
+        "region": "HPC",
+        "mts_mean": 0.08100944791722366,
+        "nmts_mean": 0.003222200424015257,
+        "nmts_minus_mts": -0.0777872474932084,
+        "n_mts": 3,
+        "n_nmts": 3
+      },
+      {
+        "subject": "Noether",
+        "region": "HPC",
+        "mts_mean": 0.09950867849068147,
+        "nmts_mean": 0.04458190229240042,
+        "nmts_minus_mts": -0.05492677619828105,
+        "n_mts": 3,
+        "n_nmts": 3
+      }
+    ],
+    "mec_diffs": [
+      0.12539368027279185,
+      0.010301021579645499,
+      0.1212460923927549,
+      0.11547217753933266
+    ],
+    "hpc_diffs": [
+      -0.06607081250187849,
+      0.054328148940555904,
+      -0.0777872474932084,
+      -0.05492677619828105
+    ],
+    "mec_mean": 0.09310324294613122,
+    "hpc_mean": -0.036114171813203005,
+    "mannwhitney_u": 15.0,
+    "mannwhitney_p": 0.05714285714285714
+  },
+  "subject_level_exp2": {
+    "subject_diffs": [
+      {
+        "subject": "Lovelace",
+        "region": "HPC",
+        "mts_mean": 0.05530108170465412,
+        "nmts_mean": -0.014767713517895827,
+        "nmts_minus_mts": -0.07006879522254995,
+        "n_mts": 3,
+        "n_nmts": 3
+      },
+      {
+        "subject": "Noether",
+        "region": "HPC",
+        "mts_mean": 0.04720953522572028,
+        "nmts_mean": -0.04728033714427302,
+        "nmts_minus_mts": -0.0944898723699933,
+        "n_mts": 3,
+        "n_nmts": 3
+      }
+    ],
+    "mec_diffs": [],
+    "hpc_diffs": [
+      -0.07006879522254995,
+      -0.0944898723699933
+    ],
+    "mec_mean": null,
+    "hpc_mean": -0.08227933379627163
+  },
+  "signal_recovery": {
+    "MTS_HPC": {
+      "n": 21,
+      "rho_h_full_mean": -0.004318100967545084,
+      "rho_h_cc_mean": 0.0641183332985421,
+      "rho_h_immo_mean": 0.053457452322662316,
+      "rho_hp_full_mean": -0.0004312182321817228,
+      "rho_hp_cc_mean": 0.10595385310191287,
+      "rho_hp_immo_mean": 0.09728566270920387
+    },
+    "MTS_MEC": {
+      "n": 17,
+      "rho_h_full_mean": -0.0008562041865990813,
+      "rho_h_cc_mean": 0.13708698806486833,
+      "rho_h_immo_mean": 0.16262162611816808,
+      "rho_hp_full_mean": 0.023663469983518117,
+      "rho_hp_cc_mean": 0.16926821557915378,
+      "rho_hp_immo_mean": 0.1573761385299719
+    },
+    "NMTS_HPC": {
+      "n": 19,
+      "rho_h_full_mean": -0.002799624727910287,
+      "rho_h_cc_mean": 0.1266306039808109,
+      "rho_h_immo_mean": 0.1086030403507156,
+      "rho_hp_full_mean": 0.010825543779081872,
+      "rho_hp_cc_mean": 0.15860070309414875,
+      "rho_hp_immo_mean": 0.13323838032878346
+    },
+    "NMTS_MEC": {
+      "n": 16,
+      "rho_h_full_mean": -0.00110234738216943,
+      "rho_h_cc_mean": 0.16260049032911128,
+      "rho_h_immo_mean": 0.23641694317460932,
+      "rho_hp_full_mean": 0.0381601891343963,
+      "rho_hp_cc_mean": 0.27530026108090966,
+      "rho_hp_immo_mean": 0.2872973452346015
+    }
+  }
+}

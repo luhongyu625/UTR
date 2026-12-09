@@ -1,0 +1,42 @@
+{
+  "config": {
+    "seed": 11,
+    "train_n": 140,
+    "test_n": 35,
+    "length": 80,
+    "n_iter": 25,
+    "restarts": 1,
+    "latent_dim": 4,
+    "lengthscale": 1.5,
+    "embedding_scale": 3.0,
+    "coord_scale": 1.0,
+    "clone_jitter": 0.05,
+    "ridge_lambda": 0.001,
+    "linear_ridge": 0.01,
+    "d_values": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "codebook_seeds": [
+      101,
+      202
+    ],
+    "embedding_mode": "structured",
+    "run_paper_pocml": false,
+    "include_oracle_shift_control": false,
+    "pocml_standard_dim": 32,
+    "pocml_epochs": 10,
+    "pocml_lr_v": 0.03,
+    "pocml_lr_q": 0.008,
+    "pocml_mem_decay": 1.0,
+    "pocml_mem_alpha": 0.02,
+    "pocml_init_mem": 0.01,
+    "pocml_lengthscale": 1.0,
+    "pocml_max_grad_norm": 10.0,
+    "pocml_state_count": "observations_x_clones"
+  },
+  "environments": {},
+  "_pocml": "official open-source port (ratio-based gradient + error-driven memory)"
+}

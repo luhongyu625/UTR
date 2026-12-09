@@ -1,0 +1,1748 @@
+[
+  {
+    "env": "wall_maze",
+    "D": 16,
+    "seed": 42,
+    "n_states": 40,
+    "n_obs": 8,
+    "K_cscg": 8,
+    "k_lat": 8,
+    "CSCG_oracle": {
+      "position_accuracy": 0.9816,
+      "position_tv": 0.0,
+      "state_nll": 0.0,
+      "online_dim": "variable",
+      "total_params": 0,
+      "privileged_state": false
+    },
+    "UTR": {
+      "position_tv": 0.002142367913488044,
+      "position_accuracy": 0.9744,
+      "state_nll": 0.6882994814390077,
+      "cscg_position_accuracy": 0.974,
+      "utr_position_accuracy": 0.9744,
+      "online_dim": 32,
+      "total_params": 1024,
+      "privileged_state": false
+    },
+    "WBU-Belief": {
+      "position_tv": 0.7778139377410589,
+      "position_accuracy": 0.2108,
+      "state_nll": 2.220152351595381,
+      "brier_score": 0.020969698067363294,
+      "online_dim": 32,
+      "total_params": 97608,
+      "latent_model_params": 0,
+      "updater_params": 97608,
+      "inference_time_ms": 0.23221515151119387,
+      "k_lat": 8,
+      "privileged_state": true,
+      "training_time_s": 13.465681791305542
+    },
+    "SR": {
+      "position_tv": 0.112137920066792,
+      "position_accuracy": 0.9504,
+      "state_nll": 0.8004660732714819,
+      "online_dim": 32,
+      "total_params": 2048,
+      "privileged_state": false
+    },
+    "PCA": {
+      "position_tv": 6.17276701328018e-16,
+      "position_accuracy": 0.974,
+      "state_nll": 0.6826141590041527,
+      "online_dim": 32,
+      "total_params": 2048,
+      "privileged_state": false
+    },
+    "ObsOnly": {
+      "position_accuracy": 0.1424,
+      "state_nll": 3.010845899581909,
+      "brier_score": 0.0232667180678182,
+      "total_params": 320,
+      "model_type": "obs_only",
+      "online_dim": 8,
+      "privileged_state": false
+    },
+    "GRU": {
+      "position_accuracy": 0.4648,
+      "state_nll": 2.0880234241485596,
+      "brier_score": 0.019822052564969668,
+      "total_params": 17640,
+      "model_type": "gru",
+      "online_dim": 64,
+      "privileged_state": false
+    },
+    "BetaVAE": {
+      "position_tv": 0.7805810444088449,
+      "position_accuracy": 0.2368,
+      "state_nll": 2.1471163250287346,
+      "total_params": 50760,
+      "online_dim": 32,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 8.293495893478394
+    },
+    "DeepSR": {
+      "position_tv": 0.001483599574402049,
+      "position_tv_std": 0.007385338375613264,
+      "position_accuracy": 0.9816,
+      "state_nll": 0.4640653531546847,
+      "total_params": 53192,
+      "online_dim": 32,
+      "feature_dim": 32,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 11.50476360321045
+    }
+  },
+  {
+    "env": "wall_maze",
+    "D": 16,
+    "seed": 123,
+    "n_states": 40,
+    "n_obs": 8,
+    "K_cscg": 8,
+    "k_lat": 8,
+    "CSCG_oracle": {
+      "position_accuracy": 0.9592,
+      "position_tv": 0.0,
+      "state_nll": 0.0,
+      "online_dim": "variable",
+      "total_params": 0,
+      "privileged_state": false
+    },
+    "UTR": {
+      "position_tv": 0.0012205237596300004,
+      "position_accuracy": 0.9752,
+      "state_nll": 0.4731298053442376,
+      "cscg_position_accuracy": 0.9752,
+      "utr_position_accuracy": 0.9748,
+      "online_dim": 32,
+      "total_params": 1024,
+      "privileged_state": false
+    },
+    "WBU-Belief": {
+      "position_tv": 0.8114232056145158,
+      "position_accuracy": 0.166,
+      "state_nll": 2.6392178746147534,
+      "brier_score": 0.021171964719401387,
+      "online_dim": 32,
+      "total_params": 97608,
+      "latent_model_params": 0,
+      "updater_params": 97608,
+      "inference_time_ms": 0.6249131313072414,
+      "k_lat": 8,
+      "privileged_state": true,
+      "training_time_s": 9.135761737823486
+    },
+    "SR": {
+      "position_tv": 0.11213845455969376,
+      "position_accuracy": 0.9456,
+      "state_nll": 0.6000080944655415,
+      "online_dim": 32,
+      "total_params": 2048,
+      "privileged_state": false
+    },
+    "PCA": {
+      "position_tv": 5.839441257174613e-16,
+      "position_accuracy": 0.9748,
+      "state_nll": 0.47272778759918455,
+      "online_dim": 32,
+      "total_params": 2048,
+      "privileged_state": false
+    },
+    "ObsOnly": {
+      "position_accuracy": 0.1656,
+      "state_nll": 2.974238872528076,
+      "brier_score": 0.02318436768875159,
+      "total_params": 320,
+      "model_type": "obs_only",
+      "online_dim": 8,
+      "privileged_state": false
+    },
+    "GRU": {
+      "position_accuracy": 0.4344,
+      "state_nll": 2.2873637676239014,
+      "brier_score": 0.02056196705203342,
+      "total_params": 17640,
+      "model_type": "gru",
+      "online_dim": 64,
+      "privileged_state": false
+    },
+    "BetaVAE": {
+      "position_tv": 0.7967371444212914,
+      "position_accuracy": 0.2088,
+      "state_nll": 2.549288702490026,
+      "total_params": 50760,
+      "online_dim": 32,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 7.6439690589904785
+    },
+    "DeepSR": {
+      "position_tv": 0.0005158859177698534,
+      "position_tv_std": 0.005691965664138795,
+      "position_accuracy": 0.9588,
+      "state_nll": 0.8782044496517927,
+      "total_params": 53192,
+      "online_dim": 32,
+      "feature_dim": 32,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 18.69149351119995
+    }
+  },
+  {
+    "env": "wall_maze",
+    "D": 16,
+    "seed": 456,
+    "n_states": 40,
+    "n_obs": 8,
+    "K_cscg": 8,
+    "k_lat": 8,
+    "CSCG_oracle": {
+      "position_accuracy": 0.9976,
+      "position_tv": 0.0,
+      "state_nll": 0.0,
+      "online_dim": "variable",
+      "total_params": 0,
+      "privileged_state": false
+    },
+    "UTR": {
+      "position_tv": 0.0015299544878061638,
+      "position_accuracy": 0.9976,
+      "state_nll": 0.020089619882479846,
+      "cscg_position_accuracy": 0.9976,
+      "utr_position_accuracy": 0.9976,
+      "online_dim": 32,
+      "total_params": 1024,
+      "privileged_state": false
+    },
+    "WBU-Belief": {
+      "position_tv": 0.7906924165702072,
+      "position_accuracy": 0.1892,
+      "state_nll": 1.804611688469119,
+      "brier_score": 0.020369531760069233,
+      "online_dim": 32,
+      "total_params": 97608,
+      "latent_model_params": 0,
+      "updater_params": 97608,
+      "inference_time_ms": 0.36318080806681374,
+      "k_lat": 8,
+      "privileged_state": true,
+      "training_time_s": 5.5934178829193115
+    },
+    "SR": {
+      "position_tv": 0.11366331249698351,
+      "position_accuracy": 0.9976,
+      "state_nll": 0.15087842117227052,
+      "online_dim": 32,
+      "total_params": 2048,
+      "privileged_state": false
+    },
+    "PCA": {
+      "position_tv": 6.820084453187771e-16,
+      "position_accuracy": 0.9976,
+      "state_nll": 0.020520197996908907,
+      "online_dim": 32,
+      "total_params": 2048,
+      "privileged_state": false
+    },
+    "ObsOnly": {
+      "position_accuracy": 0.162,
+      "state_nll": 2.988891124725342,
+      "brier_score": 0.02321938339483434,
+      "total_params": 320,
+      "model_type": "obs_only",
+      "online_dim": 8,
+      "privileged_state": false
+    },
+    "GRU": {
+      "position_accuracy": 0.3776,
+      "state_nll": 2.3570592403411865,
+      "brier_score": 0.02074637578897949,
+      "total_params": 17640,
+      "model_type": "gru",
+      "online_dim": 64,
+      "privileged_state": false
+    },
+    "BetaVAE": {
+      "position_tv": 0.7942231739325009,
+      "position_accuracy": 0.1624,
+      "state_nll": 1.7866981232226091,
+      "total_params": 50760,
+      "online_dim": 32,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 8.43037462234497
+    },
+    "DeepSR": {
+      "position_tv": 0.0016585736236138069,
+      "position_tv_std": 0.016696659875357532,
+      "position_accuracy": 0.996,
+      "state_nll": 0.020067455853664425,
+      "total_params": 53192,
+      "online_dim": 32,
+      "feature_dim": 32,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 9.067860841751099
+    }
+  },
+  {
+    "env": "wall_maze",
+    "D": 64,
+    "seed": 42,
+    "n_states": 40,
+    "n_obs": 8,
+    "K_cscg": 8,
+    "k_lat": 8,
+    "CSCG_oracle": {
+      "position_accuracy": 0.9816,
+      "position_tv": 0.0,
+      "state_nll": 0.0,
+      "online_dim": "variable",
+      "total_params": 0,
+      "privileged_state": false
+    },
+    "UTR": {
+      "position_tv": 0.0006968473058572206,
+      "position_accuracy": 0.9748,
+      "state_nll": 0.6803504145499525,
+      "cscg_position_accuracy": 0.974,
+      "utr_position_accuracy": 0.9748,
+      "online_dim": 128,
+      "total_params": 4096,
+      "privileged_state": false
+    },
+    "WBU-Belief": {
+      "position_tv": 0.7759000375136456,
+      "position_accuracy": 0.2264,
+      "state_nll": 2.2016183471199793,
+      "brier_score": 0.020689616420495882,
+      "online_dim": 128,
+      "total_params": 171528,
+      "latent_model_params": 0,
+      "updater_params": 171528,
+      "inference_time_ms": 0.401618181830131,
+      "k_lat": 8,
+      "privileged_state": true,
+      "training_time_s": 9.37302041053772
+    },
+    "SR": {
+      "position_tv": 5.09365825488779e-16,
+      "position_accuracy": 0.974,
+      "state_nll": 0.6826141590041509,
+      "online_dim": 128,
+      "total_params": 8192,
+      "privileged_state": false
+    },
+    "PCA": {
+      "position_tv": 6.17276701328018e-16,
+      "position_accuracy": 0.974,
+      "state_nll": 0.6826141590041527,
+      "online_dim": 128,
+      "total_params": 8192,
+      "privileged_state": false
+    },
+    "ObsOnly": {
+      "position_accuracy": 0.1952,
+      "state_nll": 2.955019235610962,
+      "brier_score": 0.02312090514191054,
+      "total_params": 320,
+      "model_type": "obs_only",
+      "online_dim": 8,
+      "privileged_state": false
+    },
+    "GRU": {
+      "position_accuracy": 0.49,
+      "state_nll": 2.090266704559326,
+      "brier_score": 0.019885762737406658,
+      "total_params": 17640,
+      "model_type": "gru",
+      "online_dim": 64,
+      "privileged_state": false
+    },
+    "BetaVAE": {
+      "position_tv": 0.7803396813660103,
+      "position_accuracy": 0.2296,
+      "state_nll": 2.147710674955978,
+      "total_params": 87816,
+      "online_dim": 128,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 11.406509637832642
+    },
+    "DeepSR": {
+      "position_tv": 0.0019716306434316272,
+      "position_tv_std": 0.009077270829833882,
+      "position_accuracy": 0.982,
+      "state_nll": 0.46308063401600047,
+      "total_params": 90248,
+      "online_dim": 128,
+      "feature_dim": 128,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 6.781846284866333
+    }
+  },
+  {
+    "env": "wall_maze",
+    "D": 64,
+    "seed": 123,
+    "n_states": 40,
+    "n_obs": 8,
+    "K_cscg": 8,
+    "k_lat": 8,
+    "CSCG_oracle": {
+      "position_accuracy": 0.9592,
+      "position_tv": 0.0,
+      "state_nll": 0.0,
+      "online_dim": "variable",
+      "total_params": 0,
+      "privileged_state": false
+    },
+    "UTR": {
+      "position_tv": 0.00032309661654995864,
+      "position_accuracy": 0.9744,
+      "state_nll": 0.47962523978727106,
+      "cscg_position_accuracy": 0.9752,
+      "utr_position_accuracy": 0.9744,
+      "online_dim": 128,
+      "total_params": 4096,
+      "privileged_state": false
+    },
+    "WBU-Belief": {
+      "position_tv": 0.8124880763422007,
+      "position_accuracy": 0.17,
+      "state_nll": 2.665653479617048,
+      "brier_score": 0.021378367533046817,
+      "online_dim": 128,
+      "total_params": 171528,
+      "latent_model_params": 0,
+      "updater_params": 171528,
+      "inference_time_ms": 0.43505050504763587,
+      "k_lat": 8,
+      "privileged_state": true,
+      "training_time_s": 9.023088693618774
+    },
+    "SR": {
+      "position_tv": 5.167266369855902e-16,
+      "position_accuracy": 0.9748,
+      "state_nll": 0.47272778759918394,
+      "online_dim": 128,
+      "total_params": 8192,
+      "privileged_state": false
+    },
+    "PCA": {
+      "position_tv": 5.839441257174613e-16,
+      "position_accuracy": 0.9748,
+      "state_nll": 0.47272778759918455,
+      "online_dim": 128,
+      "total_params": 8192,
+      "privileged_state": false
+    },
+    "ObsOnly": {
+      "position_accuracy": 0.1968,
+      "state_nll": 2.9152002334594727,
+      "brier_score": 0.023041056124140005,
+      "total_params": 320,
+      "model_type": "obs_only",
+      "online_dim": 8,
+      "privileged_state": false
+    },
+    "GRU": {
+      "position_accuracy": 0.4064,
+      "state_nll": 2.3164689540863037,
+      "brier_score": 0.02066753068524673,
+      "total_params": 17640,
+      "model_type": "gru",
+      "online_dim": 64,
+      "privileged_state": false
+    },
+    "BetaVAE": {
+      "position_tv": 0.7963848325987112,
+      "position_accuracy": 0.2168,
+      "state_nll": 2.550836455833813,
+      "total_params": 87816,
+      "online_dim": 128,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 9.330897569656372
+    },
+    "DeepSR": {
+      "position_tv": 0.00043885380755891374,
+      "position_tv_std": 0.005569892030988636,
+      "position_accuracy": 0.9588,
+      "state_nll": 0.8776691989028834,
+      "total_params": 90248,
+      "online_dim": 128,
+      "feature_dim": 128,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 33.50537657737732
+    }
+  },
+  {
+    "env": "wall_maze",
+    "D": 64,
+    "seed": 456,
+    "n_states": 40,
+    "n_obs": 8,
+    "K_cscg": 8,
+    "k_lat": 8,
+    "CSCG_oracle": {
+      "position_accuracy": 0.9976,
+      "position_tv": 0.0,
+      "state_nll": 0.0,
+      "online_dim": "variable",
+      "total_params": 0,
+      "privileged_state": false
+    },
+    "UTR": {
+      "position_tv": 0.0015094961651038851,
+      "position_accuracy": 0.9964,
+      "state_nll": 0.05265453890298427,
+      "cscg_position_accuracy": 0.9976,
+      "utr_position_accuracy": 0.9968,
+      "online_dim": 128,
+      "total_params": 4096,
+      "privileged_state": false
+    },
+    "WBU-Belief": {
+      "position_tv": 0.791304982850889,
+      "position_accuracy": 0.1808,
+      "state_nll": 1.8103994106267514,
+      "brier_score": 0.02055571121302877,
+      "online_dim": 128,
+      "total_params": 171528,
+      "latent_model_params": 0,
+      "updater_params": 171528,
+      "inference_time_ms": 0.3087535354125342,
+      "k_lat": 8,
+      "privileged_state": true,
+      "training_time_s": 7.71581244468689
+    },
+    "SR": {
+      "position_tv": 5.774031179913808e-16,
+      "position_accuracy": 0.9976,
+      "state_nll": 0.0205201979969118,
+      "online_dim": 128,
+      "total_params": 8192,
+      "privileged_state": false
+    },
+    "PCA": {
+      "position_tv": 6.820084453187771e-16,
+      "position_accuracy": 0.9976,
+      "state_nll": 0.020520197996908907,
+      "online_dim": 128,
+      "total_params": 8192,
+      "privileged_state": false
+    },
+    "ObsOnly": {
+      "position_accuracy": 0.1948,
+      "state_nll": 2.962327241897583,
+      "brier_score": 0.02315498069377267,
+      "total_params": 320,
+      "model_type": "obs_only",
+      "online_dim": 8,
+      "privileged_state": false
+    },
+    "GRU": {
+      "position_accuracy": 0.398,
+      "state_nll": 2.3352718353271484,
+      "brier_score": 0.020760639666267455,
+      "total_params": 17640,
+      "model_type": "gru",
+      "online_dim": 64,
+      "privileged_state": false
+    },
+    "BetaVAE": {
+      "position_tv": 0.7934361964456448,
+      "position_accuracy": 0.1624,
+      "state_nll": 1.7845438670126514,
+      "total_params": 87816,
+      "online_dim": 128,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 21.68164372444153
+    },
+    "DeepSR": {
+      "position_tv": 0.0017754562387680267,
+      "position_tv_std": 0.01852623220270524,
+      "position_accuracy": 0.996,
+      "state_nll": 0.020887622269916632,
+      "total_params": 90248,
+      "online_dim": 128,
+      "feature_dim": 128,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 18.870636463165283
+    }
+  },
+  {
+    "env": "open_grid",
+    "D": 16,
+    "seed": 42,
+    "n_states": 48,
+    "n_obs": 8,
+    "K_cscg": 12,
+    "k_lat": 12,
+    "CSCG_oracle": {
+      "position_accuracy": 0.9896,
+      "position_tv": 0.0,
+      "state_nll": 0.0,
+      "online_dim": "variable",
+      "total_params": 0,
+      "privileged_state": false
+    },
+    "UTR": {
+      "position_tv": 0.0041546897134489245,
+      "position_accuracy": 0.9884,
+      "state_nll": 0.0467030858459913,
+      "cscg_position_accuracy": 0.9968,
+      "utr_position_accuracy": 0.9968,
+      "online_dim": 32,
+      "total_params": 1536,
+      "privileged_state": false
+    },
+    "WBU-Belief": {
+      "position_tv": 0.7937636842201065,
+      "position_accuracy": 0.1948,
+      "state_nll": 1.9780796428238805,
+      "brier_score": 0.01795669979141582,
+      "online_dim": 32,
+      "total_params": 98636,
+      "latent_model_params": 0,
+      "updater_params": 98636,
+      "inference_time_ms": 0.5276212121114239,
+      "k_lat": 12,
+      "privileged_state": true,
+      "training_time_s": 6.653584718704224
+    },
+    "SR": {
+      "position_tv": 0.21388394266967267,
+      "position_accuracy": 0.9976,
+      "state_nll": 0.25705244964852236,
+      "online_dim": 32,
+      "total_params": 3072,
+      "privileged_state": false
+    },
+    "PCA": {
+      "position_tv": 7.950608910661185e-16,
+      "position_accuracy": 0.9884,
+      "state_nll": 0.04386387832240908,
+      "online_dim": 32,
+      "total_params": 3072,
+      "privileged_state": false
+    },
+    "ObsOnly": {
+      "position_accuracy": 0.1588,
+      "state_nll": 3.1039953231811523,
+      "brier_score": 0.0194783050838534,
+      "total_params": 384,
+      "model_type": "obs_only",
+      "online_dim": 8,
+      "privileged_state": false
+    },
+    "GRU": {
+      "position_accuracy": 0.488,
+      "state_nll": 2.2762796878814697,
+      "brier_score": 0.01720834563389994,
+      "total_params": 18160,
+      "model_type": "gru",
+      "online_dim": 64,
+      "privileged_state": false
+    },
+    "BetaVAE": {
+      "position_tv": 0.8019075395519186,
+      "position_accuracy": 0.2136,
+      "state_nll": 1.8815613926237715,
+      "total_params": 51788,
+      "online_dim": 32,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 12.756699562072754
+    },
+    "DeepSR": {
+      "position_tv": 0.001213338303613697,
+      "position_tv_std": 0.006973438983599905,
+      "position_accuracy": 0.9896,
+      "state_nll": 0.048087830614503065,
+      "total_params": 54732,
+      "online_dim": 32,
+      "feature_dim": 32,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 35.47608256340027
+    }
+  },
+  {
+    "env": "open_grid",
+    "D": 16,
+    "seed": 123,
+    "n_states": 48,
+    "n_obs": 8,
+    "K_cscg": 12,
+    "k_lat": 12,
+    "CSCG_oracle": {
+      "position_accuracy": 0.976,
+      "position_tv": 0.0,
+      "state_nll": 0.0,
+      "online_dim": "variable",
+      "total_params": 0,
+      "privileged_state": false
+    },
+    "UTR": {
+      "position_tv": 0.004623250083160224,
+      "position_accuracy": 0.9716,
+      "state_nll": 0.6209554382082819,
+      "cscg_position_accuracy": 0.9712,
+      "utr_position_accuracy": 0.9716,
+      "online_dim": 32,
+      "total_params": 1536,
+      "privileged_state": false
+    },
+    "WBU-Belief": {
+      "position_tv": 0.8063657415716885,
+      "position_accuracy": 0.172,
+      "state_nll": 2.411638307329511,
+      "brier_score": 0.018329008259230825,
+      "online_dim": 32,
+      "total_params": 98636,
+      "latent_model_params": 0,
+      "updater_params": 98636,
+      "inference_time_ms": 0.32868080803621186,
+      "k_lat": 12,
+      "privileged_state": true,
+      "training_time_s": 8.312979936599731
+    },
+    "SR": {
+      "position_tv": 0.18982750702139273,
+      "position_accuracy": 0.9412,
+      "state_nll": 0.8316966892207088,
+      "online_dim": 32,
+      "total_params": 3072,
+      "privileged_state": false
+    },
+    "PCA": {
+      "position_tv": 7.346464736473793e-16,
+      "position_accuracy": 0.9712,
+      "state_nll": 0.616511258395393,
+      "online_dim": 32,
+      "total_params": 3072,
+      "privileged_state": false
+    },
+    "ObsOnly": {
+      "position_accuracy": 0.1572,
+      "state_nll": 3.147712469100952,
+      "brier_score": 0.01954793028290031,
+      "total_params": 384,
+      "model_type": "obs_only",
+      "online_dim": 8,
+      "privileged_state": false
+    },
+    "GRU": {
+      "position_accuracy": 0.4968,
+      "state_nll": 2.330385446548462,
+      "brier_score": 0.017310699074735435,
+      "total_params": 18160,
+      "model_type": "gru",
+      "online_dim": 64,
+      "privileged_state": false
+    },
+    "BetaVAE": {
+      "position_tv": 0.7994898796205246,
+      "position_accuracy": 0.184,
+      "state_nll": 2.2778727525659783,
+      "total_params": 51788,
+      "online_dim": 32,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 8.845946788787842
+    },
+    "DeepSR": {
+      "position_tv": 0.0012517075774497823,
+      "position_tv_std": 0.003008743987976217,
+      "position_accuracy": 0.9764,
+      "state_nll": 0.4955089107662856,
+      "total_params": 54732,
+      "online_dim": 32,
+      "feature_dim": 32,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 17.301108360290527
+    }
+  },
+  {
+    "env": "open_grid",
+    "D": 16,
+    "seed": 456,
+    "n_states": 48,
+    "n_obs": 8,
+    "K_cscg": 12,
+    "k_lat": 12,
+    "CSCG_oracle": {
+      "position_accuracy": 0.9792,
+      "position_tv": 0.0,
+      "state_nll": 0.0,
+      "online_dim": "variable",
+      "total_params": 0,
+      "privileged_state": false
+    },
+    "UTR": {
+      "position_tv": 0.00482450863516653,
+      "position_accuracy": 0.9536,
+      "state_nll": 1.2794716600709801,
+      "cscg_position_accuracy": 0.9528,
+      "utr_position_accuracy": 0.9532,
+      "online_dim": 32,
+      "total_params": 1536,
+      "privileged_state": false
+    },
+    "WBU-Belief": {
+      "position_tv": 0.8164266755052356,
+      "position_accuracy": 0.1796,
+      "state_nll": 2.4895553327935094,
+      "brier_score": 0.018442771398454086,
+      "online_dim": 32,
+      "total_params": 98636,
+      "latent_model_params": 0,
+      "updater_params": 98636,
+      "inference_time_ms": 0.47450404037425126,
+      "k_lat": 12,
+      "privileged_state": true,
+      "training_time_s": 6.232856750488281
+    },
+    "SR": {
+      "position_tv": 0.2036691367163168,
+      "position_accuracy": 0.9532,
+      "state_nll": 1.466612235729936,
+      "online_dim": 32,
+      "total_params": 3072,
+      "privileged_state": false
+    },
+    "PCA": {
+      "position_tv": 7.421290372366694e-16,
+      "position_accuracy": 0.9528,
+      "state_nll": 1.2634122256251423,
+      "online_dim": 32,
+      "total_params": 3072,
+      "privileged_state": false
+    },
+    "ObsOnly": {
+      "position_accuracy": 0.1532,
+      "state_nll": 3.166609764099121,
+      "brier_score": 0.019578513101671167,
+      "total_params": 384,
+      "model_type": "obs_only",
+      "online_dim": 8,
+      "privileged_state": false
+    },
+    "GRU": {
+      "position_accuracy": 0.4736,
+      "state_nll": 2.3754184246063232,
+      "brier_score": 0.01727286868356772,
+      "total_params": 18160,
+      "model_type": "gru",
+      "online_dim": 64,
+      "privileged_state": false
+    },
+    "BetaVAE": {
+      "position_tv": 0.8163850393043204,
+      "position_accuracy": 0.1628,
+      "state_nll": 2.418097121416446,
+      "total_params": 51788,
+      "online_dim": 32,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 6.14656138420105
+    },
+    "DeepSR": {
+      "position_tv": 0.0025211468254068363,
+      "position_tv_std": 0.015368301068978112,
+      "position_accuracy": 0.9792,
+      "state_nll": 0.5525219222014768,
+      "total_params": 54732,
+      "online_dim": 32,
+      "feature_dim": 32,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 8.640117883682251
+    }
+  },
+  {
+    "env": "open_grid",
+    "D": 64,
+    "seed": 42,
+    "n_states": 48,
+    "n_obs": 8,
+    "K_cscg": 12,
+    "k_lat": 12,
+    "CSCG_oracle": {
+      "position_accuracy": 0.9896,
+      "position_tv": 0.0,
+      "state_nll": 0.0,
+      "online_dim": "variable",
+      "total_params": 0,
+      "privileged_state": false
+    },
+    "UTR": {
+      "position_tv": 0.0005049063451730958,
+      "position_accuracy": 0.9884,
+      "state_nll": 0.04366179374294105,
+      "cscg_position_accuracy": 0.9968,
+      "utr_position_accuracy": 0.9968,
+      "online_dim": 128,
+      "total_params": 6144,
+      "privileged_state": false
+    },
+    "WBU-Belief": {
+      "position_tv": 0.7931212996296909,
+      "position_accuracy": 0.1928,
+      "state_nll": 2.0033009875956513,
+      "brier_score": 0.018096126932184486,
+      "online_dim": 128,
+      "total_params": 172556,
+      "latent_model_params": 0,
+      "updater_params": 172556,
+      "inference_time_ms": 0.4873313131004882,
+      "k_lat": 12,
+      "privileged_state": true,
+      "training_time_s": 8.070147514343262
+    },
+    "SR": {
+      "position_tv": 6.837804202880892e-16,
+      "position_accuracy": 0.9884,
+      "state_nll": 0.0438638783224056,
+      "online_dim": 128,
+      "total_params": 12288,
+      "privileged_state": false
+    },
+    "PCA": {
+      "position_tv": 7.950608910661185e-16,
+      "position_accuracy": 0.9884,
+      "state_nll": 0.04386387832240908,
+      "online_dim": 128,
+      "total_params": 12288,
+      "privileged_state": false
+    },
+    "ObsOnly": {
+      "position_accuracy": 0.1912,
+      "state_nll": 3.1452090740203857,
+      "brier_score": 0.019543746673919532,
+      "total_params": 384,
+      "model_type": "obs_only",
+      "online_dim": 8,
+      "privileged_state": false
+    },
+    "GRU": {
+      "position_accuracy": 0.4824,
+      "state_nll": 2.214059829711914,
+      "brier_score": 0.017024914011594682,
+      "total_params": 18160,
+      "model_type": "gru",
+      "online_dim": 64,
+      "privileged_state": false
+    },
+    "BetaVAE": {
+      "position_tv": 0.8035406898710264,
+      "position_accuracy": 0.2256,
+      "state_nll": 1.880819778496822,
+      "total_params": 88844,
+      "online_dim": 128,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 12.529415130615234
+    },
+    "DeepSR": {
+      "position_tv": 0.0011465871100282143,
+      "position_tv_std": 0.006954871746070002,
+      "position_accuracy": 0.9896,
+      "state_nll": 0.04914557251850702,
+      "total_params": 91788,
+      "online_dim": 128,
+      "feature_dim": 128,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 18.16989541053772
+    }
+  },
+  {
+    "env": "open_grid",
+    "D": 64,
+    "seed": 123,
+    "n_states": 48,
+    "n_obs": 8,
+    "K_cscg": 12,
+    "k_lat": 12,
+    "CSCG_oracle": {
+      "position_accuracy": 0.976,
+      "position_tv": 0.0,
+      "state_nll": 0.0,
+      "online_dim": "variable",
+      "total_params": 0,
+      "privileged_state": false
+    },
+    "UTR": {
+      "position_tv": 0.0004228442693732136,
+      "position_accuracy": 0.9712,
+      "state_nll": 0.6169189168870216,
+      "cscg_position_accuracy": 0.9712,
+      "utr_position_accuracy": 0.9712,
+      "online_dim": 128,
+      "total_params": 6144,
+      "privileged_state": false
+    },
+    "WBU-Belief": {
+      "position_tv": 0.8078285612717762,
+      "position_accuracy": 0.1728,
+      "state_nll": 2.4267431222891593,
+      "brier_score": 0.018386280645300793,
+      "online_dim": 128,
+      "total_params": 172556,
+      "latent_model_params": 0,
+      "updater_params": 172556,
+      "inference_time_ms": 0.7659111111254356,
+      "k_lat": 12,
+      "privileged_state": true,
+      "training_time_s": 9.291999816894531
+    },
+    "SR": {
+      "position_tv": 5.91486982309103e-16,
+      "position_accuracy": 0.9712,
+      "state_nll": 0.6165112583953928,
+      "online_dim": 128,
+      "total_params": 12288,
+      "privileged_state": false
+    },
+    "PCA": {
+      "position_tv": 7.346464736473793e-16,
+      "position_accuracy": 0.9712,
+      "state_nll": 0.616511258395393,
+      "online_dim": 128,
+      "total_params": 12288,
+      "privileged_state": false
+    },
+    "ObsOnly": {
+      "position_accuracy": 0.1452,
+      "state_nll": 3.150982141494751,
+      "brier_score": 0.019551452126065037,
+      "total_params": 384,
+      "model_type": "obs_only",
+      "online_dim": 8,
+      "privileged_state": false
+    },
+    "GRU": {
+      "position_accuracy": 0.5188,
+      "state_nll": 2.331824779510498,
+      "brier_score": 0.017252942876302406,
+      "total_params": 18160,
+      "model_type": "gru",
+      "online_dim": 64,
+      "privileged_state": false
+    },
+    "BetaVAE": {
+      "position_tv": 0.7990797832366998,
+      "position_accuracy": 0.1872,
+      "state_nll": 2.2783103109684615,
+      "total_params": 88844,
+      "online_dim": 128,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 9.1031653881073
+    },
+    "DeepSR": {
+      "position_tv": 0.0011062001434882151,
+      "position_tv_std": 0.0026086854678887064,
+      "position_accuracy": 0.9764,
+      "state_nll": 0.49513572283333696,
+      "total_params": 91788,
+      "online_dim": 128,
+      "feature_dim": 128,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 18.285425424575806
+    }
+  },
+  {
+    "env": "open_grid",
+    "D": 64,
+    "seed": 456,
+    "n_states": 48,
+    "n_obs": 8,
+    "K_cscg": 12,
+    "k_lat": 12,
+    "CSCG_oracle": {
+      "position_accuracy": 0.9792,
+      "position_tv": 0.0,
+      "state_nll": 0.0,
+      "online_dim": "variable",
+      "total_params": 0,
+      "privileged_state": false
+    },
+    "UTR": {
+      "position_tv": 0.0005802284043423482,
+      "position_accuracy": 0.9528,
+      "state_nll": 1.2708716627744272,
+      "cscg_position_accuracy": 0.9528,
+      "utr_position_accuracy": 0.9528,
+      "online_dim": 128,
+      "total_params": 6144,
+      "privileged_state": false
+    },
+    "WBU-Belief": {
+      "position_tv": 0.8160511559463018,
+      "position_accuracy": 0.1676,
+      "state_nll": 2.502599173712159,
+      "brier_score": 0.01855991326808317,
+      "online_dim": 128,
+      "total_params": 172556,
+      "latent_model_params": 0,
+      "updater_params": 172556,
+      "inference_time_ms": 0.4738323232323646,
+      "k_lat": 12,
+      "privileged_state": true,
+      "training_time_s": 10.143156051635742
+    },
+    "SR": {
+      "position_tv": 7.13807943472471e-16,
+      "position_accuracy": 0.9528,
+      "state_nll": 1.2634122256251417,
+      "online_dim": 128,
+      "total_params": 12288,
+      "privileged_state": false
+    },
+    "PCA": {
+      "position_tv": 7.421290372366694e-16,
+      "position_accuracy": 0.9528,
+      "state_nll": 1.2634122256251423,
+      "online_dim": 128,
+      "total_params": 12288,
+      "privileged_state": false
+    },
+    "ObsOnly": {
+      "position_accuracy": 0.1624,
+      "state_nll": 3.173640012741089,
+      "brier_score": 0.019579328092352227,
+      "total_params": 384,
+      "model_type": "obs_only",
+      "online_dim": 8,
+      "privileged_state": false
+    },
+    "GRU": {
+      "position_accuracy": 0.3876,
+      "state_nll": 2.6310386657714844,
+      "brier_score": 0.018021072893540133,
+      "total_params": 18160,
+      "model_type": "gru",
+      "online_dim": 64,
+      "privileged_state": false
+    },
+    "BetaVAE": {
+      "position_tv": 0.8171479761513097,
+      "position_accuracy": 0.1592,
+      "state_nll": 2.4097190989491137,
+      "total_params": 88844,
+      "online_dim": 128,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 10.531386852264404
+    },
+    "DeepSR": {
+      "position_tv": 0.001483609544976078,
+      "position_tv_std": 0.017101892271238983,
+      "position_accuracy": 0.9788,
+      "state_nll": 0.5535311281694903,
+      "total_params": 91788,
+      "online_dim": 128,
+      "feature_dim": 128,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 18.405768156051636
+    }
+  },
+  {
+    "env": "two_corridors",
+    "D": 16,
+    "seed": 42,
+    "n_states": 18,
+    "n_obs": 10,
+    "K_cscg": 2,
+    "k_lat": 2,
+    "CSCG_oracle": {
+      "position_accuracy": 0.6504,
+      "position_tv": 0.0,
+      "state_nll": 0.0,
+      "online_dim": "variable",
+      "total_params": 0,
+      "privileged_state": false
+    },
+    "UTR": {
+      "position_tv": 1.9328435428081177e-05,
+      "position_accuracy": 0.5616,
+      "state_nll": 7.01840052750906,
+      "cscg_position_accuracy": 0.5616,
+      "utr_position_accuracy": 0.5616,
+      "online_dim": 32,
+      "total_params": 320,
+      "privileged_state": false
+    },
+    "WBU-Belief": {
+      "position_tv": 0.1203508184419345,
+      "position_accuracy": 0.5596,
+      "state_nll": 5.352650223850289,
+      "brier_score": 0.034832852305800965,
+      "online_dim": 32,
+      "total_params": 96578,
+      "latent_model_params": 0,
+      "updater_params": 96578,
+      "inference_time_ms": 0.36380606064939813,
+      "k_lat": 2,
+      "privileged_state": true,
+      "training_time_s": 7.034222841262817
+    },
+    "SR": {
+      "position_tv": 1.374359402338017e-16,
+      "position_accuracy": 0.5616,
+      "state_nll": 7.01838412164076,
+      "online_dim": 32,
+      "total_params": 640,
+      "privileged_state": false
+    },
+    "PCA": {
+      "position_tv": 1.6557182110797215e-17,
+      "position_accuracy": 0.5616,
+      "state_nll": 7.01838412164076,
+      "online_dim": 32,
+      "total_params": 640,
+      "privileged_state": false
+    },
+    "ObsOnly": {
+      "position_accuracy": 0.5424,
+      "state_nll": 2.170602321624756,
+      "brier_score": 0.04616826579626618,
+      "total_params": 180,
+      "model_type": "obs_only",
+      "online_dim": 10,
+      "privileged_state": false
+    },
+    "GRU": {
+      "position_accuracy": 0.5744,
+      "state_nll": 1.242796540260315,
+      "brier_score": 0.03394806187029726,
+      "total_params": 16594,
+      "model_type": "gru",
+      "online_dim": 64,
+      "privileged_state": false
+    },
+    "BetaVAE": {
+      "position_tv": 0.12398981523870818,
+      "position_accuracy": 0.5492,
+      "state_nll": 5.351255058990921,
+      "total_params": 49730,
+      "online_dim": 32,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 10.18702244758606
+    },
+    "DeepSR": {
+      "position_tv": 0.0006241762158709167,
+      "position_tv_std": 0.00147994628616802,
+      "position_accuracy": 0.6504,
+      "state_nll": 5.248431818349005,
+      "total_params": 51650,
+      "online_dim": 32,
+      "feature_dim": 32,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 12.110064506530762
+    }
+  },
+  {
+    "env": "two_corridors",
+    "D": 16,
+    "seed": 123,
+    "n_states": 18,
+    "n_obs": 10,
+    "K_cscg": 2,
+    "k_lat": 2,
+    "CSCG_oracle": {
+      "position_accuracy": 0.6168,
+      "position_tv": 0.0,
+      "state_nll": 0.0,
+      "online_dim": "variable",
+      "total_params": 0,
+      "privileged_state": false
+    },
+    "UTR": {
+      "position_tv": 7.602149739737692e-05,
+      "position_accuracy": 0.6204,
+      "state_nll": 6.509686964556743,
+      "cscg_position_accuracy": 0.6204,
+      "utr_position_accuracy": 0.6204,
+      "online_dim": 32,
+      "total_params": 320,
+      "privileged_state": false
+    },
+    "WBU-Belief": {
+      "position_tv": 0.11700986361575194,
+      "position_accuracy": 0.5588,
+      "state_nll": 5.173825482122284,
+      "brier_score": 0.03477235480454258,
+      "online_dim": 32,
+      "total_params": 96578,
+      "latent_model_params": 0,
+      "updater_params": 96578,
+      "inference_time_ms": 0.24060808077179402,
+      "k_lat": 2,
+      "privileged_state": true,
+      "training_time_s": 11.84125804901123
+    },
+    "SR": {
+      "position_tv": 8.39902846360058e-17,
+      "position_accuracy": 0.6204,
+      "state_nll": 6.509658999715737,
+      "online_dim": 32,
+      "total_params": 640,
+      "privileged_state": false
+    },
+    "PCA": {
+      "position_tv": 1.589013918616378e-17,
+      "position_accuracy": 0.6204,
+      "state_nll": 6.509658999715737,
+      "online_dim": 32,
+      "total_params": 640,
+      "privileged_state": false
+    },
+    "ObsOnly": {
+      "position_accuracy": 0.5588,
+      "state_nll": 2.126399517059326,
+      "brier_score": 0.04573655322175887,
+      "total_params": 180,
+      "model_type": "obs_only",
+      "online_dim": 10,
+      "privileged_state": false
+    },
+    "GRU": {
+      "position_accuracy": 0.52,
+      "state_nll": 1.471506118774414,
+      "brier_score": 0.0366527224673104,
+      "total_params": 16594,
+      "model_type": "gru",
+      "online_dim": 64,
+      "privileged_state": false
+    },
+    "BetaVAE": {
+      "position_tv": 0.11659271610962105,
+      "position_accuracy": 0.5444,
+      "state_nll": 5.189991674374047,
+      "total_params": 49730,
+      "online_dim": 32,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 17.598530054092407
+    },
+    "DeepSR": {
+      "position_tv": 0.001411293352857947,
+      "position_tv_std": 0.0038919897630163088,
+      "position_accuracy": 0.6184,
+      "state_nll": 5.135881917689695,
+      "total_params": 51650,
+      "online_dim": 32,
+      "feature_dim": 32,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 42.86511540412903
+    }
+  },
+  {
+    "env": "two_corridors",
+    "D": 16,
+    "seed": 456,
+    "n_states": 18,
+    "n_obs": 10,
+    "K_cscg": 2,
+    "k_lat": 2,
+    "CSCG_oracle": {
+      "position_accuracy": 0.7064,
+      "position_tv": 0.0,
+      "state_nll": 0.0,
+      "online_dim": "variable",
+      "total_params": 0,
+      "privileged_state": false
+    },
+    "UTR": {
+      "position_tv": 4.718058538226852e-05,
+      "position_accuracy": 0.6564,
+      "state_nll": 3.3547162707779257,
+      "cscg_position_accuracy": 0.6564,
+      "utr_position_accuracy": 0.6564,
+      "online_dim": 32,
+      "total_params": 320,
+      "privileged_state": false
+    },
+    "WBU-Belief": {
+      "position_tv": 0.1554222278284481,
+      "position_accuracy": 0.6068,
+      "state_nll": 2.494764250462825,
+      "brier_score": 0.026645046236736226,
+      "online_dim": 32,
+      "total_params": 96578,
+      "latent_model_params": 0,
+      "updater_params": 96578,
+      "inference_time_ms": 0.15418686866677941,
+      "k_lat": 2,
+      "privileged_state": true,
+      "training_time_s": 12.51814341545105
+    },
+    "SR": {
+      "position_tv": 1.1052543143264964e-16,
+      "position_accuracy": 0.6564,
+      "state_nll": 3.3547125407064544,
+      "online_dim": 32,
+      "total_params": 640,
+      "privileged_state": false
+    },
+    "PCA": {
+      "position_tv": 2.001546002281281e-17,
+      "position_accuracy": 0.6564,
+      "state_nll": 3.3547125407064544,
+      "online_dim": 32,
+      "total_params": 640,
+      "privileged_state": false
+    },
+    "ObsOnly": {
+      "position_accuracy": 0.6288,
+      "state_nll": 2.026923179626465,
+      "brier_score": 0.044585644000136294,
+      "total_params": 180,
+      "model_type": "obs_only",
+      "online_dim": 10,
+      "privileged_state": false
+    },
+    "GRU": {
+      "position_accuracy": 0.646,
+      "state_nll": 1.1943014860153198,
+      "brier_score": 0.03220177728783643,
+      "total_params": 16594,
+      "model_type": "gru",
+      "online_dim": 64,
+      "privileged_state": false
+    },
+    "BetaVAE": {
+      "position_tv": 0.16020255468983832,
+      "position_accuracy": 0.526,
+      "state_nll": 2.5570994638773388,
+      "total_params": 49730,
+      "online_dim": 32,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 12.345388174057007
+    },
+    "DeepSR": {
+      "position_tv": 0.0015557933515123836,
+      "position_tv_std": 0.0035706220893056933,
+      "position_accuracy": 0.7052,
+      "state_nll": 2.380426129955787,
+      "total_params": 51650,
+      "online_dim": 32,
+      "feature_dim": 32,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 34.80083107948303
+    }
+  },
+  {
+    "env": "two_corridors",
+    "D": 64,
+    "seed": 42,
+    "n_states": 18,
+    "n_obs": 10,
+    "K_cscg": 2,
+    "k_lat": 2,
+    "CSCG_oracle": {
+      "position_accuracy": 0.6504,
+      "position_tv": 0.0,
+      "state_nll": 0.0,
+      "online_dim": "variable",
+      "total_params": 0,
+      "privileged_state": false
+    },
+    "UTR": {
+      "position_tv": 2.8594177308505475e-05,
+      "position_accuracy": 0.5616,
+      "state_nll": 7.01840354134078,
+      "cscg_position_accuracy": 0.5616,
+      "utr_position_accuracy": 0.5616,
+      "online_dim": 128,
+      "total_params": 1280,
+      "privileged_state": false
+    },
+    "WBU-Belief": {
+      "position_tv": 0.11922009130350554,
+      "position_accuracy": 0.5516,
+      "state_nll": 5.3519952710938306,
+      "brier_score": 0.03479709660947528,
+      "online_dim": 128,
+      "total_params": 170498,
+      "latent_model_params": 0,
+      "updater_params": 170498,
+      "inference_time_ms": 0.14293030299178108,
+      "k_lat": 2,
+      "privileged_state": true,
+      "training_time_s": 6.629297256469727
+    },
+    "SR": {
+      "position_tv": 1.374359402338017e-16,
+      "position_accuracy": 0.5616,
+      "state_nll": 7.01838412164076,
+      "online_dim": 128,
+      "total_params": 2560,
+      "privileged_state": false
+    },
+    "PCA": {
+      "position_tv": 1.6557182110797215e-17,
+      "position_accuracy": 0.5616,
+      "state_nll": 7.01838412164076,
+      "online_dim": 128,
+      "total_params": 2560,
+      "privileged_state": false
+    },
+    "ObsOnly": {
+      "position_accuracy": 0.5904,
+      "state_nll": 2.1045453548431396,
+      "brier_score": 0.045463361885389915,
+      "total_params": 180,
+      "model_type": "obs_only",
+      "online_dim": 10,
+      "privileged_state": false
+    },
+    "GRU": {
+      "position_accuracy": 0.5672,
+      "state_nll": 1.2686681747436523,
+      "brier_score": 0.034329774792926565,
+      "total_params": 16594,
+      "model_type": "gru",
+      "online_dim": 64,
+      "privileged_state": false
+    },
+    "BetaVAE": {
+      "position_tv": 0.1231260286413279,
+      "position_accuracy": 0.5492,
+      "state_nll": 5.351757571127801,
+      "total_params": 86786,
+      "online_dim": 128,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 29.78575897216797
+    },
+    "DeepSR": {
+      "position_tv": 0.0005555323991045453,
+      "position_tv_std": 0.0014552737926407098,
+      "position_accuracy": 0.6496,
+      "state_nll": 5.248487591699463,
+      "total_params": 88706,
+      "online_dim": 128,
+      "feature_dim": 128,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 37.81270933151245
+    }
+  },
+  {
+    "env": "two_corridors",
+    "D": 64,
+    "seed": 123,
+    "n_states": 18,
+    "n_obs": 10,
+    "K_cscg": 2,
+    "k_lat": 2,
+    "CSCG_oracle": {
+      "position_accuracy": 0.6168,
+      "position_tv": 0.0,
+      "state_nll": 0.0,
+      "online_dim": "variable",
+      "total_params": 0,
+      "privileged_state": false
+    },
+    "UTR": {
+      "position_tv": 2.8174845921359837e-05,
+      "position_accuracy": 0.6204,
+      "state_nll": 6.509679745045177,
+      "cscg_position_accuracy": 0.6204,
+      "utr_position_accuracy": 0.6204,
+      "online_dim": 128,
+      "total_params": 1280,
+      "privileged_state": false
+    },
+    "WBU-Belief": {
+      "position_tv": 0.11774297126992221,
+      "position_accuracy": 0.5408,
+      "state_nll": 5.172731436695982,
+      "brier_score": 0.0347477358225317,
+      "online_dim": 128,
+      "total_params": 170498,
+      "latent_model_params": 0,
+      "updater_params": 170498,
+      "inference_time_ms": 0.39303030306003006,
+      "k_lat": 2,
+      "privileged_state": true,
+      "training_time_s": 6.114517450332642
+    },
+    "SR": {
+      "position_tv": 8.39902846360058e-17,
+      "position_accuracy": 0.6204,
+      "state_nll": 6.509658999715737,
+      "online_dim": 128,
+      "total_params": 2560,
+      "privileged_state": false
+    },
+    "PCA": {
+      "position_tv": 1.589013918616378e-17,
+      "position_accuracy": 0.6204,
+      "state_nll": 6.509658999715737,
+      "online_dim": 128,
+      "total_params": 2560,
+      "privileged_state": false
+    },
+    "ObsOnly": {
+      "position_accuracy": 0.5504,
+      "state_nll": 2.0575878620147705,
+      "brier_score": 0.044992623092531485,
+      "total_params": 180,
+      "model_type": "obs_only",
+      "online_dim": 10,
+      "privileged_state": false
+    },
+    "GRU": {
+      "position_accuracy": 0.5056,
+      "state_nll": 1.4713233709335327,
+      "brier_score": 0.03680525528591718,
+      "total_params": 16594,
+      "model_type": "gru",
+      "online_dim": 64,
+      "privileged_state": false
+    },
+    "BetaVAE": {
+      "position_tv": 0.11993063335872571,
+      "position_accuracy": 0.5444,
+      "state_nll": 5.195562317155592,
+      "total_params": 86786,
+      "online_dim": 128,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 29.60144543647766
+    },
+    "DeepSR": {
+      "position_tv": 0.000498759621996263,
+      "position_tv_std": 0.0015640168184259625,
+      "position_accuracy": 0.6176,
+      "state_nll": 5.13623014771946,
+      "total_params": 88706,
+      "online_dim": 128,
+      "feature_dim": 128,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 32.42897391319275
+    }
+  },
+  {
+    "env": "two_corridors",
+    "D": 64,
+    "seed": 456,
+    "n_states": 18,
+    "n_obs": 10,
+    "K_cscg": 2,
+    "k_lat": 2,
+    "CSCG_oracle": {
+      "position_accuracy": 0.7064,
+      "position_tv": 0.0,
+      "state_nll": 0.0,
+      "online_dim": "variable",
+      "total_params": 0,
+      "privileged_state": false
+    },
+    "UTR": {
+      "position_tv": 1.5903998874620566e-05,
+      "position_accuracy": 0.6564,
+      "state_nll": 3.354712997904571,
+      "cscg_position_accuracy": 0.6564,
+      "utr_position_accuracy": 0.6564,
+      "online_dim": 128,
+      "total_params": 1280,
+      "privileged_state": false
+    },
+    "WBU-Belief": {
+      "position_tv": 0.15584299317490785,
+      "position_accuracy": 0.6056,
+      "state_nll": 2.494876290029604,
+      "brier_score": 0.026651148432607685,
+      "online_dim": 128,
+      "total_params": 170498,
+      "latent_model_params": 0,
+      "updater_params": 170498,
+      "inference_time_ms": 0.3572282828349441,
+      "k_lat": 2,
+      "privileged_state": true,
+      "training_time_s": 9.901521921157837
+    },
+    "SR": {
+      "position_tv": 1.1052543143264964e-16,
+      "position_accuracy": 0.6564,
+      "state_nll": 3.3547125407064544,
+      "online_dim": 128,
+      "total_params": 2560,
+      "privileged_state": false
+    },
+    "PCA": {
+      "position_tv": 2.001546002281281e-17,
+      "position_accuracy": 0.6564,
+      "state_nll": 3.3547125407064544,
+      "online_dim": 128,
+      "total_params": 2560,
+      "privileged_state": false
+    },
+    "ObsOnly": {
+      "position_accuracy": 0.5688,
+      "state_nll": 2.0558857917785645,
+      "brier_score": 0.04488461528293609,
+      "total_params": 180,
+      "model_type": "obs_only",
+      "online_dim": 10,
+      "privileged_state": false
+    },
+    "GRU": {
+      "position_accuracy": 0.6092,
+      "state_nll": 1.2087562084197998,
+      "brier_score": 0.03290276062928751,
+      "total_params": 16594,
+      "model_type": "gru",
+      "online_dim": 64,
+      "privileged_state": false
+    },
+    "BetaVAE": {
+      "position_tv": 0.16373772902659747,
+      "position_accuracy": 0.526,
+      "state_nll": 2.564730075761312,
+      "total_params": 86786,
+      "online_dim": 128,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 7.779693603515625
+    },
+    "DeepSR": {
+      "position_tv": 0.0008849791146333463,
+      "position_tv_std": 0.0018544475049305758,
+      "position_accuracy": 0.7084,
+      "state_nll": 2.3804101821917576,
+      "total_params": 88706,
+      "online_dim": 128,
+      "feature_dim": 128,
+      "n_test_steps": 2500,
+      "privileged_state": false,
+      "training_time_s": 21.050823211669922
+    }
+  }
+]

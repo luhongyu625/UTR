@@ -1,0 +1,26 @@
+{
+  "subject": "Curie",
+  "day": "20",
+  "phase": "NMTS",
+  "region": "CA1",
+  "region_group": "HPC",
+  "n_units": 133,
+  "n_bins": 5090,
+  "sanity_cos_h_hp": 0.001514824887234125,
+  "n_immo_onsets": 98,
+  "n_center_crossings": 285,
+  "full_period": {
+    "rho_h": 0.002256456032698935,
+    "rho_hp": 0.0,
+    "delta_rho": -0.002256456032698935
+  },
+  "immo_onset": null,
+  "center_crossing": {
+    "rho_h": 0.22033800268690235,
+    "rho_hp": 0.0,
+    "delta_rho": -0.22033800268690235,
+    "n_events": 284
+  },
+  "elapsed_sec": 89.17808294296265,
+  "status": "ok"
+}

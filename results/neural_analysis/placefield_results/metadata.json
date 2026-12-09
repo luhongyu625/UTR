@@ -1,0 +1,18 @@
+{
+  "data": "hc-6/Fiv",
+  "sessions": [
+    1,
+    2
+  ],
+  "n_neurons": 28,
+  "n_bins": 12795,
+  "bin_width_s": 0.25,
+  "D": 32,
+  "K": 8,
+  "n_spatial_bins": [
+    15,
+    15
+  ],
+  "spike_events_total": 54999,
+  "active_bins_pct": 56.348262650284056
+}

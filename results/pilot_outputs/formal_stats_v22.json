@@ -1,0 +1,82 @@
+{
+  "n_total": 37,
+  "n_mts": 20,
+  "n_nmts": 17,
+  "n_pass_mts": 12,
+  "n_pass_nmts": 13,
+  "observed_diff": 0.01576742111713041,
+  "mixed_effects": {
+    "available": true,
+    "phase_coef": 0.08389791335280558,
+    "phase_se": 0.023791647074659632,
+    "phase_p_two": 0.0004213137970297824,
+    "phase_p_one": 0.0002106568985148912,
+    "phase_ci_low": 0.03726714195358497,
+    "phase_ci_high": 0.1305286847520262
+  },
+  "ols": {
+    "phase_coef": 0.08389791335280554,
+    "phase_se": 0.05144617686413723,
+    "phase_p_two": 0.11244356914560967,
+    "phase_p_one": 0.056221784572804835,
+    "phase_ci_low": -0.020770120472565892,
+    "phase_ci_high": 0.18856594717817698
+  },
+  "permutation": {
+    "n_iter": 10000,
+    "observed_diff": 0.01576742111713041,
+    "p_two": 0.6766,
+    "p_one": 0.339,
+    "null_ci_low": -0.06648175276270396,
+    "null_ci_high": 0.0674618555349059
+  },
+  "bootstrap": {
+    "n_iter": 10000,
+    "mts_mean": 0.020045544056860955,
+    "mts_ci_low": -0.03574357990458215,
+    "mts_ci_high": 0.06872869705409432,
+    "nmts_mean": 0.035473415230151836,
+    "nmts_ci_low": 0.0005418143516585307,
+    "nmts_ci_high": 0.08180378463858567,
+    "diff_mean": 0.015427871173290881,
+    "diff_ci_low": -0.04727856965966968,
+    "diff_ci_high": 0.08584196271753622,
+    "p_nmts_gt_mts": 0.6623
+  },
+  "nonparametric": {
+    "mannwhitney_u": 179.0,
+    "mannwhitney_p_one": 0.39779955186379357,
+    "ks_d": 0.2647058823529412,
+    "ks_p": 0.44164355829007373,
+    "welch_t": 0.45552196540787676,
+    "welch_p_one": 0.32580839607523093
+  },
+  "pass_only_supplement": {
+    "n_pass_mts": 12,
+    "n_pass_nmts": 13,
+    "mts_mean": 0.08297524690865281,
+    "nmts_mean": 0.05903209830396179,
+    "mannwhitney_p_one": 0.8788879730040173,
+    "bootstrap_diff_mean": -0.023761269103158043,
+    "bootstrap_ci_low": -0.0815833206299357,
+    "bootstrap_ci_high": 0.04073447959747591
+  },
+  "anticircularity": {
+    "mts_mean": 0.04645191127551973,
+    "nmts_mean": 0.05986790228751705,
+    "mannwhitney_p_one": 0.27616111669963594,
+    "bootstrap_diff_mean": 0.013596918612236397,
+    "bootstrap_ci_low": -0.035470690446459965,
+    "bootstrap_ci_high": 0.06723010152457704
+  },
+  "conclusion": {
+    "primary_hypothesis": "NMTS Δρ_diff > MTS Δρ_diff",
+    "permutation_p_one": 0.339,
+    "bootstrap_p_nmts_gt_mts": 0.6623,
+    "mannwhitney_p_one": 0.39779955186379357,
+    "effect_size": 0.01576742111713041,
+    "bootstrap_ci_low": -0.04727856965966968,
+    "bootstrap_ci_high": 0.08584196271753622,
+    "significant": false
+  }
+}

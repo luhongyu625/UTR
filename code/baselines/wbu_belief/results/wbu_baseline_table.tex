@@ -1,0 +1,72 @@
+\begin{table}[htbp]
+\centering
+\caption{Baseline comparison: Position accuracy and TV across environments. Mean $\pm$ std over 3 seeds.}
+\label{tab:wbu_baseline}
+\small
+\begin{tabular}{ll|cc|cc}
+\toprule
+Environment & Method & Pos. Acc $\uparrow$ & Pos. TV $\downarrow$ & NLL $\downarrow$ & Params \\
+\midrule
+Open Grid (D=16) & CSCG (Oracle) & $0.982 \pm 0.006$ & $0.0000$ & $0.000$ & - \\
+Open Grid (D=16) & UTR (Ours) & $0.971 \pm 0.014$ & $0.0045$ & $0.649$ & 1536 \\
+Open Grid (D=16) & WBU-Belief & $0.182 \pm 0.009$ & $0.8055$ & $2.293$ & 98636 \\
+Open Grid (D=16) & Deep SR & $0.982 \pm 0.006$ & $0.0017$ & $0.365$ & 54732 \\
+Open Grid (D=16) & $\beta$-VAE & $0.187 \pm 0.021$ & $0.8059$ & $2.193$ & 51788 \\
+Open Grid (D=16) & SR & $0.964 \pm 0.024$ & $0.2025$ & $0.852$ & 3072 \\
+Open Grid (D=16) & PCA & $0.971 \pm 0.015$ & $0.0000$ & $0.641$ & 3072 \\
+Open Grid (D=16) & Obs-only MLP & $0.156 \pm 0.002$ & - & $3.139$ & 384 \\
+Open Grid (D=16) & GRU Predictor & $0.486 \pm 0.010$ & - & $2.327$ & 18160 \\
+\midrule
+Open Grid (D=64) & CSCG (Oracle) & $0.982 \pm 0.006$ & $0.0000$ & $0.000$ & - \\
+Open Grid (D=64) & UTR (Ours) & $0.971 \pm 0.015$ & $0.0005$ & $0.644$ & 6144 \\
+Open Grid (D=64) & WBU-Belief & $0.178 \pm 0.011$ & $0.8057$ & $2.311$ & 172556 \\
+Open Grid (D=64) & Deep SR & $0.982 \pm 0.006$ & $0.0012$ & $0.366$ & 91788 \\
+Open Grid (D=64) & $\beta$-VAE & $0.191 \pm 0.027$ & $0.8066$ & $2.190$ & 88844 \\
+Open Grid (D=64) & SR & $0.971 \pm 0.015$ & $0.0000$ & $0.641$ & 12288 \\
+Open Grid (D=64) & PCA & $0.971 \pm 0.015$ & $0.0000$ & $0.641$ & 12288 \\
+Open Grid (D=64) & Obs-only MLP & $0.166 \pm 0.019$ & - & $3.157$ & 384 \\
+Open Grid (D=64) & GRU Predictor & $0.463 \pm 0.055$ & - & $2.392$ & 18160 \\
+\midrule
+Two Corridors (D=16) & CSCG (Oracle) & $0.658 \pm 0.037$ & $0.0000$ & $0.000$ & - \\
+Two Corridors (D=16) & UTR (Ours) & $0.613 \pm 0.039$ & $0.0000$ & $5.628$ & 320 \\
+Two Corridors (D=16) & WBU-Belief & $0.575 \pm 0.022$ & $0.1309$ & $4.340$ & 96578 \\
+Two Corridors (D=16) & Deep SR & $0.658 \pm 0.036$ & $0.0012$ & $4.255$ & 51650 \\
+Two Corridors (D=16) & $\beta$-VAE & $0.540 \pm 0.010$ & $0.1336$ & $4.366$ & 49730 \\
+Two Corridors (D=16) & SR & $0.613 \pm 0.039$ & $0.0000$ & $5.628$ & 640 \\
+Two Corridors (D=16) & PCA & $0.613 \pm 0.039$ & $0.0000$ & $5.628$ & 640 \\
+Two Corridors (D=16) & Obs-only MLP & $0.577 \pm 0.037$ & - & $2.108$ & 180 \\
+Two Corridors (D=16) & GRU Predictor & $0.580 \pm 0.052$ & - & $1.303$ & 16594 \\
+\midrule
+Two Corridors (D=64) & CSCG (Oracle) & $0.658 \pm 0.037$ & $0.0000$ & $0.000$ & - \\
+Two Corridors (D=64) & UTR (Ours) & $0.613 \pm 0.039$ & $0.0000$ & $5.628$ & 1280 \\
+Two Corridors (D=64) & WBU-Belief & $0.566 \pm 0.028$ & $0.1309$ & $4.340$ & 170498 \\
+Two Corridors (D=64) & Deep SR & $0.659 \pm 0.038$ & $0.0006$ & $4.255$ & 88706 \\
+Two Corridors (D=64) & $\beta$-VAE & $0.540 \pm 0.010$ & $0.1356$ & $4.371$ & 86786 \\
+Two Corridors (D=64) & SR & $0.613 \pm 0.039$ & $0.0000$ & $5.628$ & 2560 \\
+Two Corridors (D=64) & PCA & $0.613 \pm 0.039$ & $0.0000$ & $5.628$ & 2560 \\
+Two Corridors (D=64) & Obs-only MLP & $0.570 \pm 0.016$ & - & $2.073$ & 180 \\
+Two Corridors (D=64) & GRU Predictor & $0.561 \pm 0.043$ & - & $1.316$ & 16594 \\
+\midrule
+Wall Maze (D=16) & CSCG (Oracle) & $0.979 \pm 0.016$ & $0.0000$ & $0.000$ & - \\
+Wall Maze (D=16) & UTR (Ours) & $0.982 \pm 0.011$ & $0.0016$ & $0.394$ & 1024 \\
+Wall Maze (D=16) & WBU-Belief & $0.189 \pm 0.018$ & $0.7933$ & $2.221$ & 97608 \\
+Wall Maze (D=16) & Deep SR & $0.979 \pm 0.015$ & $0.0012$ & $0.454$ & 53192 \\
+Wall Maze (D=16) & $\beta$-VAE & $0.203 \pm 0.031$ & $0.7905$ & $2.161$ & 50760 \\
+Wall Maze (D=16) & SR & $0.965 \pm 0.023$ & $0.1126$ & $0.517$ & 2048 \\
+Wall Maze (D=16) & PCA & $0.982 \pm 0.011$ & $0.0000$ & $0.392$ & 2048 \\
+Wall Maze (D=16) & Obs-only MLP & $0.157 \pm 0.010$ & - & $2.991$ & 320 \\
+Wall Maze (D=16) & GRU Predictor & $0.426 \pm 0.036$ & - & $2.244$ & 17640 \\
+\midrule
+Wall Maze (D=64) & CSCG (Oracle) & $0.979 \pm 0.016$ & $0.0000$ & $0.000$ & - \\
+Wall Maze (D=64) & UTR (Ours) & $0.982 \pm 0.010$ & $0.0008$ & $0.404$ & 4096 \\
+Wall Maze (D=64) & WBU-Belief & $0.192 \pm 0.024$ & $0.7932$ & $2.226$ & 171528 \\
+Wall Maze (D=64) & Deep SR & $0.979 \pm 0.015$ & $0.0014$ & $0.454$ & 90248 \\
+Wall Maze (D=64) & $\beta$-VAE & $0.203 \pm 0.029$ & $0.7901$ & $2.161$ & 87816 \\
+Wall Maze (D=64) & SR & $0.982 \pm 0.011$ & $0.0000$ & $0.392$ & 8192 \\
+Wall Maze (D=64) & PCA & $0.982 \pm 0.011$ & $0.0000$ & $0.392$ & 8192 \\
+Wall Maze (D=64) & Obs-only MLP & $0.196 \pm 0.001$ & - & $2.944$ & 320 \\
+Wall Maze (D=64) & GRU Predictor & $0.431 \pm 0.042$ & - & $2.247$ & 17640 \\
+\midrule
+\bottomrule
+\end{tabular}
+\end{table}

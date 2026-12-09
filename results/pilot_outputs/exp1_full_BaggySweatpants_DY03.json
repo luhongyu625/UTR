@@ -1,0 +1,31 @@
+{
+  "subject": "BaggySweatpants",
+  "day": "03",
+  "phase": "MTS",
+  "region": "MEC",
+  "region_group": "MEC",
+  "n_units": 224,
+  "n_bins": 4300,
+  "sanity_cos_h_hp": 0.43127842180834725,
+  "n_immo_onsets": 93,
+  "n_center_crossings": 197,
+  "full_period": {
+    "rho_h": -0.005390508526205644,
+    "rho_hp": -0.002949418333685844,
+    "delta_rho": 0.0024410901925198
+  },
+  "immo_onset": {
+    "rho_h": 0.23266038433405578,
+    "rho_hp": 0.19281917458505143,
+    "delta_rho": -0.03984120974900435,
+    "n_events": 93
+  },
+  "center_crossing": {
+    "rho_h": 0.2190112211262977,
+    "rho_hp": 0.267581234373256,
+    "delta_rho": 0.04857001324695828,
+    "n_events": 195
+  },
+  "elapsed_sec": 66.93149065971375,
+  "status": "ok"
+}

@@ -1,0 +1,358 @@
+{
+  "n_sessions": 61,
+  "n_subjects": 6,
+  "subjects": [
+    "AppleBottom",
+    "BaggySweatpants",
+    "Curie",
+    "Franklin",
+    "Lamarr",
+    "StickPin"
+  ],
+  "regions": {
+    "MEC": 33,
+    "HPC": 28
+  },
+  "phases": {
+    "MTS": 32,
+    "NMTS": 29
+  },
+  "mixed_effects": {
+    "mixed_effects_full": {
+      "summary": "             Mixed Linear Model Regression Results\n===============================================================\nModel:             MixedLM  Dependent Variable:  delta_rho_diff\nNo. Observations:  61       Method:              REML          \nNo. Groups:        6        Scale:               0.0054        \nMin. group size:   6        Log-Likelihood:      62.1585       \nMax. group size:   20       Converged:           No            \nMean group size:   10.2                                        \n---------------------------------------------------------------\n                     Coef.  Std.Err.   z    P>|z| [0.025 0.975]\n---------------------------------------------------------------\nIntercept             0.015    0.020  0.746 0.456 -0.024  0.053\nphase_num             0.066    0.026  2.561 0.010  0.015  0.116\nregion_num            0.027    0.029  0.960 0.337 -0.029  0.084\nphase_num:region_num -0.084    0.038 -2.203 0.028 -0.158 -0.009\nGroup Var             0.000    0.007                           \n===============================================================\n",
+      "params": {
+        "Intercept": 0.014631373879603369,
+        "phase_num": 0.06582069379692172,
+        "region_num": 0.0274727098779124,
+        "phase_num:region_num": -0.08380261385656143,
+        "Group Var": 0.02718444903637496
+      },
+      "pvalues": {
+        "Intercept": 0.4557047851223328,
+        "phase_num": 0.010444714828203054,
+        "region_num": 0.3371032414098446,
+        "phase_num:region_num": 0.027615199987080476,
+        "Group Var": 0.7602182046619527
+      },
+      "conf_int": {
+        "0": {
+          "Intercept": -0.02381278705725626,
+          "phase_num": 0.015442367015192353,
+          "region_num": -0.028621951083979538,
+          "phase_num:region_num": -0.15836990153758188,
+          "Group Var": -0.1473946575145378
+        },
+        "1": {
+          "Intercept": 0.053075534816463,
+          "phase_num": 0.11619902057865109,
+          "region_num": 0.08356737083980434,
+          "phase_num:region_num": -0.009235326175540987,
+          "Group Var": 0.20176355558728773
+        }
+      },
+      "n_obs": 61,
+      "n_groups": 61
+    },
+    "interaction_p": 0.027615199987080476,
+    "interaction_beta": -0.08380261385656143,
+    "ols": {
+      "summary": "                            OLS Regression Results                            \n==============================================================================\nDep. Variable:         delta_rho_diff   R-squared:                       0.110\nModel:                            OLS   Adj. R-squared:                  0.064\nMethod:                 Least Squares   F-statistic:                     2.357\nDate:                Sat, 18 Jul 2026   Prob (F-statistic):             0.0813\nTime:                        21:51:46   Log-Likelihood:                 74.278\nNo. Observations:                  61   AIC:                            -140.6\nDf Residuals:                      57   BIC:                            -132.1\nDf Model:                           3                                         \nCovariance Type:            nonrobust                                         \n===============================================================================\n                  coef    std err          t      P>|t|      [0.025      0.975]\n-------------------------------------------------------------------------------\nconst           0.0161      0.018      0.898      0.373      -0.020       0.052\nphase_num       0.0651      0.026      2.525      0.014       0.013       0.117\nregion_num      0.0291      0.026      1.109      0.272      -0.023       0.082\ninteraction    -0.0826      0.038     -2.167      0.034      -0.159      -0.006\n==============================================================================\nOmnibus:                       17.804   Durbin-Watson:                   2.106\nProb(Omnibus):                  0.000   Jarque-Bera (JB):               22.966\nSkew:                           1.164   Prob(JB):                     1.03e-05\nKurtosis:                       4.902   Cond. No.                         6.49\n==============================================================================\n\nNotes:\n[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.",
+      "params": {
+        "const": 0.01612860632676873,
+        "phase_num": 0.06513811028437687,
+        "region_num": 0.02910395615231997,
+        "interaction": -0.0826152760520827
+      },
+      "pvalues": {
+        "const": 0.37309237456787236,
+        "phase_num": 0.014389922845446034,
+        "region_num": 0.2720302118966357,
+        "interaction": 0.0344335250640124
+      },
+      "n_obs": 61
+    }
+  },
+  "permutation": {
+    "observed_interaction": 0.08261527605208271,
+    "p_value": 0.0284,
+    "n_permutations": 10000,
+    "perm_mean": -0.0019301245770049682,
+    "perm_std": 0.03800433646929587,
+    "perm_95ci": [
+      -0.07546654504821296,
+      0.07204675458237755
+    ]
+  },
+  "bootstrap": {
+    "mean": 0.08639196910794092,
+    "ci_low": 0.06760317578264997,
+    "ci_high": 0.11203708373129886,
+    "n_bootstrap": 10000,
+    "p_positive": 1.0
+  },
+  "mechanism": {
+    "H_T": {
+      "mts_mean": 5.050517168203936,
+      "nmts_mean": 5.286567823321631,
+      "mannwhitney_p": 4.153160471916242e-05,
+      "n_mts": 32,
+      "n_nmts": 29
+    },
+    "H_bt": {
+      "mts_mean": 0.9652748639390707,
+      "nmts_mean": 0.8734583011808039,
+      "mannwhitney_p": 0.05856513384762926,
+      "n_mts": 32,
+      "n_nmts": 29
+    },
+    "H_T_MEC_MTS": {
+      "mean": 5.092321089227902,
+      "std": 0.2569496105569502,
+      "n": 17
+    },
+    "H_T_MEC_NMTS": {
+      "mean": 5.259456691053065,
+      "std": 0.20928114632206712,
+      "n": 16
+    },
+    "H_T_HPC_MTS": {
+      "mean": 5.003139391043442,
+      "std": 0.19492409515072992,
+      "n": 15
+    },
+    "H_T_HPC_NMTS": {
+      "mean": 5.319935370729096,
+      "std": 0.1388598088097187,
+      "n": 13
+    }
+  },
+  "subject_level": {
+    "subject_level_table": [
+      {
+        "subject": "AppleBottom",
+        "region": "MEC",
+        "phase": "MTS",
+        "mean": -0.02864037903888182,
+        "std": 0.11409648040623858,
+        "count": 3
+      },
+      {
+        "subject": "AppleBottom",
+        "region": "MEC",
+        "phase": "NMTS",
+        "mean": 0.032800198468725734,
+        "std": 0.042604687670678924,
+        "count": 3
+      },
+      {
+        "subject": "BaggySweatpants",
+        "region": "MEC",
+        "phase": "MTS",
+        "mean": 0.030156226572037037,
+        "std": 0.06505774953648455,
+        "count": 10
+      },
+      {
+        "subject": "BaggySweatpants",
+        "region": "MEC",
+        "phase": "NMTS",
+        "mean": 0.08929967702831143,
+        "std": 0.11092403068596511,
+        "count": 7
+      },
+      {
+        "subject": "Curie",
+        "region": "HPC",
+        "phase": "MTS",
+        "mean": 0.0017775108251630422,
+        "std": 0.014940507936760746,
+        "count": 3
+      },
+      {
+        "subject": "Curie",
+        "region": "HPC",
+        "phase": "NMTS",
+        "mean": -0.010612147480544239,
+        "std": 0.03764699150322764,
+        "count": 3
+      },
+      {
+        "subject": "Franklin",
+        "region": "HPC",
+        "phase": "MTS",
+        "mean": 0.06274759597900241,
+        "std": 0.08197032576948633,
+        "count": 10
+      },
+      {
+        "subject": "Franklin",
+        "region": "HPC",
+        "phase": "NMTS",
+        "mean": 0.03926565996896098,
+        "std": 0.060247976823234746,
+        "count": 10
+      },
+      {
+        "subject": "Lamarr",
+        "region": "HPC",
+        "phase": "MTS",
+        "mean": 0.022839972460408652,
+        "std": 0.026636747542342125,
+        "count": 2
+      },
+      {
+        "subject": "Lamarr",
+        "region": "MEC",
+        "phase": "MTS",
+        "mean": 0.0363946527420347,
+        "std": NaN,
+        "count": 1
+      },
+      {
+        "subject": "Lamarr",
+        "region": "MEC",
+        "phase": "NMTS",
+        "mean": 0.08386652200466994,
+        "std": 0.13138153719803727,
+        "count": 3
+      },
+      {
+        "subject": "StickPin",
+        "region": "MEC",
+        "phase": "MTS",
+        "mean": 0.007383508736436295,
+        "std": 0.017159789199822435,
+        "count": 3
+      },
+      {
+        "subject": "StickPin",
+        "region": "MEC",
+        "phase": "NMTS",
+        "mean": 0.10838985505332084,
+        "std": 0.05051454806358282,
+        "count": 3
+      }
+    ],
+    "subject_nmts_minus_mts": [
+      {
+        "subject": "AppleBottom",
+        "region": "MEC",
+        "mts_mean": -0.02864037903888182,
+        "nmts_mean": 0.032800198468725734,
+        "nmts_minus_mts": 0.06144057750760755
+      },
+      {
+        "subject": "BaggySweatpants",
+        "region": "MEC",
+        "mts_mean": 0.030156226572037037,
+        "nmts_mean": 0.08929967702831143,
+        "nmts_minus_mts": 0.05914345045627439
+      },
+      {
+        "subject": "Curie",
+        "region": "HPC",
+        "mts_mean": 0.0017775108251630422,
+        "nmts_mean": -0.010612147480544239,
+        "nmts_minus_mts": -0.01238965830570728
+      },
+      {
+        "subject": "Franklin",
+        "region": "HPC",
+        "mts_mean": 0.06274759597900241,
+        "nmts_mean": 0.03926565996896098,
+        "nmts_minus_mts": -0.023481936010041428
+      },
+      {
+        "subject": "Lamarr",
+        "region": "MEC",
+        "mts_mean": 0.0363946527420347,
+        "nmts_mean": 0.08386652200466994,
+        "nmts_minus_mts": 0.04747186926263525
+      },
+      {
+        "subject": "StickPin",
+        "region": "MEC",
+        "mts_mean": 0.007383508736436295,
+        "nmts_mean": 0.10838985505332084,
+        "nmts_minus_mts": 0.10100634631688454
+      }
+    ],
+    "subject_level_test": {
+      "mec_diffs": [
+        0.06144057750760755,
+        0.05914345045627439,
+        0.04747186926263525,
+        0.10100634631688454
+      ],
+      "hpc_diffs": [
+        -0.01238965830570728,
+        -0.023481936010041428
+      ],
+      "mec_mean": 0.06726556088585044,
+      "hpc_mean": -0.017935797157874356,
+      "n_mec": 4,
+      "n_hpc": 2,
+      "mannwhitney_u": 8.0,
+      "mannwhitney_p": 0.06666666666666667,
+      "interpretation": "No significant difference"
+    }
+  },
+  "v22_vs_v23": {
+    "v22_sessions": 37,
+    "v23_sessions": 61,
+    "v22_subjects": [
+      "Franklin",
+      "BaggySweatpants"
+    ],
+    "v23_subjects": [
+      "Franklin",
+      "Lamarr",
+      "Curie",
+      "BaggySweatpants",
+      "AppleBottom",
+      "StickPin"
+    ],
+    "v22_interaction_p": 0.0004,
+    "v23_interaction_p": 0.027615199987080476,
+    "v23_interaction_beta": -0.08380261385656143,
+    "v23_permutation_p": 0.0284,
+    "v23_bootstrap_ci": [
+      0.06760317578264997,
+      0.11203708373129886
+    ],
+    "decoupled": true
+  },
+  "conclusion": "The phase x region interaction remains significant across multiple subjects — can be upgraded from 'phase x recorded-region/subject' to 'phase x region'",
+  "dataframe_summary": {
+    "by_region_phase": [
+      {
+        "region": "HPC",
+        "phase": "MTS",
+        "mean": 0.0452325624790887,
+        "std": 0.07139618204003287,
+        "count": 15
+      },
+      {
+        "region": "HPC",
+        "phase": "NMTS",
+        "mean": 0.027755396711382854,
+        "std": 0.05862595222017822,
+        "count": 13
+      },
+      {
+        "region": "MEC",
+        "phase": "MTS",
+        "mean": 0.01612860632676874,
+        "std": 0.067702565344711,
+        "count": 17
+      },
+      {
+        "region": "MEC",
+        "phase": "NMTS",
+        "mean": 0.0812667166111456,
+        "std": 0.09194447537691428,
+        "count": 16
+      }
+    ]
+  }
+}

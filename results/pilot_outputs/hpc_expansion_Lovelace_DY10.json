@@ -1,0 +1,53 @@
+{
+  "subject": "Lovelace",
+  "day": "10",
+  "phase": "MTS",
+  "n_bins": 4969,
+  "sanity_cos_h_hp": 0.10096876221436507,
+  "n_immo_onsets": 122,
+  "n_center_crossings": 284,
+  "region_counts": {
+    "CA3": 53,
+    "DG": 127,
+    "CA1": 156,
+    "Other": 142
+  },
+  "status": "ok",
+  "regions": {
+    "HPC": {
+      "n_units": 336,
+      "full_period": {
+        "rho_h": -0.011970183747568575,
+        "rho_hp": -0.0032859097633420823,
+        "delta_rho": 0.008684273984226493
+      },
+      "exp2_rebind": {
+        "delta_rho_immo": 0.13501530544736104,
+        "delta_rho_move": 0.022524094364586703,
+        "delta_rho_diff": 0.11249121108277434,
+        "rho_h_immo": 0.021626709570672982,
+        "rho_hp_immo": 0.15664201501803401,
+        "rho_h_move": -0.009160237897462063,
+        "rho_hp_move": 0.013363856467124641,
+        "ac_delta_rho_diff": 0.13448453184677717,
+        "ac_ci_low": 0.09042450985432045,
+        "ac_ci_high": 0.1656280546116307,
+        "n_immo": 300,
+        "n_move": 300
+      },
+      "immo_onset": {
+        "rho_h": 0.20756968753056443,
+        "rho_hp": 0.27164483907904957,
+        "delta_rho": 0.06407515154848514,
+        "n_events": 122
+      },
+      "center_crossing": {
+        "rho_h": 0.14950604837831885,
+        "rho_hp": 0.37018169528302947,
+        "delta_rho": 0.22067564690471062,
+        "n_events": 283
+      }
+    }
+  },
+  "elapsed_sec": 82.73176670074463
+}

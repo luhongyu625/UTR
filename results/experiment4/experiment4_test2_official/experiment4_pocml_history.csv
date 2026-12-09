@@ -1,0 +1,6 @@
+epoch,train_next_obs_acc,train_next_obs_conf,train_next_obs_nll,environment,D
+0,,,,wall_aliased_maze,32
+1,,,,wall_aliased_maze,32
+2,,,,wall_aliased_maze,32
+3,,,,wall_aliased_maze,32
+4,,,,wall_aliased_maze,32

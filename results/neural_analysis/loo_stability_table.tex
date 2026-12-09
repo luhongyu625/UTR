@@ -1,0 +1,24 @@
+\begin{table}[ht]
+\centering
+\caption{Leave-one-subject-out stability analysis for the Phase $\times$ Region interaction.}
+\label{tab:loo}
+\begin{tabular}{lccccccc}
+\toprule
+Excluded & Region & $n$ & $n$ & $\hat{\beta}_3$ & $p$ & $R^2$ & Dir.\\
+Subject & & dropped & remaining & & & & preserved\\
+\midrule
+None (full) & --- & 0 & 61 & -0.083 & 0.034 & 0.110 & --- \\
+AppleBottom & MEC & 6 & 55 & -0.085 & 0.031 & 0.125 & \checkmark \\
+BaggySweatpants & MEC & 17 & 44 & -0.096 & 0.026 & 0.121 & \checkmark \\
+Curie & HPC & 6 & 55 & -0.082 & 0.053 & 0.110 & \checkmark \\
+Franklin & HPC & 20 & 41 & -0.086 & 0.154 & 0.193 & \checkmark \\
+Lamarr & HPC & 6 & 55 & -0.088 & 0.023 & 0.111 & \checkmark \\
+StickPin & MEC & 6 & 55 & -0.077 & 0.063 & 0.076 & \checkmark \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}
+\small
+\item $\hat{\beta}_3$ is the OLS estimate of the Phase $\times$ Region interaction coefficient. ``Dir.\ preserved'' indicates whether the sign of $\hat{\beta}_3$ matches the full-model estimate ($-$). $^{\dagger}$Mixed-effects model did not converge; OLS estimates reported.
+\item Effect sizes (full model): Partial $\eta^2 = 0.076$, Cohen's $f^2 = 0.082$, Marginal $R^2 = 0.106$ (LMM).
+\end{tablenotes}
+\end{table}

@@ -1,0 +1,1442 @@
+{
+  "wall_maze_D16": {
+    "CSCG_oracle_position_tv_mean": 0.0,
+    "CSCG_oracle_position_tv_std": 0.0,
+    "CSCG_oracle_position_tv_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "CSCG_oracle_position_accuracy_mean": 0.9794666666666667,
+    "CSCG_oracle_position_accuracy_std": 0.01574914459758229,
+    "CSCG_oracle_position_accuracy_values": [
+      0.9816,
+      0.9592,
+      0.9976
+    ],
+    "CSCG_oracle_state_nll_mean": 0.0,
+    "CSCG_oracle_state_nll_std": 0.0,
+    "CSCG_oracle_state_nll_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "CSCG_oracle_total_params_mean": 0.0,
+    "CSCG_oracle_total_params_std": 0.0,
+    "CSCG_oracle_total_params_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "UTR_position_tv_mean": 0.0016309487203080694,
+    "UTR_position_tv_std": 0.0003830570342647422,
+    "UTR_position_tv_values": [
+      0.002142367913488044,
+      0.0012205237596300004,
+      0.0015299544878061638
+    ],
+    "UTR_position_accuracy_mean": 0.9824,
+    "UTR_position_accuracy_std": 0.01075298408194986,
+    "UTR_position_accuracy_values": [
+      0.9744,
+      0.9752,
+      0.9976
+    ],
+    "UTR_state_nll_mean": 0.39383963555524165,
+    "UTR_state_nll_std": 0.2784975200837814,
+    "UTR_state_nll_values": [
+      0.6882994814390077,
+      0.4731298053442376,
+      0.020089619882479846
+    ],
+    "UTR_total_params_mean": 1024.0,
+    "UTR_total_params_std": 0.0,
+    "UTR_total_params_values": [
+      1024.0,
+      1024.0,
+      1024.0
+    ],
+    "WBU-Belief_position_tv_mean": 0.7933098533085939,
+    "WBU-Belief_position_tv_std": 0.013845190574276143,
+    "WBU-Belief_position_tv_values": [
+      0.7778139377410589,
+      0.8114232056145158,
+      0.7906924165702072
+    ],
+    "WBU-Belief_position_accuracy_mean": 0.18866666666666668,
+    "WBU-Belief_position_accuracy_std": 0.018293411078551987,
+    "WBU-Belief_position_accuracy_values": [
+      0.2108,
+      0.166,
+      0.1892
+    ],
+    "WBU-Belief_state_nll_mean": 2.221327304893084,
+    "WBU-Belief_state_nll_std": 0.3407275616232409,
+    "WBU-Belief_state_nll_values": [
+      2.220152351595381,
+      2.6392178746147534,
+      1.804611688469119
+    ],
+    "WBU-Belief_total_params_mean": 97608.0,
+    "WBU-Belief_total_params_std": 0.0,
+    "WBU-Belief_total_params_values": [
+      97608.0,
+      97608.0,
+      97608.0
+    ],
+    "DeepSR_position_tv_mean": 0.0012193530385952364,
+    "DeepSR_position_tv_std": 0.0005025292509139179,
+    "DeepSR_position_tv_values": [
+      0.001483599574402049,
+      0.0005158859177698534,
+      0.0016585736236138069
+    ],
+    "DeepSR_position_accuracy_mean": 0.9788,
+    "DeepSR_position_accuracy_std": 0.015315351775261324,
+    "DeepSR_position_accuracy_values": [
+      0.9816,
+      0.9588,
+      0.996
+    ],
+    "DeepSR_state_nll_mean": 0.4541124195533806,
+    "DeepSR_state_nll_std": 0.35040364409889363,
+    "DeepSR_state_nll_values": [
+      0.4640653531546847,
+      0.8782044496517927,
+      0.020067455853664425
+    ],
+    "DeepSR_total_params_mean": 53192.0,
+    "DeepSR_total_params_std": 0.0,
+    "DeepSR_total_params_values": [
+      53192.0,
+      53192.0,
+      53192.0
+    ],
+    "BetaVAE_position_tv_mean": 0.7905137875875458,
+    "BetaVAE_position_tv_std": 0.007098100788011214,
+    "BetaVAE_position_tv_values": [
+      0.7805810444088449,
+      0.7967371444212914,
+      0.7942231739325009
+    ],
+    "BetaVAE_position_accuracy_mean": 0.20266666666666666,
+    "BetaVAE_position_accuracy_std": 0.03068173542824606,
+    "BetaVAE_position_accuracy_values": [
+      0.2368,
+      0.2088,
+      0.1624
+    ],
+    "BetaVAE_state_nll_mean": 2.1610343835804566,
+    "BetaVAE_state_nll_std": 0.31148181558719223,
+    "BetaVAE_state_nll_values": [
+      2.1471163250287346,
+      2.549288702490026,
+      1.7866981232226091
+    ],
+    "BetaVAE_total_params_mean": 50760.0,
+    "BetaVAE_total_params_std": 0.0,
+    "BetaVAE_total_params_values": [
+      50760.0,
+      50760.0,
+      50760.0
+    ],
+    "SR_position_tv_mean": 0.11264656237448976,
+    "SR_position_tv_std": 0.0007189509395009562,
+    "SR_position_tv_values": [
+      0.112137920066792,
+      0.11213845455969376,
+      0.11366331249698351
+    ],
+    "SR_position_accuracy_mean": 0.9645333333333334,
+    "SR_position_accuracy_std": 0.023463636167956214,
+    "SR_position_accuracy_values": [
+      0.9504,
+      0.9456,
+      0.9976
+    ],
+    "SR_state_nll_mean": 0.5171175296364313,
+    "SR_state_nll_std": 0.27159303346883823,
+    "SR_state_nll_values": [
+      0.8004660732714819,
+      0.6000080944655415,
+      0.15087842117227052
+    ],
+    "SR_total_params_mean": 2048.0,
+    "SR_total_params_std": 0.0,
+    "SR_total_params_values": [
+      2048.0,
+      2048.0,
+      2048.0
+    ],
+    "PCA_position_tv_mean": 6.277430907880855e-16,
+    "PCA_position_tv_std": 4.071291094124492e-17,
+    "PCA_position_tv_values": [
+      6.17276701328018e-16,
+      5.839441257174613e-16,
+      6.820084453187771e-16
+    ],
+    "PCA_position_accuracy_mean": 0.9821333333333332,
+    "PCA_position_accuracy_std": 0.010941460394095302,
+    "PCA_position_accuracy_values": [
+      0.974,
+      0.9748,
+      0.9976
+    ],
+    "PCA_state_nll_mean": 0.39195404820008206,
+    "PCA_state_nll_std": 0.27626726315043915,
+    "PCA_state_nll_values": [
+      0.6826141590041527,
+      0.47272778759918455,
+      0.020520197996908907
+    ],
+    "PCA_total_params_mean": 2048.0,
+    "PCA_total_params_std": 0.0,
+    "PCA_total_params_values": [
+      2048.0,
+      2048.0,
+      2048.0
+    ],
+    "ObsOnly_position_accuracy_mean": 0.15666666666666665,
+    "ObsOnly_position_accuracy_std": 0.010194551921928148,
+    "ObsOnly_position_accuracy_values": [
+      0.1424,
+      0.1656,
+      0.162
+    ],
+    "ObsOnly_state_nll_mean": 2.991325298945109,
+    "ObsOnly_state_nll_std": 0.01504354813043674,
+    "ObsOnly_state_nll_values": [
+      3.010845899581909,
+      2.974238872528076,
+      2.988891124725342
+    ],
+    "ObsOnly_total_params_mean": 320.0,
+    "ObsOnly_total_params_std": 0.0,
+    "ObsOnly_total_params_values": [
+      320.0,
+      320.0,
+      320.0
+    ],
+    "GRU_position_accuracy_mean": 0.4256,
+    "GRU_position_accuracy_std": 0.03613899094699057,
+    "GRU_position_accuracy_values": [
+      0.4648,
+      0.4344,
+      0.3776
+    ],
+    "GRU_state_nll_mean": 2.2441488107045493,
+    "GRU_state_nll_std": 0.11400502028350723,
+    "GRU_state_nll_values": [
+      2.0880234241485596,
+      2.2873637676239014,
+      2.3570592403411865
+    ],
+    "GRU_total_params_mean": 17640.0,
+    "GRU_total_params_std": 0.0,
+    "GRU_total_params_values": [
+      17640.0,
+      17640.0,
+      17640.0
+    ]
+  },
+  "wall_maze_D64": {
+    "CSCG_oracle_position_tv_mean": 0.0,
+    "CSCG_oracle_position_tv_std": 0.0,
+    "CSCG_oracle_position_tv_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "CSCG_oracle_position_accuracy_mean": 0.9794666666666667,
+    "CSCG_oracle_position_accuracy_std": 0.01574914459758229,
+    "CSCG_oracle_position_accuracy_values": [
+      0.9816,
+      0.9592,
+      0.9976
+    ],
+    "CSCG_oracle_state_nll_mean": 0.0,
+    "CSCG_oracle_state_nll_std": 0.0,
+    "CSCG_oracle_state_nll_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "CSCG_oracle_total_params_mean": 0.0,
+    "CSCG_oracle_total_params_std": 0.0,
+    "CSCG_oracle_total_params_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "UTR_position_tv_mean": 0.0008431466958370215,
+    "UTR_position_tv_std": 0.0004952700312850129,
+    "UTR_position_tv_values": [
+      0.0006968473058572206,
+      0.00032309661654995864,
+      0.0015094961651038851
+    ],
+    "UTR_position_accuracy_mean": 0.9818666666666666,
+    "UTR_position_accuracy_std": 0.010277915914987574,
+    "UTR_position_accuracy_values": [
+      0.9748,
+      0.9744,
+      0.9964
+    ],
+    "UTR_state_nll_mean": 0.40421006441340257,
+    "UTR_state_nll_std": 0.261745569314372,
+    "UTR_state_nll_values": [
+      0.6803504145499525,
+      0.47962523978727106,
+      0.05265453890298427
+    ],
+    "UTR_total_params_mean": 4096.0,
+    "UTR_total_params_std": 0.0,
+    "UTR_total_params_values": [
+      4096.0,
+      4096.0,
+      4096.0
+    ],
+    "WBU-Belief_position_tv_mean": 0.7932310322355783,
+    "WBU-Belief_position_tv_std": 0.014998964319893573,
+    "WBU-Belief_position_tv_values": [
+      0.7759000375136456,
+      0.8124880763422007,
+      0.791304982850889
+    ],
+    "WBU-Belief_position_accuracy_mean": 0.1924,
+    "WBU-Belief_position_accuracy_std": 0.024442585787923497,
+    "WBU-Belief_position_accuracy_values": [
+      0.2264,
+      0.17,
+      0.1808
+    ],
+    "WBU-Belief_state_nll_mean": 2.2258904124545933,
+    "WBU-Belief_state_nll_std": 0.3495775836614057,
+    "WBU-Belief_state_nll_values": [
+      2.2016183471199793,
+      2.665653479617048,
+      1.8103994106267514
+    ],
+    "WBU-Belief_total_params_mean": 171528.0,
+    "WBU-Belief_total_params_std": 0.0,
+    "WBU-Belief_total_params_values": [
+      171528.0,
+      171528.0,
+      171528.0
+    ],
+    "DeepSR_position_tv_mean": 0.001395313563252856,
+    "DeepSR_position_tv_std": 0.0006810445641110749,
+    "DeepSR_position_tv_values": [
+      0.0019716306434316272,
+      0.00043885380755891374,
+      0.0017754562387680267
+    ],
+    "DeepSR_position_accuracy_mean": 0.9789333333333333,
+    "DeepSR_position_accuracy_std": 0.01534086771412303,
+    "DeepSR_position_accuracy_values": [
+      0.982,
+      0.9588,
+      0.996
+    ],
+    "DeepSR_state_nll_mean": 0.45387915172960014,
+    "DeepSR_state_nll_std": 0.3498401234579574,
+    "DeepSR_state_nll_values": [
+      0.46308063401600047,
+      0.8776691989028834,
+      0.020887622269916632
+    ],
+    "DeepSR_total_params_mean": 90248.0,
+    "DeepSR_total_params_std": 0.0,
+    "DeepSR_total_params_values": [
+      90248.0,
+      90248.0,
+      90248.0
+    ],
+    "BetaVAE_position_tv_mean": 0.7900535701367888,
+    "BetaVAE_position_tv_std": 0.006973442004208275,
+    "BetaVAE_position_tv_values": [
+      0.7803396813660103,
+      0.7963848325987112,
+      0.7934361964456448
+    ],
+    "BetaVAE_position_accuracy_mean": 0.20293333333333333,
+    "BetaVAE_position_accuracy_std": 0.029133867271995018,
+    "BetaVAE_position_accuracy_values": [
+      0.2296,
+      0.2168,
+      0.1624
+    ],
+    "BetaVAE_state_nll_mean": 2.1610303326008142,
+    "BetaVAE_state_nll_std": 0.31297938471022985,
+    "BetaVAE_state_nll_values": [
+      2.147710674955978,
+      2.550836455833813,
+      1.7845438670126514
+    ],
+    "BetaVAE_total_params_mean": 87816.0,
+    "BetaVAE_total_params_std": 0.0,
+    "BetaVAE_total_params_values": [
+      87816.0,
+      87816.0,
+      87816.0
+    ],
+    "SR_position_tv_mean": 5.344985268219166e-16,
+    "SR_position_tv_std": 3.048659097632969e-17,
+    "SR_position_tv_values": [
+      5.09365825488779e-16,
+      5.167266369855902e-16,
+      5.774031179913808e-16
+    ],
+    "SR_position_accuracy_mean": 0.9821333333333332,
+    "SR_position_accuracy_std": 0.010941460394095302,
+    "SR_position_accuracy_values": [
+      0.974,
+      0.9748,
+      0.9976
+    ],
+    "SR_state_nll_mean": 0.39195404820008223,
+    "SR_state_nll_std": 0.2762672631504372,
+    "SR_state_nll_values": [
+      0.6826141590041509,
+      0.47272778759918394,
+      0.0205201979969118
+    ],
+    "SR_total_params_mean": 8192.0,
+    "SR_total_params_std": 0.0,
+    "SR_total_params_values": [
+      8192.0,
+      8192.0,
+      8192.0
+    ],
+    "PCA_position_tv_mean": 6.277430907880855e-16,
+    "PCA_position_tv_std": 4.071291094124492e-17,
+    "PCA_position_tv_values": [
+      6.17276701328018e-16,
+      5.839441257174613e-16,
+      6.820084453187771e-16
+    ],
+    "PCA_position_accuracy_mean": 0.9821333333333332,
+    "PCA_position_accuracy_std": 0.010941460394095302,
+    "PCA_position_accuracy_values": [
+      0.974,
+      0.9748,
+      0.9976
+    ],
+    "PCA_state_nll_mean": 0.39195404820008206,
+    "PCA_state_nll_std": 0.27626726315043915,
+    "PCA_state_nll_values": [
+      0.6826141590041527,
+      0.47272778759918455,
+      0.020520197996908907
+    ],
+    "PCA_total_params_mean": 8192.0,
+    "PCA_total_params_std": 0.0,
+    "PCA_total_params_values": [
+      8192.0,
+      8192.0,
+      8192.0
+    ],
+    "ObsOnly_position_accuracy_mean": 0.1956,
+    "ObsOnly_position_accuracy_std": 0.0008640987597877137,
+    "ObsOnly_position_accuracy_values": [
+      0.1952,
+      0.1968,
+      0.1948
+    ],
+    "ObsOnly_state_nll_mean": 2.9441822369893393,
+    "ObsOnly_state_nll_std": 0.020709404231334463,
+    "ObsOnly_state_nll_values": [
+      2.955019235610962,
+      2.9152002334594727,
+      2.962327241897583
+    ],
+    "ObsOnly_total_params_mean": 320.0,
+    "ObsOnly_total_params_std": 0.0,
+    "ObsOnly_total_params_values": [
+      320.0,
+      320.0,
+      320.0
+    ],
+    "GRU_position_accuracy_mean": 0.43146666666666667,
+    "GRU_position_accuracy_std": 0.04153113958893441,
+    "GRU_position_accuracy_values": [
+      0.49,
+      0.4064,
+      0.398
+    ],
+    "GRU_state_nll_mean": 2.2473358313242593,
+    "GRU_state_nll_std": 0.11132960080398903,
+    "GRU_state_nll_values": [
+      2.090266704559326,
+      2.3164689540863037,
+      2.3352718353271484
+    ],
+    "GRU_total_params_mean": 17640.0,
+    "GRU_total_params_std": 0.0,
+    "GRU_total_params_values": [
+      17640.0,
+      17640.0,
+      17640.0
+    ]
+  },
+  "open_grid_D16": {
+    "CSCG_oracle_position_tv_mean": 0.0,
+    "CSCG_oracle_position_tv_std": 0.0,
+    "CSCG_oracle_position_tv_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "CSCG_oracle_position_accuracy_mean": 0.9815999999999999,
+    "CSCG_oracle_position_accuracy_std": 0.005805744281887293,
+    "CSCG_oracle_position_accuracy_values": [
+      0.9896,
+      0.976,
+      0.9792
+    ],
+    "CSCG_oracle_state_nll_mean": 0.0,
+    "CSCG_oracle_state_nll_std": 0.0,
+    "CSCG_oracle_state_nll_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "CSCG_oracle_total_params_mean": 0.0,
+    "CSCG_oracle_total_params_std": 0.0,
+    "CSCG_oracle_total_params_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "UTR_position_tv_mean": 0.004534149477258559,
+    "UTR_position_tv_std": 0.00028061662513325524,
+    "UTR_position_tv_values": [
+      0.0041546897134489245,
+      0.004623250083160224,
+      0.00482450863516653
+    ],
+    "UTR_position_accuracy_mean": 0.9712,
+    "UTR_position_accuracy_std": 0.014209855734665267,
+    "UTR_position_accuracy_values": [
+      0.9884,
+      0.9716,
+      0.9536
+    ],
+    "UTR_state_nll_mean": 0.6490433947084178,
+    "UTR_state_nll_std": 0.5036674096891341,
+    "UTR_state_nll_values": [
+      0.0467030858459913,
+      0.6209554382082819,
+      1.2794716600709801
+    ],
+    "UTR_total_params_mean": 1536.0,
+    "UTR_total_params_std": 0.0,
+    "UTR_total_params_values": [
+      1536.0,
+      1536.0,
+      1536.0
+    ],
+    "WBU-Belief_position_tv_mean": 0.8055187004323435,
+    "WBU-Belief_position_tv_std": 0.00927149403696683,
+    "WBU-Belief_position_tv_values": [
+      0.7937636842201065,
+      0.8063657415716885,
+      0.8164266755052356
+    ],
+    "WBU-Belief_position_accuracy_mean": 0.18213333333333334,
+    "WBU-Belief_position_accuracy_std": 0.009478865379827324,
+    "WBU-Belief_position_accuracy_values": [
+      0.1948,
+      0.172,
+      0.1796
+    ],
+    "WBU-Belief_state_nll_mean": 2.2930910943156335,
+    "WBU-Belief_state_nll_std": 0.22500655789331298,
+    "WBU-Belief_state_nll_values": [
+      1.9780796428238805,
+      2.411638307329511,
+      2.4895553327935094
+    ],
+    "WBU-Belief_total_params_mean": 98636.0,
+    "WBU-Belief_total_params_std": 0.0,
+    "WBU-Belief_total_params_values": [
+      98636.0,
+      98636.0,
+      98636.0
+    ],
+    "DeepSR_position_tv_mean": 0.001662064235490105,
+    "DeepSR_position_tv_std": 0.0006076650516620737,
+    "DeepSR_position_tv_values": [
+      0.001213338303613697,
+      0.0012517075774497823,
+      0.0025211468254068363
+    ],
+    "DeepSR_position_accuracy_mean": 0.9817333333333335,
+    "DeepSR_position_accuracy_std": 0.005678810517079169,
+    "DeepSR_position_accuracy_values": [
+      0.9896,
+      0.9764,
+      0.9792
+    ],
+    "DeepSR_state_nll_mean": 0.36537288786075517,
+    "DeepSR_state_nll_std": 0.22555853125378256,
+    "DeepSR_state_nll_values": [
+      0.048087830614503065,
+      0.4955089107662856,
+      0.5525219222014768
+    ],
+    "DeepSR_total_params_mean": 54732.0,
+    "DeepSR_total_params_std": 0.0,
+    "DeepSR_total_params_values": [
+      54732.0,
+      54732.0,
+      54732.0
+    ],
+    "BetaVAE_position_tv_mean": 0.8059274861589213,
+    "BetaVAE_position_tv_std": 0.0074601869157818,
+    "BetaVAE_position_tv_values": [
+      0.8019075395519186,
+      0.7994898796205246,
+      0.8163850393043204
+    ],
+    "BetaVAE_position_accuracy_mean": 0.1868,
+    "BetaVAE_position_accuracy_std": 0.020833306666649606,
+    "BetaVAE_position_accuracy_values": [
+      0.2136,
+      0.184,
+      0.1628
+    ],
+    "BetaVAE_state_nll_mean": 2.1925104222020653,
+    "BetaVAE_state_nll_std": 0.2272043025584976,
+    "BetaVAE_state_nll_values": [
+      1.8815613926237715,
+      2.2778727525659783,
+      2.418097121416446
+    ],
+    "BetaVAE_total_params_mean": 51788.0,
+    "BetaVAE_total_params_std": 0.0,
+    "BetaVAE_total_params_values": [
+      51788.0,
+      51788.0,
+      51788.0
+    ],
+    "SR_position_tv_mean": 0.2024601954691274,
+    "SR_position_tv_std": 0.009858132961479926,
+    "SR_position_tv_values": [
+      0.21388394266967267,
+      0.18982750702139273,
+      0.2036691367163168
+    ],
+    "SR_position_accuracy_mean": 0.9640000000000001,
+    "SR_position_accuracy_std": 0.02425860672009009,
+    "SR_position_accuracy_values": [
+      0.9976,
+      0.9412,
+      0.9532
+    ],
+    "SR_state_nll_mean": 0.8517871248663891,
+    "SR_state_nll_std": 0.4940050190228528,
+    "SR_state_nll_values": [
+      0.25705244964852236,
+      0.8316966892207088,
+      1.466612235729936
+    ],
+    "SR_total_params_mean": 3072.0,
+    "SR_total_params_std": 0.0,
+    "SR_total_params_values": [
+      3072.0,
+      3072.0,
+      3072.0
+    ],
+    "PCA_position_tv_mean": 7.572788006500558e-16,
+    "PCA_position_tv_std": 2.6890047187545028e-17,
+    "PCA_position_tv_values": [
+      7.950608910661185e-16,
+      7.346464736473793e-16,
+      7.421290372366694e-16
+    ],
+    "PCA_position_accuracy_mean": 0.9708,
+    "PCA_position_accuracy_std": 0.01453639111563342,
+    "PCA_position_accuracy_values": [
+      0.9884,
+      0.9712,
+      0.9528
+    ],
+    "PCA_state_nll_mean": 0.6412624541143148,
+    "PCA_state_nll_std": 0.4981860489946463,
+    "PCA_state_nll_values": [
+      0.04386387832240908,
+      0.616511258395393,
+      1.2634122256251423
+    ],
+    "PCA_total_params_mean": 3072.0,
+    "PCA_total_params_std": 0.0,
+    "PCA_total_params_values": [
+      3072.0,
+      3072.0,
+      3072.0
+    ],
+    "ObsOnly_position_accuracy_mean": 0.1564,
+    "ObsOnly_position_accuracy_std": 0.0023551362310207575,
+    "ObsOnly_position_accuracy_values": [
+      0.1588,
+      0.1572,
+      0.1532
+    ],
+    "ObsOnly_state_nll_mean": 3.1394391854604087,
+    "ObsOnly_state_nll_std": 0.026223112827111313,
+    "ObsOnly_state_nll_values": [
+      3.1039953231811523,
+      3.147712469100952,
+      3.166609764099121
+    ],
+    "ObsOnly_total_params_mean": 384.0,
+    "ObsOnly_total_params_std": 0.0,
+    "ObsOnly_total_params_values": [
+      384.0,
+      384.0,
+      384.0
+    ],
+    "GRU_position_accuracy_mean": 0.48613333333333336,
+    "GRU_position_accuracy_std": 0.009562891241088587,
+    "GRU_position_accuracy_values": [
+      0.488,
+      0.4968,
+      0.4736
+    ],
+    "GRU_state_nll_mean": 2.3273611863454184,
+    "GRU_state_nll_std": 0.0405296754833767,
+    "GRU_state_nll_values": [
+      2.2762796878814697,
+      2.330385446548462,
+      2.3754184246063232
+    ],
+    "GRU_total_params_mean": 18160.0,
+    "GRU_total_params_std": 0.0,
+    "GRU_total_params_values": [
+      18160.0,
+      18160.0,
+      18160.0
+    ]
+  },
+  "open_grid_D64": {
+    "CSCG_oracle_position_tv_mean": 0.0,
+    "CSCG_oracle_position_tv_std": 0.0,
+    "CSCG_oracle_position_tv_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "CSCG_oracle_position_accuracy_mean": 0.9815999999999999,
+    "CSCG_oracle_position_accuracy_std": 0.005805744281887293,
+    "CSCG_oracle_position_accuracy_values": [
+      0.9896,
+      0.976,
+      0.9792
+    ],
+    "CSCG_oracle_state_nll_mean": 0.0,
+    "CSCG_oracle_state_nll_std": 0.0,
+    "CSCG_oracle_state_nll_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "CSCG_oracle_total_params_mean": 0.0,
+    "CSCG_oracle_total_params_std": 0.0,
+    "CSCG_oracle_total_params_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "UTR_position_tv_mean": 0.0005026596729628859,
+    "UTR_position_tv_std": 6.427144071312335e-05,
+    "UTR_position_tv_values": [
+      0.0005049063451730958,
+      0.0004228442693732136,
+      0.0005802284043423482
+    ],
+    "UTR_position_accuracy_mean": 0.9708,
+    "UTR_position_accuracy_std": 0.01453639111563342,
+    "UTR_position_accuracy_values": [
+      0.9884,
+      0.9712,
+      0.9528
+    ],
+    "UTR_state_nll_mean": 0.6438174578014633,
+    "UTR_state_nll_std": 0.5013672401806643,
+    "UTR_state_nll_values": [
+      0.04366179374294105,
+      0.6169189168870216,
+      1.2708716627744272
+    ],
+    "UTR_total_params_mean": 6144.0,
+    "UTR_total_params_std": 0.0,
+    "UTR_total_params_values": [
+      6144.0,
+      6144.0,
+      6144.0
+    ],
+    "WBU-Belief_position_tv_mean": 0.805667005615923,
+    "WBU-Belief_position_tv_std": 0.009485034521642281,
+    "WBU-Belief_position_tv_values": [
+      0.7931212996296909,
+      0.8078285612717762,
+      0.8160511559463018
+    ],
+    "WBU-Belief_position_accuracy_mean": 0.17773333333333333,
+    "WBU-Belief_position_accuracy_std": 0.01086318962776996,
+    "WBU-Belief_position_accuracy_values": [
+      0.1928,
+      0.1728,
+      0.1676
+    ],
+    "WBU-Belief_state_nll_mean": 2.3108810945323235,
+    "WBU-Belief_state_nll_std": 0.21968564931397327,
+    "WBU-Belief_state_nll_values": [
+      2.0033009875956513,
+      2.4267431222891593,
+      2.502599173712159
+    ],
+    "WBU-Belief_total_params_mean": 172556.0,
+    "WBU-Belief_total_params_std": 0.0,
+    "WBU-Belief_total_params_values": [
+      172556.0,
+      172556.0,
+      172556.0
+    ],
+    "DeepSR_position_tv_mean": 0.0012454655994975025,
+    "DeepSR_position_tv_std": 0.00016919846501008379,
+    "DeepSR_position_tv_values": [
+      0.0011465871100282143,
+      0.0011062001434882151,
+      0.001483609544976078
+    ],
+    "DeepSR_position_accuracy_mean": 0.9816000000000001,
+    "DeepSR_position_accuracy_std": 0.0057410800377629325,
+    "DeepSR_position_accuracy_values": [
+      0.9896,
+      0.9764,
+      0.9788
+    ],
+    "DeepSR_state_nll_mean": 0.3659374745071114,
+    "DeepSR_state_nll_std": 0.2252707078387565,
+    "DeepSR_state_nll_values": [
+      0.04914557251850702,
+      0.49513572283333696,
+      0.5535311281694903
+    ],
+    "DeepSR_total_params_mean": 91788.0,
+    "DeepSR_total_params_std": 0.0,
+    "DeepSR_total_params_values": [
+      91788.0,
+      91788.0,
+      91788.0
+    ],
+    "BetaVAE_position_tv_mean": 0.8065894830863454,
+    "BetaVAE_position_tv_std": 0.007684887934651181,
+    "BetaVAE_position_tv_values": [
+      0.8035406898710264,
+      0.7990797832366998,
+      0.8171479761513097
+    ],
+    "BetaVAE_position_accuracy_mean": 0.19066666666666668,
+    "BetaVAE_position_accuracy_std": 0.027218294501227574,
+    "BetaVAE_position_accuracy_values": [
+      0.2256,
+      0.1872,
+      0.1592
+    ],
+    "BetaVAE_state_nll_mean": 2.1896163961381325,
+    "BetaVAE_state_nll_std": 0.22484599275900125,
+    "BetaVAE_state_nll_values": [
+      1.880819778496822,
+      2.2783103109684615,
+      2.4097190989491137
+    ],
+    "BetaVAE_total_params_mean": 88844.0,
+    "BetaVAE_total_params_std": 0.0,
+    "BetaVAE_total_params_values": [
+      88844.0,
+      88844.0,
+      88844.0
+    ],
+    "SR_position_tv_mean": 6.630251153565543e-16,
+    "SR_position_tv_std": 5.2049280475867556e-17,
+    "SR_position_tv_values": [
+      6.837804202880892e-16,
+      5.91486982309103e-16,
+      7.13807943472471e-16
+    ],
+    "SR_position_accuracy_mean": 0.9708,
+    "SR_position_accuracy_std": 0.01453639111563342,
+    "SR_position_accuracy_values": [
+      0.9884,
+      0.9712,
+      0.9528
+    ],
+    "SR_state_nll_mean": 0.6412624541143134,
+    "SR_state_nll_std": 0.4981860489946475,
+    "SR_state_nll_values": [
+      0.0438638783224056,
+      0.6165112583953928,
+      1.2634122256251417
+    ],
+    "SR_total_params_mean": 12288.0,
+    "SR_total_params_std": 0.0,
+    "SR_total_params_values": [
+      12288.0,
+      12288.0,
+      12288.0
+    ],
+    "PCA_position_tv_mean": 7.572788006500558e-16,
+    "PCA_position_tv_std": 2.6890047187545028e-17,
+    "PCA_position_tv_values": [
+      7.950608910661185e-16,
+      7.346464736473793e-16,
+      7.421290372366694e-16
+    ],
+    "PCA_position_accuracy_mean": 0.9708,
+    "PCA_position_accuracy_std": 0.01453639111563342,
+    "PCA_position_accuracy_values": [
+      0.9884,
+      0.9712,
+      0.9528
+    ],
+    "PCA_state_nll_mean": 0.6412624541143148,
+    "PCA_state_nll_std": 0.4981860489946463,
+    "PCA_state_nll_values": [
+      0.04386387832240908,
+      0.616511258395393,
+      1.2634122256251423
+    ],
+    "PCA_total_params_mean": 12288.0,
+    "PCA_total_params_std": 0.0,
+    "PCA_total_params_values": [
+      12288.0,
+      12288.0,
+      12288.0
+    ],
+    "ObsOnly_position_accuracy_mean": 0.16626666666666667,
+    "ObsOnly_position_accuracy_std": 0.01897741347555621,
+    "ObsOnly_position_accuracy_values": [
+      0.1912,
+      0.1452,
+      0.1624
+    ],
+    "ObsOnly_state_nll_mean": 3.1566104094187417,
+    "ObsOnly_state_nll_std": 0.01227022463807577,
+    "ObsOnly_state_nll_values": [
+      3.1452090740203857,
+      3.150982141494751,
+      3.173640012741089
+    ],
+    "ObsOnly_total_params_mean": 384.0,
+    "ObsOnly_total_params_std": 0.0,
+    "ObsOnly_total_params_values": [
+      384.0,
+      384.0,
+      384.0
+    ],
+    "GRU_position_accuracy_mean": 0.46293333333333336,
+    "GRU_position_accuracy_std": 0.055302642090791866,
+    "GRU_position_accuracy_values": [
+      0.4824,
+      0.5188,
+      0.3876
+    ],
+    "GRU_state_nll_mean": 2.392307758331299,
+    "GRU_state_nll_std": 0.17552109175381475,
+    "GRU_state_nll_values": [
+      2.214059829711914,
+      2.331824779510498,
+      2.6310386657714844
+    ],
+    "GRU_total_params_mean": 18160.0,
+    "GRU_total_params_std": 0.0,
+    "GRU_total_params_values": [
+      18160.0,
+      18160.0,
+      18160.0
+    ]
+  },
+  "two_corridors_D16": {
+    "CSCG_oracle_position_tv_mean": 0.0,
+    "CSCG_oracle_position_tv_std": 0.0,
+    "CSCG_oracle_position_tv_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "CSCG_oracle_position_accuracy_mean": 0.6578666666666666,
+    "CSCG_oracle_position_accuracy_std": 0.03695811443001689,
+    "CSCG_oracle_position_accuracy_values": [
+      0.6504,
+      0.6168,
+      0.7064
+    ],
+    "CSCG_oracle_state_nll_mean": 0.0,
+    "CSCG_oracle_state_nll_std": 0.0,
+    "CSCG_oracle_state_nll_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "CSCG_oracle_total_params_mean": 0.0,
+    "CSCG_oracle_total_params_std": 0.0,
+    "CSCG_oracle_total_params_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "UTR_position_tv_mean": 4.7510172735908873e-05,
+    "UTR_position_tv_std": 2.314601894828225e-05,
+    "UTR_position_tv_values": [
+      1.9328435428081177e-05,
+      7.602149739737692e-05,
+      4.718058538226852e-05
+    ],
+    "UTR_position_accuracy_mean": 0.6128,
+    "UTR_position_accuracy_std": 0.03907326451680227,
+    "UTR_position_accuracy_values": [
+      0.5616,
+      0.6204,
+      0.6564
+    ],
+    "UTR_state_nll_mean": 5.627601254281243,
+    "UTR_state_nll_std": 1.620535299103163,
+    "UTR_state_nll_values": [
+      7.01840052750906,
+      6.509686964556743,
+      3.3547162707779257
+    ],
+    "UTR_total_params_mean": 320.0,
+    "UTR_total_params_std": 0.0,
+    "UTR_total_params_values": [
+      320.0,
+      320.0,
+      320.0
+    ],
+    "WBU-Belief_position_tv_mean": 0.1309276366287115,
+    "WBU-Belief_position_tv_std": 0.017373912307811927,
+    "WBU-Belief_position_tv_values": [
+      0.1203508184419345,
+      0.11700986361575194,
+      0.1554222278284481
+    ],
+    "WBU-Belief_position_accuracy_mean": 0.5750666666666666,
+    "WBU-Belief_position_accuracy_std": 0.022441231893300547,
+    "WBU-Belief_position_accuracy_values": [
+      0.5596,
+      0.5588,
+      0.6068
+    ],
+    "WBU-Belief_state_nll_mean": 4.340413318811799,
+    "WBU-Belief_state_nll_std": 1.307111302245426,
+    "WBU-Belief_state_nll_values": [
+      5.352650223850289,
+      5.173825482122284,
+      2.494764250462825
+    ],
+    "WBU-Belief_total_params_mean": 96578.0,
+    "WBU-Belief_total_params_std": 0.0,
+    "WBU-Belief_total_params_values": [
+      96578.0,
+      96578.0,
+      96578.0
+    ],
+    "DeepSR_position_tv_mean": 0.0011970876400804159,
+    "DeepSR_position_tv_std": 0.0004093822072302773,
+    "DeepSR_position_tv_values": [
+      0.0006241762158709167,
+      0.001411293352857947,
+      0.0015557933515123836
+    ],
+    "DeepSR_position_accuracy_mean": 0.658,
+    "DeepSR_position_accuracy_std": 0.03584113093453762,
+    "DeepSR_position_accuracy_values": [
+      0.6504,
+      0.6184,
+      0.7052
+    ],
+    "DeepSR_state_nll_mean": 4.254913288664828,
+    "DeepSR_state_nll_std": 1.3262587608654224,
+    "DeepSR_state_nll_values": [
+      5.248431818349005,
+      5.135881917689695,
+      2.380426129955787
+    ],
+    "DeepSR_total_params_mean": 51650.0,
+    "DeepSR_total_params_std": 0.0,
+    "DeepSR_total_params_values": [
+      51650.0,
+      51650.0,
+      51650.0
+    ],
+    "BetaVAE_position_tv_mean": 0.1335950286793892,
+    "BetaVAE_position_tv_std": 0.01905517601036406,
+    "BetaVAE_position_tv_values": [
+      0.12398981523870818,
+      0.11659271610962105,
+      0.16020255468983832
+    ],
+    "BetaVAE_position_accuracy_mean": 0.5398666666666666,
+    "BetaVAE_position_accuracy_std": 0.00999911107160142,
+    "BetaVAE_position_accuracy_values": [
+      0.5492,
+      0.5444,
+      0.526
+    ],
+    "BetaVAE_state_nll_mean": 4.366115399080769,
+    "BetaVAE_state_nll_std": 1.2808605076716923,
+    "BetaVAE_state_nll_values": [
+      5.351255058990921,
+      5.189991674374047,
+      2.5570994638773388
+    ],
+    "BetaVAE_total_params_mean": 49730.0,
+    "BetaVAE_total_params_std": 0.0,
+    "BetaVAE_total_params_values": [
+      49730.0,
+      49730.0,
+      49730.0
+    ],
+    "SR_position_tv_mean": 1.1065055210081905e-16,
+    "SR_position_tv_std": 2.1819276904544064e-17,
+    "SR_position_tv_values": [
+      1.374359402338017e-16,
+      8.39902846360058e-17,
+      1.1052543143264964e-16
+    ],
+    "SR_position_accuracy_mean": 0.6128,
+    "SR_position_accuracy_std": 0.03907326451680227,
+    "SR_position_accuracy_values": [
+      0.5616,
+      0.6204,
+      0.6564
+    ],
+    "SR_state_nll_mean": 5.62758522068765,
+    "SR_state_nll_std": 1.6205272757085547,
+    "SR_state_nll_values": [
+      7.01838412164076,
+      6.509658999715737,
+      3.3547125407064544
+    ],
+    "SR_total_params_mean": 640.0,
+    "SR_total_params_std": 0.0,
+    "SR_total_params_values": [
+      640.0,
+      640.0,
+      640.0
+    ],
+    "PCA_position_tv_mean": 1.7487593773257934e-17,
+    "PCA_position_tv_std": 1.808096125312452e-18,
+    "PCA_position_tv_values": [
+      1.6557182110797215e-17,
+      1.589013918616378e-17,
+      2.001546002281281e-17
+    ],
+    "PCA_position_accuracy_mean": 0.6128,
+    "PCA_position_accuracy_std": 0.03907326451680227,
+    "PCA_position_accuracy_values": [
+      0.5616,
+      0.6204,
+      0.6564
+    ],
+    "PCA_state_nll_mean": 5.62758522068765,
+    "PCA_state_nll_std": 1.6205272757085547,
+    "PCA_state_nll_values": [
+      7.01838412164076,
+      6.509658999715737,
+      3.3547125407064544
+    ],
+    "PCA_total_params_mean": 640.0,
+    "PCA_total_params_std": 0.0,
+    "PCA_total_params_values": [
+      640.0,
+      640.0,
+      640.0
+    ],
+    "ObsOnly_position_accuracy_mean": 0.5766666666666667,
+    "ObsOnly_position_accuracy_std": 0.03746690391383962,
+    "ObsOnly_position_accuracy_values": [
+      0.5424,
+      0.5588,
+      0.6288
+    ],
+    "ObsOnly_state_nll_mean": 2.1079750061035156,
+    "ObsOnly_state_nll_std": 0.060086165431053294,
+    "ObsOnly_state_nll_values": [
+      2.170602321624756,
+      2.126399517059326,
+      2.026923179626465
+    ],
+    "ObsOnly_total_params_mean": 180.0,
+    "ObsOnly_total_params_std": 0.0,
+    "ObsOnly_total_params_values": [
+      180.0,
+      180.0,
+      180.0
+    ],
+    "GRU_position_accuracy_mean": 0.5801333333333334,
+    "GRU_position_accuracy_std": 0.051598794128889826,
+    "GRU_position_accuracy_values": [
+      0.5744,
+      0.52,
+      0.646
+    ],
+    "GRU_state_nll_mean": 1.3028680483500164,
+    "GRU_state_nll_std": 0.1208774632121427,
+    "GRU_state_nll_values": [
+      1.242796540260315,
+      1.471506118774414,
+      1.1943014860153198
+    ],
+    "GRU_total_params_mean": 16594.0,
+    "GRU_total_params_std": 0.0,
+    "GRU_total_params_values": [
+      16594.0,
+      16594.0,
+      16594.0
+    ]
+  },
+  "two_corridors_D64": {
+    "CSCG_oracle_position_tv_mean": 0.0,
+    "CSCG_oracle_position_tv_std": 0.0,
+    "CSCG_oracle_position_tv_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "CSCG_oracle_position_accuracy_mean": 0.6578666666666666,
+    "CSCG_oracle_position_accuracy_std": 0.03695811443001689,
+    "CSCG_oracle_position_accuracy_values": [
+      0.6504,
+      0.6168,
+      0.7064
+    ],
+    "CSCG_oracle_state_nll_mean": 0.0,
+    "CSCG_oracle_state_nll_std": 0.0,
+    "CSCG_oracle_state_nll_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "CSCG_oracle_total_params_mean": 0.0,
+    "CSCG_oracle_total_params_std": 0.0,
+    "CSCG_oracle_total_params_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "UTR_position_tv_mean": 2.422434070149529e-05,
+    "UTR_position_tv_std": 5.885860219774856e-06,
+    "UTR_position_tv_values": [
+      2.8594177308505475e-05,
+      2.8174845921359837e-05,
+      1.5903998874620566e-05
+    ],
+    "UTR_position_accuracy_mean": 0.6128,
+    "UTR_position_accuracy_std": 0.03907326451680227,
+    "UTR_position_accuracy_values": [
+      0.5616,
+      0.6204,
+      0.6564
+    ],
+    "UTR_state_nll_mean": 5.627598761430176,
+    "UTR_state_nll_std": 1.6205363815225668,
+    "UTR_state_nll_values": [
+      7.01840354134078,
+      6.509679745045177,
+      3.354712997904571
+    ],
+    "UTR_total_params_mean": 1280.0,
+    "UTR_total_params_std": 0.0,
+    "UTR_total_params_values": [
+      1280.0,
+      1280.0,
+      1280.0
+    ],
+    "WBU-Belief_position_tv_mean": 0.13093535191611186,
+    "WBU-Belief_position_tv_std": 0.017622682650608,
+    "WBU-Belief_position_tv_values": [
+      0.11922009130350554,
+      0.11774297126992221,
+      0.15584299317490785
+    ],
+    "WBU-Belief_position_accuracy_mean": 0.566,
+    "WBU-Belief_position_accuracy_std": 0.02834642834644255,
+    "WBU-Belief_position_accuracy_values": [
+      0.5516,
+      0.5408,
+      0.6056
+    ],
+    "WBU-Belief_state_nll_mean": 4.339867665939805,
+    "WBU-Belief_state_nll_std": 1.3066569974475624,
+    "WBU-Belief_state_nll_values": [
+      5.3519952710938306,
+      5.172731436695982,
+      2.494876290029604
+    ],
+    "WBU-Belief_total_params_mean": 170498.0,
+    "WBU-Belief_total_params_std": 0.0,
+    "WBU-Belief_total_params_values": [
+      170498.0,
+      170498.0,
+      170498.0
+    ],
+    "DeepSR_position_tv_mean": 0.0006464237119113849,
+    "DeepSR_position_tv_std": 0.00017026899733661553,
+    "DeepSR_position_tv_values": [
+      0.0005555323991045453,
+      0.000498759621996263,
+      0.0008849791146333463
+    ],
+    "DeepSR_position_accuracy_mean": 0.6585333333333333,
+    "DeepSR_position_accuracy_std": 0.03760330954701845,
+    "DeepSR_position_accuracy_values": [
+      0.6496,
+      0.6176,
+      0.7084
+    ],
+    "DeepSR_state_nll_mean": 4.255042640536893,
+    "DeepSR_state_nll_std": 1.3263573107935072,
+    "DeepSR_state_nll_values": [
+      5.248487591699463,
+      5.13623014771946,
+      2.3804101821917576
+    ],
+    "DeepSR_total_params_mean": 88706.0,
+    "DeepSR_total_params_std": 0.0,
+    "DeepSR_total_params_values": [
+      88706.0,
+      88706.0,
+      88706.0
+    ],
+    "BetaVAE_position_tv_mean": 0.13559813034221702,
+    "BetaVAE_position_tv_std": 0.019940417888324343,
+    "BetaVAE_position_tv_values": [
+      0.1231260286413279,
+      0.11993063335872571,
+      0.16373772902659747
+    ],
+    "BetaVAE_position_accuracy_mean": 0.5398666666666666,
+    "BetaVAE_position_accuracy_std": 0.00999911107160142,
+    "BetaVAE_position_accuracy_values": [
+      0.5492,
+      0.5444,
+      0.526
+    ],
+    "BetaVAE_state_nll_mean": 4.370683321348235,
+    "BetaVAE_state_nll_std": 1.2785928680324887,
+    "BetaVAE_state_nll_values": [
+      5.351757571127801,
+      5.195562317155592,
+      2.564730075761312
+    ],
+    "BetaVAE_total_params_mean": 86786.0,
+    "BetaVAE_total_params_std": 0.0,
+    "BetaVAE_total_params_values": [
+      86786.0,
+      86786.0,
+      86786.0
+    ],
+    "SR_position_tv_mean": 1.1065055210081905e-16,
+    "SR_position_tv_std": 2.1819276904544064e-17,
+    "SR_position_tv_values": [
+      1.374359402338017e-16,
+      8.39902846360058e-17,
+      1.1052543143264964e-16
+    ],
+    "SR_position_accuracy_mean": 0.6128,
+    "SR_position_accuracy_std": 0.03907326451680227,
+    "SR_position_accuracy_values": [
+      0.5616,
+      0.6204,
+      0.6564
+    ],
+    "SR_state_nll_mean": 5.62758522068765,
+    "SR_state_nll_std": 1.6205272757085547,
+    "SR_state_nll_values": [
+      7.01838412164076,
+      6.509658999715737,
+      3.3547125407064544
+    ],
+    "SR_total_params_mean": 2560.0,
+    "SR_total_params_std": 0.0,
+    "SR_total_params_values": [
+      2560.0,
+      2560.0,
+      2560.0
+    ],
+    "PCA_position_tv_mean": 1.7487593773257934e-17,
+    "PCA_position_tv_std": 1.808096125312452e-18,
+    "PCA_position_tv_values": [
+      1.6557182110797215e-17,
+      1.589013918616378e-17,
+      2.001546002281281e-17
+    ],
+    "PCA_position_accuracy_mean": 0.6128,
+    "PCA_position_accuracy_std": 0.03907326451680227,
+    "PCA_position_accuracy_values": [
+      0.5616,
+      0.6204,
+      0.6564
+    ],
+    "PCA_state_nll_mean": 5.62758522068765,
+    "PCA_state_nll_std": 1.6205272757085547,
+    "PCA_state_nll_values": [
+      7.01838412164076,
+      6.509658999715737,
+      3.3547125407064544
+    ],
+    "PCA_total_params_mean": 2560.0,
+    "PCA_total_params_std": 0.0,
+    "PCA_total_params_values": [
+      2560.0,
+      2560.0,
+      2560.0
+    ],
+    "ObsOnly_position_accuracy_mean": 0.5698666666666666,
+    "ObsOnly_position_accuracy_std": 0.016347340932260392,
+    "ObsOnly_position_accuracy_values": [
+      0.5904,
+      0.5504,
+      0.5688
+    ],
+    "ObsOnly_state_nll_mean": 2.0726730028788247,
+    "ObsOnly_state_nll_std": 0.022547865761162623,
+    "ObsOnly_state_nll_values": [
+      2.1045453548431396,
+      2.0575878620147705,
+      2.0558857917785645
+    ],
+    "ObsOnly_total_params_mean": 180.0,
+    "ObsOnly_total_params_std": 0.0,
+    "ObsOnly_total_params_values": [
+      180.0,
+      180.0,
+      180.0
+    ],
+    "GRU_position_accuracy_mean": 0.5606666666666666,
+    "GRU_position_accuracy_std": 0.04254607959482149,
+    "GRU_position_accuracy_values": [
+      0.5672,
+      0.5056,
+      0.6092
+    ],
+    "GRU_state_nll_mean": 1.3162492513656616,
+    "GRU_state_nll_std": 0.11234870670375752,
+    "GRU_state_nll_values": [
+      1.2686681747436523,
+      1.4713233709335327,
+      1.2087562084197998
+    ],
+    "GRU_total_params_mean": 16594.0,
+    "GRU_total_params_std": 0.0,
+    "GRU_total_params_values": [
+      16594.0,
+      16594.0,
+      16594.0
+    ]
+  }
+}

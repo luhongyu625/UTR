@@ -1,0 +1,4 @@
+environment,n_positions,n_obs_symbols,max_alias,mean_alias,clones_per_obs,train_position_acc,train_alias_acc,test_position_acc,test_alias_acc,test_loglik_per_step,final_train_loglik,best_restart
+open_aliased_grid,48,8,9,6.0,9,0.9784333333333334,0.9784333333333334,0.9698,0.9698,-0.048871329791521,-1282.373648324183,0
+wall_aliased_maze,44,8,8,5.5,8,0.9738,0.9738,0.9796,0.9796,-0.05004851483143526,-1410.3652216060439,0
+two_corridor_alias,18,10,2,1.8,2,0.6967666666666666,0.6588283828382838,0.6999,0.6618210502591841,-0.023434077910047178,-639.285510333061,0

@@ -1,0 +1,614 @@
+{
+  "effect_sizes": {
+    "partial_eta_sq_interaction": 0.07610907611142081,
+    "omega_sq_interaction": 0.056793042693286985,
+    "cohens_f_sq": 0.08237885462829758,
+    "eta_sq_overall": 0.11036551972307529,
+    "r_squared_ols": 0.11036551972307529,
+    "partial_eta_sq_phase": 0.10057477901499133,
+    "partial_eta_sq_region": 0.0211261202720333,
+    "marginal_r2_lmm": 0.10580141780192642,
+    "conditional_r2_lmm": 0.12946639424210368,
+    "delta_marginal_r2_interaction": 0.06737774707531957,
+    "lr_stat": 0.05345802593714666,
+    "lr_p": 0.8171517257025793,
+    "interpretation_eta": "medium",
+    "interpretation_f": "small-to-medium"
+  },
+  "full_model": {
+    "n_sessions": 61,
+    "n_subjects": 6,
+    "beta_interaction": -0.08261527605208267,
+    "p_interaction": 0.0344335250640124,
+    "r_squared": 0.11036551972307529
+  },
+  "leave_one_subject_out": [
+    {
+      "excluded_subject": "AppleBottom",
+      "region": "MEC",
+      "n_sessions_dropped": 6,
+      "n_sessions_remaining": 55,
+      "n_subjects_remaining": 5,
+      "both_regions": true,
+      "beta_interaction": -0.08470003161982356,
+      "p_interaction": 0.03082866570857561,
+      "beta_phase": 0.06688037686779749,
+      "p_phase": 0.01639334575789555,
+      "beta_region": 0.018063889264348848,
+      "p_region": 0.5442999903403682,
+      "r_squared": 0.1246904015474466,
+      "converged": true,
+      "method": "Mixed-effects (REML)",
+      "direction_preserved": true
+    },
+    {
+      "excluded_subject": "BaggySweatpants",
+      "region": "MEC",
+      "n_sessions_dropped": 17,
+      "n_sessions_remaining": 44,
+      "n_subjects_remaining": 5,
+      "both_regions": true,
+      "beta_interaction": -0.09642490298041934,
+      "p_interaction": 0.02562945455861965,
+      "beta_phase": 0.07799567544597392,
+      "p_phase": 0.023498942825764164,
+      "beta_region": 0.03875185812943855,
+      "p_region": 0.3063746605118097,
+      "r_squared": 0.12058482382365487,
+      "converged": true,
+      "method": "Mixed-effects (REML)",
+      "direction_preserved": true
+    },
+    {
+      "excluded_subject": "Curie",
+      "region": "HPC",
+      "n_sessions_dropped": 6,
+      "n_sessions_remaining": 55,
+      "n_subjects_remaining": 5,
+      "both_regions": true,
+      "beta_interaction": -0.08218331203801242,
+      "p_interaction": 0.05339652272304727,
+      "beta_phase": 0.06528281140133611,
+      "p_phase": 0.015140416684154235,
+      "beta_region": 0.040053885788145074,
+      "p_region": 0.17107577029531673,
+      "r_squared": 0.10962629042092653,
+      "converged": true,
+      "method": "Mixed-effects (REML)",
+      "direction_preserved": true
+    },
+    {
+      "excluded_subject": "Franklin",
+      "region": "HPC",
+      "n_sessions_dropped": 20,
+      "n_sessions_remaining": 41,
+      "n_subjects_remaining": 5,
+      "both_regions": true,
+      "beta_interaction": -0.08587674689844535,
+      "p_interaction": 0.15386288837801723,
+      "beta_phase": 0.06534170145568799,
+      "p_phase": 0.011973634643001942,
+      "beta_region": -0.005333575021833137,
+      "p_region": 0.891329970792731,
+      "r_squared": 0.19318563801256317,
+      "converged": true,
+      "method": "Mixed-effects (REML)",
+      "direction_preserved": true
+    },
+    {
+      "excluded_subject": "Lamarr",
+      "region": "HPC",
+      "n_sessions_dropped": 6,
+      "n_sessions_remaining": 55,
+      "n_subjects_remaining": 5,
+      "both_regions": true,
+      "beta_interaction": -0.08815008720230216,
+      "p_interaction": 0.02320269818903914,
+      "beta_phase": 0.06722790758556862,
+      "p_phase": 0.012176656825211364,
+      "beta_region": 0.031053074210082778,
+      "p_region": 0.3838346811441954,
+      "r_squared": 0.11092058400014804,
+      "converged": true,
+      "method": "Mixed-effects (REML)",
+      "direction_preserved": true
+    },
+    {
+      "excluded_subject": "StickPin",
+      "region": "MEC",
+      "n_sessions_dropped": 6,
+      "n_sessions_remaining": 55,
+      "n_subjects_remaining": 5,
+      "both_regions": true,
+      "beta_interaction": -0.0769678565969554,
+      "p_interaction": 0.06295002999939103,
+      "beta_phase": 0.058633302120736475,
+      "p_phase": 0.04648089160838586,
+      "beta_region": 0.024228670512718823,
+      "p_region": 0.4833914900120271,
+      "r_squared": 0.07593283390025574,
+      "converged": true,
+      "method": "Mixed-effects (REML)",
+      "direction_preserved": true
+    }
+  ],
+  "leave_one_subject_out_permutation": [
+    {
+      "excluded_subject": "AppleBottom",
+      "obs_beta": -0.08420650315494682,
+      "perm_p": 0.036,
+      "n_perm": 1000,
+      "perm_mean": 0.0001969142152468023,
+      "perm_std": 0.04186035844279523
+    },
+    {
+      "excluded_subject": "BaggySweatpants",
+      "obs_beta": -0.09640687544308311,
+      "perm_p": 0.036,
+      "n_perm": 1000,
+      "perm_mean": 0.002905973210615643,
+      "perm_std": 0.04760703558673022
+    },
+    {
+      "excluded_subject": "Curie",
+      "obs_beta": -0.0819687757079861,
+      "perm_p": 0.046,
+      "n_perm": 1000,
+      "perm_mean": 0.0029438762635298553,
+      "perm_std": 0.04196036964611775
+    },
+    {
+      "excluded_subject": "Franklin",
+      "obs_beta": -0.08595275324418239,
+      "perm_p": 0.014,
+      "n_perm": 1000,
+      "perm_mean": 0.00018007008162000115,
+      "perm_std": 0.03644777653320577
+    },
+    {
+      "excluded_subject": "Lamarr",
+      "obs_beta": -0.08672696271125137,
+      "perm_p": 0.025,
+      "n_perm": 1000,
+      "perm_mean": 0.003011303194601053,
+      "perm_std": 0.0400449407340672
+    },
+    {
+      "excluded_subject": "StickPin",
+      "obs_beta": -0.07448214077409199,
+      "perm_p": 0.068,
+      "n_perm": 1000,
+      "perm_mean": 0.001312612897952588,
+      "perm_std": 0.041446878422335055
+    }
+  ],
+  "session_data": [
+    {
+      "subject": "AppleBottom",
+      "day": 1,
+      "phase": "MTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.07252391493966981
+    },
+    {
+      "subject": "AppleBottom",
+      "day": 5,
+      "phase": "MTS",
+      "region": "MEC",
+      "delta_rho_diff": -0.1523138802293015
+    },
+    {
+      "subject": "AppleBottom",
+      "day": 10,
+      "phase": "MTS",
+      "region": "MEC",
+      "delta_rho_diff": -0.0061311718270137495
+    },
+    {
+      "subject": "AppleBottom",
+      "day": 11,
+      "phase": "NMTS",
+      "region": "MEC",
+      "delta_rho_diff": -0.016313623117669672
+    },
+    {
+      "subject": "AppleBottom",
+      "day": 15,
+      "phase": "NMTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.05490072810239403
+    },
+    {
+      "subject": "AppleBottom",
+      "day": 20,
+      "phase": "NMTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.05981349042145284
+    },
+    {
+      "subject": "StickPin",
+      "day": 1,
+      "phase": "MTS",
+      "region": "MEC",
+      "delta_rho_diff": -0.012420413621752818
+    },
+    {
+      "subject": "StickPin",
+      "day": 5,
+      "phase": "MTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.01784391400893296
+    },
+    {
+      "subject": "StickPin",
+      "day": 10,
+      "phase": "MTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.016727025822128743
+    },
+    {
+      "subject": "StickPin",
+      "day": 11,
+      "phase": "NMTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.1597115642061417
+    },
+    {
+      "subject": "StickPin",
+      "day": 15,
+      "phase": "NMTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.10673485795572109
+    },
+    {
+      "subject": "StickPin",
+      "day": 20,
+      "phase": "NMTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.05872314299809979
+    },
+    {
+      "subject": "Lamarr",
+      "day": 1,
+      "phase": "MTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.004004947644464432
+    },
+    {
+      "subject": "Lamarr",
+      "day": 5,
+      "phase": "MTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.04167499727635287
+    },
+    {
+      "subject": "Lamarr",
+      "day": 10,
+      "phase": "MTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.0363946527420347
+    },
+    {
+      "subject": "Lamarr",
+      "day": 11,
+      "phase": "NMTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.23556069399904786
+    },
+    {
+      "subject": "Lamarr",
+      "day": 15,
+      "phase": "NMTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.009682852288607689
+    },
+    {
+      "subject": "Lamarr",
+      "day": 19,
+      "phase": "NMTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.006356019726354282
+    },
+    {
+      "subject": "Curie",
+      "day": 1,
+      "phase": "MTS",
+      "region": "HPC",
+      "delta_rho_diff": -0.008256494877602948
+    },
+    {
+      "subject": "Curie",
+      "day": 5,
+      "phase": "MTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.01894802446874331
+    },
+    {
+      "subject": "Curie",
+      "day": 10,
+      "phase": "MTS",
+      "region": "HPC",
+      "delta_rho_diff": -0.005358997115651234
+    },
+    {
+      "subject": "Curie",
+      "day": 11,
+      "phase": "NMTS",
+      "region": "HPC",
+      "delta_rho_diff": -0.0034923377859125125
+    },
+    {
+      "subject": "Curie",
+      "day": 15,
+      "phase": "NMTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.022966569101566504
+    },
+    {
+      "subject": "Curie",
+      "day": 20,
+      "phase": "NMTS",
+      "region": "HPC",
+      "delta_rho_diff": -0.05131067375728671
+    },
+    {
+      "subject": "BaggySweatpants",
+      "day": 1,
+      "phase": "MTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.05147429264379318
+    },
+    {
+      "subject": "BaggySweatpants",
+      "day": 2,
+      "phase": "MTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.006172484247734366
+    },
+    {
+      "subject": "BaggySweatpants",
+      "day": 3,
+      "phase": "MTS",
+      "region": "MEC",
+      "delta_rho_diff": -0.00165425931344267
+    },
+    {
+      "subject": "BaggySweatpants",
+      "day": 4,
+      "phase": "MTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.19504525074825788
+    },
+    {
+      "subject": "BaggySweatpants",
+      "day": 5,
+      "phase": "MTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.004524514746879299
+    },
+    {
+      "subject": "BaggySweatpants",
+      "day": 6,
+      "phase": "MTS",
+      "region": "MEC",
+      "delta_rho_diff": -0.05330772790792334
+    },
+    {
+      "subject": "BaggySweatpants",
+      "day": 7,
+      "phase": "MTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.029465292752534428
+    },
+    {
+      "subject": "BaggySweatpants",
+      "day": 8,
+      "phase": "MTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.04040749116635918
+    },
+    {
+      "subject": "BaggySweatpants",
+      "day": 9,
+      "phase": "MTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.03284378181252116
+    },
+    {
+      "subject": "BaggySweatpants",
+      "day": 10,
+      "phase": "MTS",
+      "region": "MEC",
+      "delta_rho_diff": -0.003408855176343101
+    },
+    {
+      "subject": "Franklin",
+      "day": 1,
+      "phase": "MTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.03470437492720961
+    },
+    {
+      "subject": "Franklin",
+      "day": 2,
+      "phase": "MTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.061413028788616784
+    },
+    {
+      "subject": "Franklin",
+      "day": 3,
+      "phase": "MTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.0426825500226537
+    },
+    {
+      "subject": "Franklin",
+      "day": 4,
+      "phase": "MTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.0017339907653320702
+    },
+    {
+      "subject": "Franklin",
+      "day": 5,
+      "phase": "MTS",
+      "region": "HPC",
+      "delta_rho_diff": -0.0014953070664823823
+    },
+    {
+      "subject": "Franklin",
+      "day": 6,
+      "phase": "MTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.0015205935447285756
+    },
+    {
+      "subject": "Franklin",
+      "day": 7,
+      "phase": "MTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.1308515555616566
+    },
+    {
+      "subject": "Franklin",
+      "day": 8,
+      "phase": "MTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.09892254257208735
+    },
+    {
+      "subject": "Franklin",
+      "day": 9,
+      "phase": "MTS",
+      "region": "HPC",
+      "delta_rho_diff": -1.8230900014270732e-05
+    },
+    {
+      "subject": "Franklin",
+      "day": 10,
+      "phase": "MTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.2571608615742362
+    },
+    {
+      "subject": "BaggySweatpants",
+      "day": 11,
+      "phase": "NMTS",
+      "region": "MEC",
+      "delta_rho_diff": -0.02056215719666566
+    },
+    {
+      "subject": "BaggySweatpants",
+      "day": 12,
+      "phase": "NMTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.002642159740473774
+    },
+    {
+      "subject": "BaggySweatpants",
+      "day": 13,
+      "phase": "NMTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.28866434672150426
+    },
+    {
+      "subject": "BaggySweatpants",
+      "day": 14,
+      "phase": "NMTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.0891756423008601
+    },
+    {
+      "subject": "BaggySweatpants",
+      "day": 15,
+      "phase": "NMTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.052494555464937934
+    },
+    {
+      "subject": "BaggySweatpants",
+      "day": 16,
+      "phase": "NMTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.02708272374105325
+    },
+    {
+      "subject": "BaggySweatpants",
+      "day": 17,
+      "phase": "NMTS",
+      "region": "MEC",
+      "delta_rho_diff": 0.18560046842601635
+    },
+    {
+      "subject": "Franklin",
+      "day": 11,
+      "phase": "NMTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.20376054099382657
+    },
+    {
+      "subject": "Franklin",
+      "day": 12,
+      "phase": "NMTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.02020164525123867
+    },
+    {
+      "subject": "Franklin",
+      "day": 13,
+      "phase": "NMTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.007119771208312293
+    },
+    {
+      "subject": "Franklin",
+      "day": 14,
+      "phase": "NMTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.06177414290224863
+    },
+    {
+      "subject": "Franklin",
+      "day": 15,
+      "phase": "NMTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.021863097653315
+    },
+    {
+      "subject": "Franklin",
+      "day": 16,
+      "phase": "NMTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.000263240103384099
+    },
+    {
+      "subject": "Franklin",
+      "day": 17,
+      "phase": "NMTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.023196583922221566
+    },
+    {
+      "subject": "Franklin",
+      "day": 18,
+      "phase": "NMTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.012903481359164207
+    },
+    {
+      "subject": "Franklin",
+      "day": 19,
+      "phase": "NMTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.03188299575710621
+    },
+    {
+      "subject": "Franklin",
+      "day": 20,
+      "phase": "NMTS",
+      "region": "HPC",
+      "delta_rho_diff": 0.009691100538792585
+    }
+  ]
+}

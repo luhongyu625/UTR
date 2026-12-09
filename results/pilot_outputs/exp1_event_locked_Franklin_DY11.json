@@ -1,0 +1,125 @@
+{
+  "subject": "Franklin",
+  "day": "11",
+  "region": "CA1",
+  "n_units": 227,
+  "n_bins": 5768,
+  "full_period": {
+    "rho_h": -0.005143678435840172,
+    "rho_hp": -0.03452779104953018,
+    "delta_rho": -0.02938411261369001,
+    "n": 500
+  },
+  "event_locked": {
+    "immobility_onset": {
+      "event": {
+        "rho_h": -0.014963946723364176,
+        "rho_hp": 0.0,
+        "delta_rho": 0.014963946723364176,
+        "n_events": 131,
+        "window_size": 20,
+        "ci_h_low": -0.020259888457117698,
+        "ci_h_high": 0.045942336183068144,
+        "ci_hp_low": 0.0,
+        "ci_hp_high": 1.0
+      },
+      "baseline": {
+        "rho_h": 0.013279155655118393,
+        "rho_hp": 0.0,
+        "delta_rho": -0.013279155655118393,
+        "n_events": 132,
+        "window_size": 20,
+        "ci_h_low": -0.005806457696837115,
+        "ci_h_high": 0.08392171347352477,
+        "ci_hp_low": 0.0,
+        "ci_hp_high": 0.0
+      }
+    },
+    "movement_onset": {
+      "event": {
+        "rho_h": -0.013055805988729146,
+        "rho_hp": -0.49090909090909085,
+        "delta_rho": -0.4778532849203617,
+        "n_events": 231,
+        "window_size": 20,
+        "ci_h_low": -0.016332695300770948,
+        "ci_h_high": 0.017803380839716082,
+        "ci_hp_low": -0.2222222222222222,
+        "ci_hp_high": 0.9928981066915806
+      },
+      "baseline": {
+        "rho_h": -0.010845736202082226,
+        "rho_hp": 0.0,
+        "delta_rho": 0.010845736202082226,
+        "n_events": 232,
+        "window_size": 20,
+        "ci_h_low": -0.017962280244326098,
+        "ci_h_high": 0.02433430467759393,
+        "ci_hp_low": 0.0,
+        "ci_hp_high": 0.9047619047619047
+      }
+    },
+    "center_crossing": {
+      "event": {
+        "rho_h": 0.018501639275232042,
+        "rho_hp": 0.35757575757575755,
+        "delta_rho": 0.33907411830052553,
+        "n_events": 203,
+        "window_size": 20,
+        "ci_h_low": 0.010505989544298813,
+        "ci_h_high": 0.06213944340005166,
+        "ci_hp_low": 0.0,
+        "ci_hp_high": 1.0
+      },
+      "baseline": {
+        "rho_h": -0.009655352084635443,
+        "rho_hp": 0.0,
+        "delta_rho": 0.009655352084635443,
+        "n_events": 219,
+        "window_size": 20,
+        "ci_h_low": -0.01905124463108723,
+        "ci_h_high": 0.03384749481762287,
+        "ci_hp_low": 0.0,
+        "ci_hp_high": 0.9047619047619047
+      }
+    },
+    "swr_like": null
+  },
+  "window_sweep": {
+    "half_win_4": {
+      "rho_h": -0.010287027639316076,
+      "rho_hp": -0.2121212121212121,
+      "delta_rho": -0.20183418448189602,
+      "n_events": 132,
+      "window_bins": 8
+    },
+    "half_win_8": {
+      "rho_h": -0.015772910389733004,
+      "rho_hp": 0.0,
+      "delta_rho": 0.015772910389733004,
+      "n_events": 131,
+      "window_bins": 16
+    },
+    "half_win_12": {
+      "rho_h": -0.016257977315164224,
+      "rho_hp": 0.0,
+      "delta_rho": 0.016257977315164224,
+      "n_events": 131,
+      "window_bins": 24
+    },
+    "half_win_16": {
+      "rho_h": -0.01311165346461278,
+      "rho_hp": 0.0,
+      "delta_rho": 0.01311165346461278,
+      "n_events": 131,
+      "window_bins": 32
+    },
+    "half_win_20": {
+      "rho_h": -0.011338706965418312,
+      "rho_hp": 0.0,
+      "delta_rho": 0.011338706965418312,
+      "n_events": 130,
+      "window_bins": 40
+    }
+  }
+}

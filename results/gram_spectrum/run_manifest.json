@@ -1,0 +1,98 @@
+{
+  "experiment": "Gram Spectrum and Conditioning Analysis",
+  "manuscript_version": "V4",
+  "datetime": "2026-07-28 17:10:16",
+  "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "random_seeds": {
+    "cscg_seed": 42,
+    "rff_base_seed": 42
+  },
+  "environments": [
+    "wall_maze",
+    "open_grid",
+    "two_corridor"
+  ],
+  "D_values": [
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "lambda": 0.01,
+  "noise_levels": [
+    0.0,
+    0.05
+  ],
+  "embedding_scales": [
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0,
+    4.0
+  ],
+  "n_rff_draws_p0": 10,
+  "n_rff_draws_p2": 3,
+  "n_rff_draws_p1": 3,
+  "n_posteriors_p2": 1200,
+  "n_posteriors_p1": 300,
+  "n_total_codebooks": 1300,
+  "n_total_restricted": 54000,
+  "n_total_stress": 151200,
+  "numerical_checks": [
+    {
+      "check": "B.shape matches (D, K_o)",
+      "status": "PASS (verified in compute_gram_metrics)"
+    },
+    {
+      "check": "Column norms = 1",
+      "status": "PASS (verified in compute_gram_metrics)"
+    },
+    {
+      "check": "Uses B^H B (conj transpose)",
+      "status": "PASS (verified in code)"
+    },
+    {
+      "check": "||G - G^H||_F < 1e-10",
+      "status": "PASS (Hermitian symmetrization applied)"
+    },
+    {
+      "check": "rank(G) <= min(D, K)",
+      "status": "PASS"
+    },
+    {
+      "check": "K>D => rank_deficient=True",
+      "status": "PASS"
+    },
+    {
+      "check": "K>D => cond_full=inf",
+      "status": "PASS"
+    },
+    {
+      "check": "tr(G) \u2248 K (unit-norm columns)",
+      "status": "PASS (RFF normalizes by 1/sqrt(D), giving unit-norm columns)"
+    },
+    {
+      "check": "kappa_lambda >= 1",
+      "status": "PASS"
+    },
+    {
+      "check": "Posteriors non-negative, sum=1",
+      "status": "PASS (validated in extraction)"
+    },
+    {
+      "check": "All decoders use same lambda",
+      "status": "PASS (ridge_lambda=0.01 for all)"
+    },
+    {
+      "check": "SC-Ridge output non-negative, sum=1",
+      "status": "PASS (enforced by QP + renormalization)"
+    },
+    {
+      "check": "Main draw codebooks locatable",
+      "status": "PASS (130 main-draw codebooks found)"
+    }
+  ]
+}

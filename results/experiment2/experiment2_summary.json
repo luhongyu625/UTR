@@ -1,0 +1,223 @@
+{
+  "version": "snr_fix — Re(G)² crosstalk",
+  "headline_peaked_inner_product_near_orthogonal": [
+    {
+      "D_over_n_eff": 1,
+      "cosine_mean_avg_over_N": 0.8975747306898689,
+      "top1_mean_avg_over_N": 0.865625,
+      "tv_mean_avg_over_N": 0.3085087135693775,
+      "snr_db_mean_avg_over_N": 15.902171912594564
+    },
+    {
+      "D_over_n_eff": 2,
+      "cosine_mean_avg_over_N": 0.943996772514158,
+      "top1_mean_avg_over_N": 0.9191666666666667,
+      "tv_mean_avg_over_N": 0.2287957379439191,
+      "snr_db_mean_avg_over_N": 20.310702753025737
+    },
+    {
+      "D_over_n_eff": 4,
+      "cosine_mean_avg_over_N": 0.9692609194798992,
+      "top1_mean_avg_over_N": 0.9508333333333334,
+      "tv_mean_avg_over_N": 0.1772026242036818,
+      "snr_db_mean_avg_over_N": 24.150531327864606
+    },
+    {
+      "D_over_n_eff": 8,
+      "cosine_mean_avg_over_N": 0.9844133628947629,
+      "top1_mean_avg_over_N": 0.9566666666666667,
+      "tv_mean_avg_over_N": 0.12867072777338823,
+      "snr_db_mean_avg_over_N": 26.947754488303314
+    },
+    {
+      "D_over_n_eff": 16,
+      "cosine_mean_avg_over_N": 0.9907360272761027,
+      "top1_mean_avg_over_N": 0.9775,
+      "tv_mean_avg_over_N": 0.1022534893324756,
+      "snr_db_mean_avg_over_N": 29.99630536181518
+    }
+  ],
+  "thresholds_peaked_inner_product_near_orthogonal": [
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 4,
+      "criterion": "cosine>=0.95",
+      "min_D": 8.0,
+      "min_D_over_n_eff": 2.0
+    },
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 4,
+      "criterion": "top1>=0.95",
+      "min_D": 8.0,
+      "min_D_over_n_eff": 2.0
+    },
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 4,
+      "criterion": "tv<=0.10",
+      "min_D": 32.0,
+      "min_D_over_n_eff": 8.0
+    },
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 4,
+      "criterion": "kl<=0.05",
+      "min_D": 1024.0,
+      "min_D_over_n_eff": 256.0
+    },
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 8,
+      "criterion": "cosine>=0.95",
+      "min_D": 16.0,
+      "min_D_over_n_eff": 2.0
+    },
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 8,
+      "criterion": "top1>=0.95",
+      "min_D": 16.0,
+      "min_D_over_n_eff": 2.0
+    },
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 8,
+      "criterion": "tv<=0.10",
+      "min_D": 128.0,
+      "min_D_over_n_eff": 16.0
+    },
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 8,
+      "criterion": "kl<=0.05",
+      "min_D": NaN,
+      "min_D_over_n_eff": NaN
+    },
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 16,
+      "criterion": "cosine>=0.95",
+      "min_D": 64.0,
+      "min_D_over_n_eff": 4.0
+    },
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 16,
+      "criterion": "top1>=0.95",
+      "min_D": 32.0,
+      "min_D_over_n_eff": 2.0
+    },
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 16,
+      "criterion": "tv<=0.10",
+      "min_D": 512.0,
+      "min_D_over_n_eff": 32.0
+    },
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 16,
+      "criterion": "kl<=0.05",
+      "min_D": NaN,
+      "min_D_over_n_eff": NaN
+    },
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 32,
+      "criterion": "cosine>=0.95",
+      "min_D": 128.0,
+      "min_D_over_n_eff": 4.0
+    },
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 32,
+      "criterion": "top1>=0.95",
+      "min_D": 512.0,
+      "min_D_over_n_eff": 16.0
+    },
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 32,
+      "criterion": "tv<=0.10",
+      "min_D": 1024.0,
+      "min_D_over_n_eff": 32.0
+    },
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 32,
+      "criterion": "kl<=0.05",
+      "min_D": NaN,
+      "min_D_over_n_eff": NaN
+    },
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 64,
+      "criterion": "cosine>=0.95",
+      "min_D": 256.0,
+      "min_D_over_n_eff": 4.0
+    },
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 64,
+      "criterion": "top1>=0.95",
+      "min_D": 1024.0,
+      "min_D_over_n_eff": 16.0
+    },
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 64,
+      "criterion": "tv<=0.10",
+      "min_D": NaN,
+      "min_D_over_n_eff": NaN
+    },
+    {
+      "condition": "near_orthogonal",
+      "belief_type": "peaked_dirichlet",
+      "decoder": "inner_product",
+      "n_eff": 64,
+      "criterion": "kl<=0.05",
+      "min_D": NaN,
+      "min_D_over_n_eff": NaN
+    }
+  ],
+  "snr_note": "SNR is computed from crosstalk = Re(G_jk)² (not |G_jk|²), matching the real-part-only decode pipeline. Expect SNR values approximately 3 dB higher than the original version."
+}

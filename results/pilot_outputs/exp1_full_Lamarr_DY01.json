@@ -1,0 +1,31 @@
+{
+  "subject": "Lamarr",
+  "day": "01",
+  "phase": "MTS",
+  "region": "CA1",
+  "region_group": "HPC",
+  "n_units": 338,
+  "n_bins": 9782,
+  "sanity_cos_h_hp": 0.20716683801590755,
+  "n_immo_onsets": 237,
+  "n_center_crossings": 277,
+  "full_period": {
+    "rho_h": -0.0047475537144864004,
+    "rho_hp": 0.00818630735207241,
+    "delta_rho": 0.01293386106655881
+  },
+  "immo_onset": {
+    "rho_h": -0.008355202823424888,
+    "rho_hp": 0.010470302219804472,
+    "delta_rho": 0.01882550504322936,
+    "n_events": 237
+  },
+  "center_crossing": {
+    "rho_h": 0.013769852171449638,
+    "rho_hp": 0.08197101631715356,
+    "delta_rho": 0.06820116414570393,
+    "n_events": 257
+  },
+  "elapsed_sec": 197.8970651626587,
+  "status": "ok"
+}

@@ -1,0 +1,31 @@
+{
+  "subject": "StickPin",
+  "day": "05",
+  "phase": "MTS",
+  "region": "MEC",
+  "region_group": "MEC",
+  "n_units": 127,
+  "n_bins": 7248,
+  "sanity_cos_h_hp": 0.13243393342659995,
+  "n_immo_onsets": 93,
+  "n_center_crossings": 278,
+  "full_period": {
+    "rho_h": 0.004019390701738811,
+    "rho_hp": -0.004780594782194799,
+    "delta_rho": -0.00879998548393361
+  },
+  "immo_onset": {
+    "rho_h": 0.11483032168162761,
+    "rho_hp": 0.18925174799365369,
+    "delta_rho": 0.07442142631202607,
+    "n_events": 92
+  },
+  "center_crossing": {
+    "rho_h": 0.10294499574959985,
+    "rho_hp": 0.11699000343250493,
+    "delta_rho": 0.014045007682905078,
+    "n_events": 278
+  },
+  "elapsed_sec": 130.8056447505951,
+  "status": "ok"
+}

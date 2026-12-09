@@ -1,0 +1,569 @@
+[
+  {
+    "subject": "BaggySweatpants",
+    "day": "01",
+    "nwb_file": "sub-BaggySweatpants_ses-BaggySweatpants-DY01-g1_behavior+ecephys.nwb",
+    "session_duration_min": 36.08861111111111,
+    "region_counts": {
+      "MEC": 169,
+      "VIS": 77,
+      "Other": 1
+    },
+    "n_units": 247,
+    "immobility_pct": 19.673796750282868,
+    "speed_median": 9.596881318404073,
+    "n_trials_estimated": 317,
+    "cscg_n_obs": 64,
+    "cscg_n_iter": 45,
+    "utr_divergence": {
+      "cos_sim_1step": 0.07925445515910999,
+      "cos_sim_4step": 0.05968570946911572
+    },
+    "exp1_rsa": {
+      "MEC": {
+        "n_units": 169,
+        "rho_h_t": 0.016934403022242722,
+        "p_h_t": 0.0,
+        "rho_hp_t": -0.004521606535924067,
+        "p_hp_t": 0.555,
+        "rho_b_t": 0.001326867001746318,
+        "p_b_t": 0.35
+      },
+      "VIS": {
+        "n_units": 77,
+        "rho_h_t": 0.012566065668803377,
+        "p_h_t": 0.0,
+        "rho_hp_t": 0.0291722359137237,
+        "p_hp_t": 0.075,
+        "rho_b_t": 0.013021929983674414,
+        "p_b_t": 0.0
+      }
+    },
+    "exp2_rebind": {
+      "region": "MEC",
+      "n_immo": 300,
+      "n_move": 300,
+      "rho_h_immo": 0.1217576412358211,
+      "rho_hp_immo": 0.18507874946643257,
+      "delta_rho_immo": 0.06332110823061148,
+      "rho_h_move": 0.0076686686566468125,
+      "rho_hp_move": -0.04078005494964803,
+      "delta_rho_move": -0.04844872360629484,
+      "go_nogo": true
+    },
+    "exp4_closed_loop": {
+      "region": "MEC",
+      "delta": 4,
+      "n_train": 6925,
+      "n_test": 1732,
+      "M1_AR": 0.4787199107883757,
+      "M2_identity": 0.10623140433407947,
+      "M3_cscg": 0.05504712227052362,
+      "M4_neural": 0.08997593424377011,
+      "cscg_beats_identity": false,
+      "neural_beats_identity": false
+    },
+    "elapsed_sec": 176.4188015460968
+  },
+  {
+    "subject": "BaggySweatpants",
+    "day": "08",
+    "nwb_file": "sub-BaggySweatpants_ses-BaggySweatpants-DY08-g1_behavior+ecephys.nwb",
+    "session_duration_min": 24.668333333333333,
+    "region_counts": {
+      "MEC": 267,
+      "VIS": 85,
+      "Other": 1
+    },
+    "n_units": 353,
+    "immobility_pct": 19.374817016868228,
+    "speed_median": 12.097954254647586,
+    "n_trials_estimated": 294,
+    "cscg_n_obs": 64,
+    "cscg_n_iter": 45,
+    "utr_divergence": {
+      "cos_sim_1step": 0.1445232854522947,
+      "cos_sim_4step": 0.1163452725665874
+    },
+    "exp1_rsa": {
+      "MEC": {
+        "n_units": 267,
+        "rho_h_t": 0.008981298555394602,
+        "p_h_t": 0.0,
+        "rho_hp_t": 0.03531888053002491,
+        "p_hp_t": 0.0,
+        "rho_b_t": 0.007331716218739002,
+        "p_b_t": 0.0
+      },
+      "VIS": {
+        "n_units": 85,
+        "rho_h_t": 0.014489740162656969,
+        "p_h_t": 0.0,
+        "rho_hp_t": 0.02365193362742265,
+        "p_hp_t": 0.0,
+        "rho_b_t": 0.0020662907603834608,
+        "p_b_t": 0.24
+      }
+    },
+    "exp2_rebind": {
+      "region": "MEC",
+      "n_immo": 300,
+      "n_move": 300,
+      "rho_h_immo": 0.06980199279393215,
+      "rho_hp_immo": 0.1052582180380299,
+      "delta_rho_immo": 0.03545622524409775,
+      "rho_h_move": 0.020753273785165945,
+      "rho_hp_move": 0.02538510691616341,
+      "delta_rho_move": 0.004631833130997465,
+      "go_nogo": true
+    },
+    "exp4_closed_loop": {
+      "region": "MEC",
+      "delta": 4,
+      "n_train": 4732,
+      "n_test": 1184,
+      "M1_AR": 0.39553914474651963,
+      "M2_identity": 0.1064712820066411,
+      "M3_cscg": 0.08322772529327137,
+      "M4_neural": 0.08505435319116735,
+      "cscg_beats_identity": false,
+      "neural_beats_identity": false
+    },
+    "elapsed_sec": 128.15208530426025
+  },
+  {
+    "subject": "BaggySweatpants",
+    "day": "11",
+    "nwb_file": "sub-BaggySweatpants_ses-BaggySweatpants-DY11-g1_behavior+ecephys.nwb",
+    "session_duration_min": 17.116944444444446,
+    "region_counts": {
+      "MEC": 280,
+      "VIS": 50,
+      "Other": 2
+    },
+    "n_units": 332,
+    "immobility_pct": 16.0221353110141,
+    "speed_median": 19.854158605422107,
+    "n_trials_estimated": 231,
+    "cscg_n_obs": 64,
+    "cscg_n_iter": 45,
+    "utr_divergence": {
+      "cos_sim_1step": 0.28984663171611336,
+      "cos_sim_4step": 0.26382331211533483
+    },
+    "exp1_rsa": {
+      "MEC": {
+        "n_units": 280,
+        "rho_h_t": 0.018619625616432163,
+        "p_h_t": 0.0,
+        "rho_hp_t": 0.006294519648896848,
+        "p_hp_t": 0.1,
+        "rho_b_t": 0.006421966798771299,
+        "p_b_t": 0.015
+      },
+      "VIS": {
+        "n_units": 50,
+        "rho_h_t": 0.007005892021597441,
+        "p_h_t": 0.01,
+        "rho_hp_t": 0.010083754351901616,
+        "p_hp_t": 0.03,
+        "rho_b_t": 0.003938147308366417,
+        "p_b_t": 0.095
+      }
+    },
+    "exp2_rebind": {
+      "region": "MEC",
+      "n_immo": 300,
+      "n_move": 300,
+      "rho_h_immo": 0.13087748176968322,
+      "rho_hp_immo": 0.05987253740983481,
+      "delta_rho_immo": -0.07100494435984842,
+      "rho_h_move": 0.019194735079367222,
+      "rho_hp_move": 0.02654901788813929,
+      "delta_rho_move": 0.007354282808772067,
+      "go_nogo": false
+    },
+    "exp4_closed_loop": {
+      "region": "MEC",
+      "delta": 4,
+      "n_train": 3283,
+      "n_test": 821,
+      "M1_AR": 0.3782198527843423,
+      "M2_identity": 0.10264026848752261,
+      "M3_cscg": 0.09237032813551829,
+      "M4_neural": 0.0856711942687813,
+      "cscg_beats_identity": false,
+      "neural_beats_identity": false
+    },
+    "elapsed_sec": 96.48439526557922
+  },
+  {
+    "subject": "BaggySweatpants",
+    "day": "17",
+    "nwb_file": "sub-BaggySweatpants_ses-BaggySweatpants-DY17-g1_behavior+ecephys.nwb",
+    "session_duration_min": 21.70277777777778,
+    "region_counts": {
+      "MEC": 202,
+      "VIS": 65
+    },
+    "n_units": 267,
+    "immobility_pct": 19.08485856905158,
+    "speed_median": 12.611803555880423,
+    "n_trials_estimated": 267,
+    "cscg_n_obs": 64,
+    "cscg_n_iter": 45,
+    "utr_divergence": {
+      "cos_sim_1step": 0.016313302882909126,
+      "cos_sim_4step": 0.009998416609767231
+    },
+    "exp1_rsa": {
+      "MEC": {
+        "n_units": 202,
+        "rho_h_t": 0.01047279829126906,
+        "p_h_t": 0.0,
+        "rho_hp_t": 0.21797636325938213,
+        "p_hp_t": 0.02,
+        "rho_b_t": 0.010493479065417304,
+        "p_b_t": 0.0
+      },
+      "VIS": {
+        "n_units": 65,
+        "rho_h_t": 0.01452247621854445,
+        "p_h_t": 0.0,
+        "rho_hp_t": 0.22012233049968896,
+        "p_hp_t": 0.02,
+        "rho_b_t": 0.012436949714316673,
+        "p_b_t": 0.0
+      }
+    },
+    "exp2_rebind": {
+      "region": "MEC",
+      "n_immo": 300,
+      "n_move": 300,
+      "rho_h_immo": 0.09070543539751115,
+      "rho_hp_immo": 0.09321058688147296,
+      "delta_rho_immo": 0.002505151483961812,
+      "rho_h_move": 0.007436010546933749,
+      "rho_hp_move": 0.22187088274044792,
+      "delta_rho_move": 0.21443487219351418,
+      "go_nogo": false
+    },
+    "exp4_closed_loop": {
+      "region": "MEC",
+      "delta": 4,
+      "n_train": 4163,
+      "n_test": 1041,
+      "M1_AR": 0.4071490003930315,
+      "M2_identity": 0.0824389500508526,
+      "M3_cscg": 0.052111340088133146,
+      "M4_neural": 0.06679604707364052,
+      "cscg_beats_identity": false,
+      "neural_beats_identity": false
+    },
+    "elapsed_sec": 113.30586123466492
+  },
+  {
+    "subject": "Franklin",
+    "day": "01",
+    "nwb_file": "sub-Franklin_ses-Franklin-DY01-g0_behavior+ecephys.nwb",
+    "session_duration_min": 62.039542483660135,
+    "region_counts": {
+      "CA1": 133,
+      "CA3": 77,
+      "DG": 42,
+      "Other": 7
+    },
+    "n_units": 259,
+    "immobility_pct": 34.847582977333666,
+    "speed_median": 3.6252900668901087,
+    "n_trials_estimated": 330,
+    "cscg_n_obs": 64,
+    "cscg_n_iter": 45,
+    "utr_divergence": {
+      "cos_sim_1step": 0.19808217830871744,
+      "cos_sim_4step": 0.1550644036752005
+    },
+    "exp1_rsa": {
+      "CA1": {
+        "n_units": 133,
+        "rho_h_t": 0.008402211720135725,
+        "p_h_t": 0.005,
+        "rho_hp_t": 0.017839058246570293,
+        "p_hp_t": 0.045,
+        "rho_b_t": 0.0062877023935629306,
+        "p_b_t": 0.01
+      },
+      "CA3": {
+        "n_units": 77,
+        "rho_h_t": 0.008998930669799485,
+        "p_h_t": 0.0,
+        "rho_hp_t": 0.053813593104590364,
+        "p_hp_t": 0.0,
+        "rho_b_t": 0.008297716508751407,
+        "p_b_t": 0.0
+      },
+      "DG": {
+        "n_units": 42,
+        "rho_h_t": 0.0034721348546638935,
+        "p_h_t": 0.135,
+        "rho_hp_t": 0.030951319829134176,
+        "p_hp_t": 0.0,
+        "rho_b_t": 0.004327349633654275,
+        "p_b_t": 0.075
+      }
+    },
+    "exp2_rebind": {
+      "region": "CA1",
+      "n_immo": 300,
+      "n_move": 300,
+      "rho_h_immo": 0.037115994911558946,
+      "rho_hp_immo": 0.14707793789539308,
+      "delta_rho_immo": 0.10996194298383413,
+      "rho_h_move": 0.0022156270158822937,
+      "rho_hp_move": 0.012952649417277364,
+      "delta_rho_move": 0.01073702240139507,
+      "go_nogo": true
+    },
+    "exp4_closed_loop": {
+      "region": "CA1",
+      "delta": 4,
+      "n_train": 11908,
+      "n_test": 2977,
+      "M1_AR": 0.47635951931853326,
+      "M2_identity": 0.0013149900220596755,
+      "M3_cscg": -0.022304650001992155,
+      "M4_neural": -0.008196742011539183,
+      "cscg_beats_identity": false,
+      "neural_beats_identity": false
+    },
+    "elapsed_sec": 301.9065601825714
+  },
+  {
+    "subject": "Franklin",
+    "day": "08",
+    "nwb_file": "sub-Franklin_ses-Franklin-DY08-g0_behavior+ecephys.nwb",
+    "session_duration_min": 33.38692810457516,
+    "region_counts": {
+      "DG": 90,
+      "CA1": 220,
+      "Other": 27,
+      "CA3": 117
+    },
+    "n_units": 454,
+    "immobility_pct": 34.10790493715986,
+    "speed_median": 4.273185526282907,
+    "n_trials_estimated": 237,
+    "cscg_n_obs": 64,
+    "cscg_n_iter": 45,
+    "utr_divergence": {
+      "cos_sim_1step": 0.15414188102680537,
+      "cos_sim_4step": 0.12012755810071758
+    },
+    "exp1_rsa": {
+      "CA1": {
+        "n_units": 220,
+        "rho_h_t": 0.006617825823505234,
+        "p_h_t": 0.015,
+        "rho_hp_t": 0.025317259609646307,
+        "p_hp_t": 0.025,
+        "rho_b_t": 0.0005665136381771588,
+        "p_b_t": 0.39
+      },
+      "CA3": {
+        "n_units": 117,
+        "rho_h_t": 0.004602373170584493,
+        "p_h_t": 0.09,
+        "rho_hp_t": 0.02683951555778765,
+        "p_hp_t": 0.035,
+        "rho_b_t": -0.0015242313341244495,
+        "p_b_t": 0.675
+      },
+      "DG": {
+        "n_units": 90,
+        "rho_h_t": 0.00029751416133424444,
+        "p_h_t": 0.435,
+        "rho_hp_t": 0.02583759816654655,
+        "p_hp_t": 0.025,
+        "rho_b_t": 0.0035892451203162427,
+        "p_b_t": 0.08
+      }
+    },
+    "exp2_rebind": {
+      "region": "CA1",
+      "n_immo": 300,
+      "n_move": 300,
+      "rho_h_immo": 0.012803166317289623,
+      "rho_hp_immo": 0.07567094840069497,
+      "delta_rho_immo": 0.06286778208340535,
+      "rho_h_move": 0.00411772136617257,
+      "rho_hp_move": 0.0831498248896384,
+      "delta_rho_move": 0.07903210352346583,
+      "go_nogo": false
+    },
+    "exp4_closed_loop": {
+      "region": "CA1",
+      "delta": 4,
+      "n_train": 6406,
+      "n_test": 1602,
+      "M1_AR": 0.3316725146431218,
+      "M2_identity": 0.002724913121831045,
+      "M3_cscg": 0.002257140311998506,
+      "M4_neural": 0.006130178014744198,
+      "cscg_beats_identity": false,
+      "neural_beats_identity": true
+    },
+    "elapsed_sec": 172.93630862236023
+  },
+  {
+    "subject": "Franklin",
+    "day": "11",
+    "nwb_file": "sub-Franklin_ses-Franklin-DY11-g0_behavior+ecephys.nwb",
+    "session_duration_min": 24.03529411764706,
+    "region_counts": {
+      "DG": 100,
+      "CA1": 227,
+      "Other": 31,
+      "CA3": 94
+    },
+    "n_units": 452,
+    "immobility_pct": 26.71996519279926,
+    "speed_median": 6.915912686729337,
+    "n_trials_estimated": 219,
+    "cscg_n_obs": 64,
+    "cscg_n_iter": 45,
+    "utr_divergence": {
+      "cos_sim_1step": 0.018193101783595293,
+      "cos_sim_4step": 0.014803956318576613
+    },
+    "exp1_rsa": {
+      "CA1": {
+        "n_units": 227,
+        "rho_h_t": 0.0023415215165046126,
+        "p_h_t": 0.205,
+        "rho_hp_t": 0.014078674948240168,
+        "p_hp_t": 0.41,
+        "rho_b_t": 0.00047369499563179314,
+        "p_b_t": 0.34
+      },
+      "CA3": {
+        "n_units": 94,
+        "rho_h_t": 0.003537247880638312,
+        "p_h_t": 0.12,
+        "rho_hp_t": -0.08676540850453895,
+        "p_hp_t": 0.8,
+        "rho_b_t": 0.008096016197240827,
+        "p_b_t": 0.015
+      },
+      "DG": {
+        "n_units": 100,
+        "rho_h_t": 0.0037679195156337664,
+        "p_h_t": 0.095,
+        "rho_hp_t": 0.04852683548335723,
+        "p_hp_t": 0.375,
+        "rho_b_t": 0.006911641266420918,
+        "p_b_t": 0.0
+      }
+    },
+    "exp2_rebind": {
+      "region": "CA1",
+      "n_immo": 300,
+      "n_move": 300,
+      "rho_h_immo": 0.022371435071321874,
+      "rho_hp_immo": 0.13304473304473308,
+      "delta_rho_immo": 0.1106732979734112,
+      "rho_h_move": 0.0008190576933365466,
+      "rho_hp_move": 0.11685971685971687,
+      "delta_rho_move": 0.11604065916638032,
+      "go_nogo": false
+    },
+    "exp4_closed_loop": {
+      "region": "CA1",
+      "delta": 4,
+      "n_train": 4611,
+      "n_test": 1153,
+      "M1_AR": 0.28792643165436205,
+      "M2_identity": -0.001800955779131014,
+      "M3_cscg": 0.00016568315088393132,
+      "M4_neural": -0.003489187125457715,
+      "cscg_beats_identity": true,
+      "neural_beats_identity": false
+    },
+    "elapsed_sec": 130.4257562160492
+  },
+  {
+    "subject": "Franklin",
+    "day": "18",
+    "nwb_file": "sub-Franklin_ses-Franklin-DY18-g0_behavior+ecephys.nwb",
+    "session_duration_min": 17.916013071895424,
+    "region_counts": {
+      "DG": 91,
+      "CA1": 286,
+      "Other": 22,
+      "CA3": 146
+    },
+    "n_units": 545,
+    "immobility_pct": 24.750560895974317,
+    "speed_median": 10.145304270163356,
+    "n_trials_estimated": 215,
+    "cscg_n_obs": 64,
+    "cscg_n_iter": 45,
+    "utr_divergence": {
+      "cos_sim_1step": 0.5572156461354365,
+      "cos_sim_4step": 0.437765460895516
+    },
+    "exp1_rsa": {
+      "CA1": {
+        "n_units": 286,
+        "rho_h_t": -0.0006715868007120604,
+        "p_h_t": 0.535,
+        "rho_hp_t": 0.00015865250955667562,
+        "p_hp_t": 0.47,
+        "rho_b_t": -0.0010425567652618554,
+        "p_b_t": 0.6
+      },
+      "CA3": {
+        "n_units": 146,
+        "rho_h_t": -0.0032381367391276675,
+        "p_h_t": 0.83,
+        "rho_hp_t": 0.0013837279942370288,
+        "p_hp_t": 0.295,
+        "rho_b_t": 0.0007735760583752471,
+        "p_b_t": 0.42
+      },
+      "DG": {
+        "n_units": 91,
+        "rho_h_t": -0.0011913792048240997,
+        "p_h_t": 0.685,
+        "rho_hp_t": 0.003281192917682606,
+        "p_hp_t": 0.07,
+        "rho_b_t": -0.0008274271380967968,
+        "p_b_t": 0.57
+      }
+    },
+    "exp2_rebind": {
+      "region": "CA1",
+      "n_immo": 300,
+      "n_move": 300,
+      "rho_h_immo": 0.014312290070998721,
+      "rho_hp_immo": -0.0015067250848303493,
+      "delta_rho_immo": -0.01581901515582907,
+      "rho_h_move": -0.002077680382041359,
+      "rho_hp_move": 0.00408859742165971,
+      "delta_rho_move": 0.006166277803701069,
+      "go_nogo": false
+    },
+    "exp4_closed_loop": {
+      "region": "CA1",
+      "delta": 4,
+      "n_train": 3436,
+      "n_test": 859,
+      "M1_AR": 0.23681681084603476,
+      "M2_identity": 0.0006326976539117436,
+      "M3_cscg": 0.002332902466844011,
+      "M4_neural": 0.0012317018258339277,
+      "cscg_beats_identity": true,
+      "neural_beats_identity": true
+    },
+    "elapsed_sec": 110.95288324356079
+  }
+]

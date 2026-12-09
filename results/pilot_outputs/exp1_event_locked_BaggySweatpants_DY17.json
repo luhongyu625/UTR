@@ -1,0 +1,125 @@
+{
+  "subject": "BaggySweatpants",
+  "day": "17",
+  "region": "MEC",
+  "n_units": 202,
+  "n_bins": 5208,
+  "full_period": {
+    "rho_h": -0.002641918252354136,
+    "rho_hp": 0.1180489321998756,
+    "delta_rho": 0.12069085045222973,
+    "n": 500
+  },
+  "event_locked": {
+    "immobility_onset": {
+      "event": {
+        "rho_h": 0.1942159614086906,
+        "rho_hp": 0.0,
+        "delta_rho": -0.1942159614086906,
+        "n_events": 63,
+        "window_size": 20,
+        "ci_h_low": 0.11024812782951784,
+        "ci_h_high": 0.37854850475500473,
+        "ci_hp_low": 0.0,
+        "ci_hp_high": 1.0
+      },
+      "baseline": {
+        "rho_h": 0.11859920106752866,
+        "rho_hp": 0.0,
+        "delta_rho": -0.11859920106752866,
+        "n_events": 63,
+        "window_size": 20,
+        "ci_h_low": 0.07637945042249508,
+        "ci_h_high": 0.2571297698993941,
+        "ci_hp_low": 0.0,
+        "ci_hp_high": 0.0
+      }
+    },
+    "movement_onset": {
+      "event": {
+        "rho_h": 0.08332337730290035,
+        "rho_hp": -0.07012987012987014,
+        "delta_rho": -0.1534532474327705,
+        "n_events": 231,
+        "window_size": 20,
+        "ci_h_low": 0.057049091564177125,
+        "ci_h_high": 0.13376465764809953,
+        "ci_hp_low": -0.20792838243657835,
+        "ci_hp_high": 1.0
+      },
+      "baseline": {
+        "rho_h": 0.10281888925877145,
+        "rho_hp": 0.0,
+        "delta_rho": -0.10281888925877145,
+        "n_events": 232,
+        "window_size": 20,
+        "ci_h_low": 0.08004951235083901,
+        "ci_h_high": 0.15427152008302866,
+        "ci_hp_low": 0.0,
+        "ci_hp_high": 0.9047619047619047
+      }
+    },
+    "center_crossing": {
+      "event": {
+        "rho_h": 0.1988680242065218,
+        "rho_hp": 0.09742747673782157,
+        "delta_rho": -0.10144054746870024,
+        "n_events": 265,
+        "window_size": 20,
+        "ci_h_low": 0.16895536729538366,
+        "ci_h_high": 0.24708252478079232,
+        "ci_hp_low": -0.016379986919555257,
+        "ci_hp_high": 0.7778132136007483
+      },
+      "baseline": {
+        "rho_h": 0.09925794365709772,
+        "rho_hp": 0.0,
+        "delta_rho": -0.09925794365709772,
+        "n_events": 267,
+        "window_size": 20,
+        "ci_h_low": 0.0745680848907163,
+        "ci_h_high": 0.15058767061821882,
+        "ci_hp_low": 0.0,
+        "ci_hp_high": 0.9885525346505526
+      }
+    },
+    "swr_like": null
+  },
+  "window_sweep": {
+    "half_win_4": {
+      "rho_h": 0.19100662963523918,
+      "rho_hp": 0.0,
+      "delta_rho": -0.19100662963523918,
+      "n_events": 63,
+      "window_bins": 8
+    },
+    "half_win_8": {
+      "rho_h": 0.18309961371366767,
+      "rho_hp": 0.0,
+      "delta_rho": -0.18309961371366767,
+      "n_events": 63,
+      "window_bins": 16
+    },
+    "half_win_12": {
+      "rho_h": 0.24065775818827367,
+      "rho_hp": 0.0,
+      "delta_rho": -0.24065775818827367,
+      "n_events": 63,
+      "window_bins": 24
+    },
+    "half_win_16": {
+      "rho_h": 0.36078897709956487,
+      "rho_hp": 0.0,
+      "delta_rho": -0.36078897709956487,
+      "n_events": 63,
+      "window_bins": 32
+    },
+    "half_win_20": {
+      "rho_h": 0.44802353928834915,
+      "rho_hp": 0.0,
+      "delta_rho": -0.44802353928834915,
+      "n_events": 63,
+      "window_bins": 40
+    }
+  }
+}
