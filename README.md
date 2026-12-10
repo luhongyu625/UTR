@@ -6,7 +6,7 @@ This package contains all code and pre-computed results for:
 
 ## Supplementary Material
 
-The technical appendix ([supplementary.pdf](supplementary.pdf), 61 pages) contains the full proofs
+The technical appendix ([supplementary.pdf](supplementary.pdf), 60 pages) contains the full proofs
 (Appendices A–C), decoder feasibility and Gram-spectrum analyses (E–F), the neural-analysis protocol
 and statistics (G), cross-environment alignment details (I), and all per-experiment hyperparameters.
 
